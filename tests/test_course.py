@@ -1,5 +1,8 @@
 """Validate all course metadata and executable reference solutions."""
 import importlib.util
+import contextlib
+import io
+import re
 import json
 from pathlib import Path
 import unittest
@@ -28,6 +31,37 @@ class CourseTests(unittest.TestCase):
                 if q["type"] == "choice":
                     self.assertIn(q["answer"], range(len(q["options"])))
         self.assertEqual(len(ids), 116)
+
+    def test_prediction_answers(self):
+        for lesson in lessons:
+            for q in lesson["questions"]:
+                if q["type"] != "predict":
+                    continue
+                with self.subTest(qid=q["id"]):
+                    code = re.sub(r"^OUTPUT (.*)$", r"print(\1)", q["code"], flags=re.M)
+                    if q["id"] == "01-09-b":
+                        code = code.replace("n = 3", "n = 3\ncount = 0").replace(
+                            "    n = n - 1", "    n = n - 1\n    count += 1"
+                        ) + "\nprint(count)"
+                    out = io.StringIO()
+                    with contextlib.redirect_stdout(out):
+                        exec(compile(code, q["id"], "exec"), {})
+                    actual = out.getvalue().removesuffix("\n")
+                    if q["id"] == "01-01-g":
+                        actual = actual.splitlines()[1]
+                    elif q["id"] == "01-08-a":
+                        actual = actual.splitlines()[-1]
+                    elif q["id"] == "01-08-b":
+                        actual = str(len(actual.splitlines()))
+                    self.assertEqual(actual, q["answer"])
+
+    def test_fill_syntax(self):
+        for lesson in lessons:
+            for q in lesson["questions"]:
+                if q["type"] == "fill":
+                    with self.subTest(qid=q["id"]):
+                        self.assertEqual(q["code"].count("____"), 1)
+                        compile(q["code"].replace("____", q["answer"]), q["id"], "exec")
 
     def test_reference_solutions(self):
         questions = {q["id"]: q for l in lessons for q in l["questions"] if q["type"] == "code"}

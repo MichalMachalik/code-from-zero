@@ -40,6 +40,8 @@ For local development: from the repository root run `python -m http.server 8000 
 - `docs/python-worker.js` — Python execution with time limits
 - `docs/python-grader.py` — exercise-specific syntax-tree checks and test cases
 - `tests/test_python_grader.py` — regression tests; run `python -m unittest discover -s tests`
+- `tests/test_course.py` — validate answers, code solutions and incorrect submissions
+- `tests/test_ui.mjs` — simulate the complete bilingual course; run `node tests/test_ui.mjs`
 - `docs/style.css` — responsive visual design
 - `docs/index.html` — site entry point
 - `docs/terms.html` — terms of use
