@@ -10,11 +10,12 @@ Uč se hraním: krátké výzvy, okamžitá zpětná vazba, skutečný Python, X
 
 ## Status / Stav
 
-Early prototype v0.1 · 3 bilingual lessons · 16 challenges · 11-level curriculum.
+Beginner course expansion · 13 bilingual lessons · 116 challenges (40 executable Python exercises) · 11-level curriculum.
 
 - 00.01 Computing foundations / Základy informatiky
 - 01.01 First Python program / První Python program
 - 01.02 Variables / Proměnné
+- 01.03–01.12 Operators, types, strings, comparisons, conditions, for/while loops, lists, functions, debugging and final challenge / Operátory, typy, řetězce, porovnávání, podmínky, cykly, seznamy, funkce, ladění a závěrečná výzva
 - Multiple choice, fill-in, predict output, executable code exercises
 - Local browser progress, daily streak, XP without duplicate rewards
 - No backend or account. Python tasks check actual output and exercise-specific requirements using Python AST analysis and multiple test cases where appropriate. This is educational grading, not a proof of correctness or a security boundary.
@@ -24,7 +25,7 @@ Early prototype v0.1 · 3 bilingual lessons · 16 challenges · 11-level curricu
 
 00 foundations → 01 Python → 02 algorithms and data structures → 03 professional development → 04 databases and backend → 05 web and TypeScript → 06 C#, C++, Rust → 07 systems and security → 08 cloud and architecture → 09 AI and ML → 10 advanced computer science.
 
-Advanced topics branch into specialties. Only the first three lessons are implemented.
+Advanced topics branch into specialties. The initial 13 lessons cover foundational computing and introductory Python. Later areas remain planned. Existing exercise IDs and earned XP are retained when lessons are expanded.
 
 ## Publish / Publikace
 

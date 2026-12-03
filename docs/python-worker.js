@@ -2,7 +2,7 @@
 import { loadPyodide } from "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.mjs";
 const ready = Promise.all([
   loadPyodide(),
-  fetch(new URL("./python-grader.py?v=20261203-07", import.meta.url)).then(response => {
+  fetch(new URL("./python-grader.py?v=20261203-08", import.meta.url)).then(response => {
     if (!response.ok) throw new Error("Python grader could not be loaded");
     return response.text();
   })

@@ -1,4 +1,4 @@
-import {lessons,roadmap} from "./course.js?v=20261203-07";
+import {lessons,roadmap} from "./course.js?v=20261203-08";
 const KEY="cfz-progress-v1";
 const LANGUAGE_KEY="cfz-language-v1";
 const defaults=()=>({lang:"en",solved:[],completed:[],dates:[]});
@@ -17,7 +17,7 @@ function applyTheme(mode,persist=false){
  themeButton.setAttribute("aria-label",label);themeButton.setAttribute("title",label);themeButton.setAttribute("aria-pressed",String(theme==="dark"));
 }
 themeButton.onclick=()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark",true);
-let active=null,step=0,selected=null,answer="",hintOpen=false,checked=false,busy=false,worker=null,runId=0;
+let active=null,step=0,selected=null,answer="",hintOpen=false,checked=false,busy=false,worker=null,runId=0,replay=false;
 const t=(cs,en)=>state.lang==="cs"?cs:en;
 const tr=o=>o[state.lang];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));}catch{storageOK=false;}};
@@ -31,40 +31,36 @@ const h=(tag,txt)=>el(tag,"",txt);
 const xp=()=>state.solved.filter(id=>lessons.some(l=>l.questions.some(q=>q.id===id))).length*10+state.completed.filter(id=>lessons.some(l=>l.id===id)).length*20;
 function header(){document.documentElement.lang=state.lang;applyTheme(document.documentElement.dataset.theme);document.querySelector("#skip").textContent=t("Přejít k obsahu","Skip to content");document.querySelector("#xp").textContent=xp()+" XP";document.querySelector("#streak").textContent=streak()+" "+t(streak()===1?"den v řadě":streak()>=2&&streak()<=4?"dny v řadě":"dní v řadě",streak()===1?"day streak":"day streak");const languageLabel=t("Přepnout na angličtinu","Switch to Czech");languageButton.setAttribute("aria-label",languageLabel);languageButton.setAttribute("title",languageLabel);document.querySelector("#copyright").textContent="© 2026 MichalMachalik · "+t("Všechna práva vyhrazena","All rights reserved");document.querySelector("#terms").textContent=t("Podmínky použití","Terms of use");document.querySelector("#terms").href="terms.html?lang="+state.lang;}
 languageButton.onclick=()=>{if(busy)return;state.lang=state.lang==="en"?"cs":"en";try{localStorage.setItem(LANGUAGE_KEY,state.lang);}catch{}save();render();};
-const unlocked=i=>i===0||state.completed.includes(lessons[i-1].id);
+const mastered=l=>l.questions.every(q=>state.solved.includes(q.id));
+const unlocked=i=>i===0||state.completed.includes(lessons[i-1].id)||mastered(lessons[i-1])||state.completed.includes(lessons[i].id)||lessons[i].questions.some(q=>state.solved.includes(q.id));
 function render(){header();root.replaceChildren();if(active===null)home();else if(step<0)intro();else if(step>=lessons[active].questions.length)complete();else game();}
 function home(){
  const hero=el("section","hero");add(hero,h("h1",t("Nauč se programovat.","Learn to code.")),p(t("Od základů po pokročilé programování. Uč se vlastním tempem, jednu výzvu po druhé.","From foundations to advanced programming. Learn at your own pace, one challenge at a time."),"lead"));
- const next=lessons.findIndex((l,i)=>unlocked(i)&&!state.completed.includes(l.id));add(hero,btn(state.solved.length?t("Pokračovat ve výuce","Continue learning"):t("Začít se učit","Start learning"),()=>start(next===-1?0:next),"primary"));add(root,hero);
+ const next=lessons.findIndex((l,i)=>unlocked(i)&&!mastered(l));add(hero,btn(state.solved.length?t("Pokračovat ve výuce","Continue learning"):t("Začít se učit","Start learning"),()=>start(next===-1?0:next),"primary"));add(root,hero);
  if(!storageOK)add(root,p(t("Prohlížeč nepovolil trvalé uložení postupu. Po zavření stránky se může ztratit.","Persistent storage is unavailable. Progress may be lost when you close the page."),"muted"));
- add(root,h("h2",t("Lekce","Lessons")));
+ add(root,h("h2",t("Lekce","Lessons")),p(lessons.filter(mastered).length+"/"+lessons.length+" "+t("dokončených lekcí","lessons complete")+" · "+lessons.reduce((n,l)=>n+l.questions.length,0)+" "+t("výzev","challenges"),"muted"));
  const track=el("section","track");
- lessons.forEach((l,i)=>{const done=state.completed.includes(l.id),open=unlocked(i),card=el("article","lesson-card"+(done?" done":"")),orb=el("span","orb",done?"✓":String(i+1).padStart(2,"0")),info=el("div","info"),b=btn(done?t("Opakovat","Replay"):open?t("Otevřít","Open"):t("Zamčeno","Locked"),()=>start(i),open&&!done?"primary":"");b.disabled=!open;add(info,h("h3",tr(l.title)),p(tr(l.desc),"muted"),p(l.questions.filter(q=>state.solved.includes(q.id)).length+"/"+l.questions.length+" "+t("výzev","challenges"),"lesson-count"));add(card,orb,info,b);add(track,card);});add(root,track);
+ lessons.forEach((l,i)=>{const done=mastered(l),open=unlocked(i),card=el("article","lesson-card"+(done?" done":"")),orb=el("span","orb",done?"✓":String(i+1).padStart(2,"0")),info=el("div","info"),b=btn(done?t("Opakovat","Replay"):open?t("Otevřít","Open"):t("Zamčeno","Locked"),()=>start(i),open&&!done?"primary":"");b.disabled=!open;add(info,h("h3",tr(l.title)),p(tr(l.desc),"muted"),p(l.questions.filter(q=>state.solved.includes(q.id)).length+"/"+l.questions.length+" "+t("výzev","challenges"),"lesson-count"));add(card,orb,info,b);add(track,card);});add(root,track);
  const outline=el("details","outline");add(outline,el("summary","",t("Kompletní osnova · 11 úrovní","Full curriculum · 11 levels")),p(t("Další oblasti budeme postupně přidávat. Pokročilé specializace nemusí navazovat lineárně.","More topics will be added over time. Advanced specialties need not follow a linear order."),"muted"));const grid=el("section","grid");
  roadmap.forEach(r=>add(grid,add(el("article","card"),el("span","num",r[0]+" · "+(r[0]==="00"||r[0]==="01"?t("ROZPRACOVÁNO","IN PROGRESS"):t("PLÁNOVÁNO","PLANNED"))),h("h3",r[state.lang==="cs"?1:2]),p(r[state.lang==="cs"?3:4],"muted"))));add(outline,grid);add(root,outline,p(t("Postup se ukládá v tomto prohlížeči. Bez registrace.","Progress is saved in this browser. No registration."),"storage-note"));
 }
 function start(i){if(!unlocked(i))return;active=i;step=-1;resetQuestion();render();root.focus();}
 function intro(){
  const l=lessons[active],box=el("section","game");
- const notes={
- "00-01":{cs:["Program je soubor instrukcí. Hardware je fyzická část počítače, software jsou programy a data.","Algoritmus je přesný postup k řešení problému. Pseudokód ho popisuje srozumitelně, bez pravidel konkrétního jazyka.","Kalkulačka přijme čísla (vstup), provede výpočet (zpracování) a zobrazí výsledek (výstup)."],en:["A program is a set of instructions. Hardware is the physical part of a computer; software consists of programs and data.","An algorithm is a precise procedure for solving a problem. Pseudocode describes it without the rules of a specific language.","A calculator receives numbers (input), performs a calculation (processing), and displays the result (output)."],example:"a = 2\nb = 3\nOUTPUT a + b  → 5"},
- "01-01":{cs:["Python je programovací jazyk. Funkce print() vypisuje hodnotu do výstupu.","Text v uvozovkách je řetězec. Čísla a výrazy bez uvozovek může Python počítat. Hvězdička * znamená násobení."],en:["Python is a programming language. The print() function displays a value in the output.","Text inside quotation marks is a string. Python can calculate numbers and expressions without quotes. The asterisk * means multiplication."],example:'print("Hello")\nprint(2 + 3)\n# Output:\n# Hello\n# 5'},
- "01-02":{cs:["Přiřazení = spojí jméno proměnné s hodnotou. Operátor == naopak testuje rovnost.","Hodnotu můžeš použít ve výrazu a novou hodnotu přiřadit stejnému jménu."],en:["Assignment with = associates a variable name with a value. The == operator instead tests equality.","You can use the value in an expression and assign a new value to the same name."],example:"points = 4\npoints = points + 2\nprint(points)\n# 6"}
- };
- const n=notes[l.id];add(box,btn("← "+t("Lekce","Lessons"),leave,"back"),p(l.id+" · "+t("MINILEKCE","MINI LESSON"),"eyebrow"),h("h1",tr(l.title)),p(tr(l.desc),"lead"));
+ const n=l.notes;add(box,btn("← "+t("Lekce","Lessons"),leave,"back"),p(l.id+" · "+t("MINILEKCE","MINI LESSON"),"eyebrow"),h("h1",tr(l.title)),p(tr(l.desc),"lead"));
  if(n){n[state.lang].forEach(x=>add(box,p(x)));add(box,add(el("pre"),el("code","",n.example)));}
- const done=state.completed.includes(l.id),first=l.questions.findIndex(q=>!state.solved.includes(q.id));
- add(box,p(l.questions.length+" "+t("krátkých výzev","short challenges"),"muted"),btn(!done&&first>0?t("Navázat na rozpracované","Resume challenges"):t("Jdeme na výzvy","Start challenges"),()=>{step=!done&&first>=0?first:0;resetQuestion();render();root.focus();},"primary"));add(root,box);
+ const done=mastered(l),first=l.questions.findIndex(q=>!state.solved.includes(q.id));
+ add(box,p(l.questions.length+" "+t("krátkých výzev","short challenges"),"muted"),btn(!done&&first>0?t("Navázat na rozpracované","Resume challenges"):t("Jdeme na výzvy","Start challenges"),()=>{replay=done;step=!done&&first>=0?first:0;resetQuestion();render();root.focus();},"primary"));add(root,box);
 }
 function resetQuestion(){selected=null;answer="";hintOpen=false;checked=false;busy=false;}
 function leave(){runId++;if(worker){worker.terminate();worker=null;}active=null;resetQuestion();render();root.focus();}
 function award(q){if(!state.solved.includes(q.id))state.solved.push(q.id);const day=localDay(new Date());if(!state.dates.includes(day))state.dates.push(day);save();header();}
-function next(){step++;resetQuestion();if(step>=lessons[active].questions.length&&!state.completed.includes(lessons[active].id)){state.completed.push(lessons[active].id);save();}render();root.focus();}
+function next(){const l=lessons[active];step++;if(!replay){while(step<l.questions.length&&state.solved.includes(l.questions[step].id))step++;}resetQuestion();if(mastered(l)&&!state.completed.includes(l.id)){state.completed.push(l.id);save();}render();root.focus();}
 function complete(){const l=lessons[active],box=el("section","game");add(box,p("✓ "+t("LEKCE DOKONČENA","LESSON COMPLETE"),"eyebrow"),h("h1",t("Výborně!","Great work!")),p(tr(l.title)+" · "+l.questions.length+"/"+l.questions.length+" "+t("výzev","challenges")),p(t("XP a odemčené lekce jsou uložené v tomto prohlížeči, pokud dovoluje ukládání.","XP and unlocked lessons are saved in this browser when storage is available."),"muted"));const actions=el("div","actions");add(actions,btn(t("Lekce","Lessons"),leave),btn(active+1<lessons.length?t("Další lekce","Next lesson"):t("Zopakovat lekci","Replay lesson"),()=>start(active+1<lessons.length?active+1:active),"primary"));add(box,actions);add(root,box);}
 function game(){
  const l=lessons[active],q=l.questions[step],box=el("section","game"),top=el("div","game-top"),progress=el("progress");progress.max=l.questions.length;progress.value=step+(checked?1:0);progress.setAttribute("aria-label",t("Postup lekce","Lesson progress"));add(top,btn("← "+t("Lekce","Lessons"),leave,"back"),progress,el("span","stat",String(step+1)+"/"+l.questions.length));add(box,top,p(l.id+" · "+t("VÝZVA","CHALLENGE"),"eyebrow"),h("h1",tr(l.title)),p(tr(q.prompt),"question"));
  const typeLabel={choice:t("Vyber odpověď","Choose an answer"),fill:t("Doplň kód","Fill in the code"),predict:t("Předpověz výstup","Predict the output"),code:t("Napiš Python","Write Python")};add(box,p(typeLabel[q.type],"muted"));
- if(q.code)add(box,add(el("pre"),el("code","",q.code)));
+ if(q.code){if(q.type==="code"&&q.grade?.kind==="exercise")add(box,p(t("Připravené hodnoty (už jsou definované, do editoru je neopisuj).","Provided values (already defined; do not copy them into the editor)."),"muted"));add(box,add(el("pre"),el("code","",q.code)));}
  let input=null,choices=[];
  if(q.type==="choice"){const list=el("div","choices");q.options.forEach((opt,i)=>{const b=btn(tr(opt),()=>{if(checked||busy)return;selected=i;choices.forEach((x,j)=>{x.classList.toggle("selected",i===j);x.setAttribute("aria-pressed",String(i===j));});check.disabled=false;},"choice"+(selected===i?" selected":""));b.setAttribute("aria-pressed",String(selected===i));choices.push(b);add(list,b);});add(box,list);}
  else{const lab=el("label","",q.type==="code"?t("Editor Pythonu","Python editor"):t("Tvoje odpověď","Your answer"));lab.htmlFor="answer";input=el(q.type==="code"?"textarea":"input");input.id="answer";if(q.type!=="code")input.type="text";input.autocomplete="off";input.spellcheck=false;input.value=answer||q.starter||"";input.addEventListener("input",()=>{answer=input.value;check.disabled=busy||!input.value.trim();});add(box,lab,input);if(q.type==="code")add(box,p(t("Python běží lokálně v samostatném vlákně. První načtení vyžaduje internet; zkoušej jen vlastní důvěryhodný kód.","Python runs locally in a separate worker. First load needs internet; run only your own trusted code."),"muted"));}
@@ -81,6 +77,7 @@ function game(){
 }
 function gradeFeedback(r){
  const messages={
+  need_concept:t("Kód nepoužívá požadovaný programátorský prvek.","The code does not use a required programming construct."),
   need_multiplication:t("Použij operátor násobení *. Nestačí vypsat hotový výsledek.","Use the multiplication operator *. Printing a hard-coded answer is not enough."),
   need_price:t("Použij hodnotu proměnné price ve výpočtu, nikoli pevně zadanou cenu.","Use the value of the price variable in your calculation, not a hard-coded price."),
   need_print:t("Výsledek vypiš pomocí print().","Display the result with print()."),
@@ -91,10 +88,12 @@ function gradeFeedback(r){
  const parts=[];
  const output=value=>String(value??"").replace(/\r\n/g,"\n").replace(/\n$/,"")||t("(prázdný)","(empty)");
  if(!r.ok&&messages[r.reason])parts.push(messages[r.reason]);
+ if(r.missing)parts.push(t("Chybí: ","Missing: ")+r.missing);
  if(r.error)parts.push(r.error);
  if(r.failedCase&&["incorrect_output","not_general","python_error"].includes(r.reason)){
   const c=r.failedCase;
-  if(c.price!==undefined)parts.push(t("Testovaná cena: ","Tested price: ")+c.price);
+  if(c.inputs&&Object.keys(c.inputs).length){const py=v=>Array.isArray(v)?"["+v.map(py).join(", ")+"]":typeof v==="boolean"?(v?"True":"False"):JSON.stringify(v);parts.push(t("Testovací vstupy: ","Test inputs: ")+Object.entries(c.inputs).map(([key,value])=>key+" = "+py(value)).join(", "));}
+  else if(c.price!==undefined)parts.push(t("Testovaná cena: ","Tested price: ")+c.price);
   else if(c.a!==undefined)parts.push(t("Testovaný výpočet: ","Tested calculation: ")+c.a+" × "+c.b);
   if(r.actual!==undefined)parts.push(t("Očekávaný výstup: ","Expected output: ")+c.expected+"\n"+t("Tvůj výstup: ","Your output: ")+output(r.actual));
  }
@@ -103,7 +102,7 @@ function gradeFeedback(r){
  if(r.err&&r.ok)parts.push(r.err);
  return parts.join("\n\n");
 }
-function runPython(code,spec,status){return new Promise((resolve,reject)=>{let timer,settled=false;const w=new Worker(new URL("./python-worker.js?v=20261203-07",import.meta.url),{type:"module"});worker=w;function finish(err,r){if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(worker===w)worker=null;if(err)reject(err);else resolve(r);}
+function runPython(code,spec,status){return new Promise((resolve,reject)=>{let timer,settled=false;const w=new Worker(new URL("./python-worker.js?v=20261203-08",import.meta.url),{type:"module"});worker=w;function finish(err,r){if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(worker===w)worker=null;if(err)reject(err);else resolve(r);}
 timer=setTimeout(()=>finish(new Error(t("Načítání Pythonu překročilo limit. Zkus to znovu.","Python loading timed out. Try again."))),90000);
 w.onerror=()=>finish(new Error(t("Python se nepodařilo načíst. Zkontroluj internet a podporu prohlížeče.","Python failed to load. Check your connection and browser support.")));
 w.onmessage=({data})=>{if(data.ready){clearTimeout(timer);status(t("Python načten. Vyhodnocuji kód…","Python loaded. Evaluating code…"));timer=setTimeout(()=>finish(new Error(t("Program překročil 5 sekund. Zkontroluj například nekonečný cyklus.","Program exceeded 5 seconds. Check for an infinite loop."))),5000);}else finish(null,data);};w.postMessage({code,spec});});}

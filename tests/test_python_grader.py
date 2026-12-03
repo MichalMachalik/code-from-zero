@@ -36,6 +36,17 @@ class GradingTests(unittest.TestCase):
             with self.subTest(code=code):
                 self.assertFalse(grader.grade(code, PRICE)["ok"])
 
+    def test_general_exercises(self):
+        spec = {"kind": "exercise", "requirements": [
+            {"node": "Add", "label": "+"}, {"load": "a", "label": "a"},
+            {"load": "b", "label": "b"}, {"call": "print", "label": "print()"}],
+            "cases": [{"inputs": {"a": 4, "b": 9}, "expected": "13"},
+                      {"inputs": {"a": -3, "b": 5}, "expected": "2"}]}
+        self.assertTrue(grader.grade("print(a+b)", spec)["ok"])
+        self.assertFalse(grader.grade("print(13)", spec)["ok"])
+        self.assertEqual(grader.grade("print(a+9)", spec)["reason"], "need_concept")
+        self.assertEqual(grader.grade("a+b\nprint(13)", spec)["reason"], "not_general")
+
     def test_error_and_limits(self):
         self.assertEqual(grader.grade('print(', MULT)["reason"], "python_error")
         self.assertEqual(grader.grade('print(6*7/0)', MULT)["reason"], "python_error")

@@ -56,6 +56,35 @@ def run_case(tree, inputs):
     return {"out": out.getvalue(), "err": err.getvalue(), "printed": printed}
 
 
+def missing_requirement(nodes, req):
+    if "node" in req:
+        return not any(type(n).__name__ == req["node"] for n in nodes)
+    if "load" in req:
+        return not any(
+            (isinstance(n, ast.Name) and n.id == req["load"] and isinstance(n.ctx, ast.Load))
+            or (isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name)
+                and n.target.id == req["load"]) for n in nodes)
+    if "store" in req:
+        return not any(isinstance(n, ast.Name) and n.id == req["store"]
+                       and isinstance(n.ctx, ast.Store) for n in nodes)
+    if "call" in req:
+        return not any(isinstance(n, ast.Call) and isinstance(n.func, ast.Name)
+                       and n.func.id == req["call"] for n in nodes)
+    if "method" in req:
+        return not any(isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
+                       and n.func.attr == req["method"] for n in nodes)
+    if "function" in req:
+        return not any(isinstance(n, ast.FunctionDef) and n.name == req["function"] for n in nodes)
+    if "elif" in req:
+        return not any(isinstance(n, ast.If) and len(n.orelse) == 1
+                       and isinstance(n.orelse[0], ast.If) for n in nodes)
+    if "else" in req:
+        return not any(isinstance(n, ast.If) and n.orelse
+                       and not (len(n.orelse) == 1 and isinstance(n.orelse[0], ast.If))
+                       for n in nodes)
+    return True
+
+
 def grade(code, spec):
     kind = spec["kind"]
     cases = spec["cases"]
@@ -73,9 +102,12 @@ def grade(code, spec):
             or (isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name) and n.target.id == "price")
             for n in nodes):
         return {**result, "reason": "need_price"}
+    for req in spec.get("requirements", []):
+        if missing_requirement(nodes, req):
+            return {**result, "reason": "need_concept", "missing": req.get("label", "required construct")}
     for i, case in enumerate(cases):
         variant = copy.deepcopy(tree)
-        inputs = {}
+        inputs = copy.deepcopy(case.get("inputs", {}))
         if kind == "multiply":
             variant = ReplaceOperands({6: case["a"], 7: case["b"]}).visit(variant)
         elif kind == "price":
