@@ -1,2 +1,45 @@
-# code-from-zero
-Free bilingual open-source programming academy. From absolute beginner to advanced software engineering. Czech &amp; English.
+# Code from Zero
+
+**Free bilingual interactive programming academy | Bezplatná dvojjazyčná interaktivní akademie programování**
+
+Learn by doing: short challenges, immediate feedback, real Python execution, XP and unlockable lessons. From the first line of code to advanced computer science and software engineering.
+
+Uč se hraním: krátké výzvy, okamžitá zpětná vazba, skutečný Python, XP a postupné odemykání lekcí. Od úplných základů až po pokročilé počítačové vědy.
+
+## Status / Stav
+
+Early prototype v0.1 · 3 bilingual lessons · 16 challenges · 11-level curriculum.
+
+- 00.01 Computing foundations / Základy informatiky
+- 01.01 First Python program / První Python program
+- 01.02 Variables / Proměnné
+- Multiple choice, fill-in, predict output, executable code exercises
+- Local browser progress, daily streak, XP without duplicate rewards
+- No backend or account. Code tasks compare output rather than proving the algorithm is correct.
+- Python runs in a Web Worker through pinned Pyodide 314.0.8, loaded from jsDelivr. No code sent to a grading server. First load needs internet.
+
+## Curriculum / Osnova
+
+00 foundations → 01 Python → 02 algorithms and data structures → 03 professional development → 04 databases and backend → 05 web and TypeScript → 06 C#, C++, Rust → 07 systems and security → 08 cloud and architecture → 09 AI and ML → 10 advanced computer science.
+
+Advanced topics branch into specialties. Only the first three lessons are implemented.
+
+## Publish / Publikace
+
+In GitHub repository **Settings → Pages**, select **Deploy from a branch → main → /docs → Save**. Expected project URL: https://michalmachalik.github.io/code-from-zero/ (once Pages is enabled). No build is required.
+
+For local development: from the repository root run `python -m http.server 8000 --directory docs` and open http://localhost:8000. Python exercises require a modern browser with WebAssembly and internet connectivity for the runtime.
+
+## Structure / Struktura
+
+- `docs/course.js` — bilingual content, stable exercise IDs, curriculum
+- `docs/app.js` — interaction, progress, and grading
+- `docs/python-worker.js` — Python execution with time limits
+- `docs/style.css` — responsive visual design
+- `docs/index.html` — site entry point
+- `docs/terms.html` — terms of use
+- `RIGHTS.md` — rights notice
+
+## Rights / Autorská práva
+
+© 2026 MichalMachalik. All rights reserved. Free to study; not open source. See [RIGHTS.md](RIGHTS.md).
