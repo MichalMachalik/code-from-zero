@@ -69,7 +69,7 @@ header { border-bottom: 1px solid var(--line); }
 nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .brand { display: inline-flex; align-items: center; gap: 9px; color: var(--fg); font-weight: 750; font-size: 1.13rem; letter-spacing: -.035em; text-decoration: none; }
 .stats { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-.brand img { display: block; width: 32px; height: 32px; object-fit: contain; flex: none; }
+.brand .aardvark-mark { display: block; width: 37px; height: 30px; flex: 0 0 37px; color: var(--fg); overflow: visible; }
 .preferences { display: flex; align-items: center; gap: 4px; }
 .preferences button { display: inline-flex; align-items: center; justify-content: center; width: 38px; min-height: 38px; padding: 5px; background: transparent; border: 1px solid transparent; box-shadow: none; }
 .preferences button:hover { background: var(--soft); border-color: var(--line); }
