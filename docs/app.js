@@ -1,9 +1,12 @@
 import {lessons,roadmap} from "./course.js";
 const KEY="cfz-progress-v1";
-const defaults=()=>({lang:"cs",solved:[],completed:[],dates:[]});
+const LANGUAGE_KEY="cfz-language-v1";
+const defaults=()=>({lang:"en",solved:[],completed:[],dates:[]});
 let state=defaults(), storageOK=true;
-try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved&&Array.isArray(saved.solved)&&Array.isArray(saved.completed)&&Array.isArray(saved.dates)){state={lang:saved.lang==="en"?"en":"cs",solved:[...new Set(saved.solved)],completed:[...new Set(saved.completed)],dates:[...new Set(saved.dates)]};}}catch{storageOK=false;}
+try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved&&Array.isArray(saved.solved)&&Array.isArray(saved.completed)&&Array.isArray(saved.dates)){state={lang:"en",solved:[...new Set(saved.solved)],completed:[...new Set(saved.completed)],dates:[...new Set(saved.dates)]};}}catch{storageOK=false;}
+try{state.lang=localStorage.getItem(LANGUAGE_KEY)==="cs"?"cs":"en";}catch{}
 const root=document.querySelector("#app");
+const languageButton=document.querySelector("#language");
 const THEME_KEY="cfz-theme-v1";
 const themeButton=document.querySelector("#theme");
 function applyTheme(mode,persist=false){
@@ -26,8 +29,8 @@ const btn=(txt,fn,cls="")=>{const b=el("button",cls,txt);b.type="button";b.oncli
 const p=(txt,cls="")=>el("p",cls,txt);
 const h=(tag,txt)=>el(tag,"",txt);
 const xp=()=>state.solved.filter(id=>lessons.some(l=>l.questions.some(q=>q.id===id))).length*10+state.completed.filter(id=>lessons.some(l=>l.id===id)).length*20;
-function header(){document.documentElement.lang=state.lang;applyTheme(document.documentElement.dataset.theme);document.querySelector("#skip").textContent=t("Přejít k obsahu","Skip to content");document.querySelector("#xp").textContent=xp()+" XP";document.querySelector("#streak").textContent=streak()+" "+t(streak()===1?"den v řadě":streak()>=2&&streak()<=4?"dny v řadě":"dní v řadě",streak()===1?"day streak":"day streak");for(const lang of ["cs","en"])document.querySelector("#"+lang).setAttribute("aria-pressed",String(state.lang===lang));document.querySelector("#copyright").textContent="© 2026 MichalMachalik · "+t("Všechna práva vyhrazena","All rights reserved");document.querySelector("#terms").textContent=t("Podmínky použití","Terms of use");document.querySelector("#terms").href="terms.html?lang="+state.lang;}
-for(const lang of ["cs","en"])document.querySelector("#"+lang).onclick=()=>{if(busy)return;state.lang=lang;save();render();};
+function header(){document.documentElement.lang=state.lang;applyTheme(document.documentElement.dataset.theme);document.querySelector("#skip").textContent=t("Přejít k obsahu","Skip to content");document.querySelector("#xp").textContent=xp()+" XP";document.querySelector("#streak").textContent=streak()+" "+t(streak()===1?"den v řadě":streak()>=2&&streak()<=4?"dny v řadě":"dní v řadě",streak()===1?"day streak":"day streak");const languageLabel=t("Přepnout na angličtinu","Switch to Czech");languageButton.setAttribute("aria-label",languageLabel);languageButton.setAttribute("title",languageLabel);document.querySelector("#copyright").textContent="© 2026 MichalMachalik · "+t("Všechna práva vyhrazena","All rights reserved");document.querySelector("#terms").textContent=t("Podmínky použití","Terms of use");document.querySelector("#terms").href="terms.html?lang="+state.lang;}
+languageButton.onclick=()=>{if(busy)return;state.lang=state.lang==="en"?"cs":"en";try{localStorage.setItem(LANGUAGE_KEY,state.lang);}catch{}save();render();};
 const unlocked=i=>i===0||state.completed.includes(lessons[i-1].id);
 function render(){header();root.replaceChildren();if(active===null)home();else if(step<0)intro();else if(step>=lessons[active].questions.length)complete();else game();}
 function home(){

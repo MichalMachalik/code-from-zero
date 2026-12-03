@@ -74,7 +74,9 @@ nav { min-height: 68px; display: flex; align-items: center; justify-content: spa
 .preferences button { display: inline-flex; align-items: center; justify-content: center; width: 38px; min-height: 38px; padding: 5px; background: transparent; border: 1px solid transparent; box-shadow: none; }
 .preferences button:hover { background: var(--soft); border-color: var(--line); }
 .flag-button svg { display: block; width: 24px; height: 16px; border: 1px solid #888; border-radius: 2px; box-sizing: content-box; }
-.preferences .flag-button[aria-pressed=true] { border-color: var(--control); background: var(--soft); box-shadow: none; }
+.flag-button .flag-cs { display: none; }
+:root[lang="cs"] .flag-button .flag-en { display: none; }
+:root[lang="cs"] .flag-button .flag-cs { display: block; }
 .preferences .theme-toggle { margin-left: 4px; color: var(--fg); }
 .theme-toggle svg { display: block; width: 21px; height: 21px; }
 .theme-toggle .sun-icon { display: none; }
