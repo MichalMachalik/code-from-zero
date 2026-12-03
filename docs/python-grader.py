@@ -37,7 +37,7 @@ def set_initial_price(tree, value):
     return tree
 
 
-def run_case(tree, inputs):
+def run_case(tree, inputs, case):
     out, err = LimitedOutput(), LimitedOutput()
     printed = False
 
@@ -53,7 +53,26 @@ def run_case(tree, inputs):
     except (Exception, SystemExit) as exc:
         return {"out": out.getvalue(), "err": err.getvalue(),
                 "error": f"{type(exc).__name__}: {exc}"[:8000], "printed": printed}
-    return {"out": out.getvalue(), "err": err.getvalue(), "printed": printed}
+    result = {"out": out.getvalue(), "err": err.getvalue(), "printed": printed}
+    # Check the final values requested by the exercise, not just stdout.
+    for name, expected in case.get("state", {}).items():
+        value = scope.get(name)
+        if type(value) is not type(expected) or value != expected:
+            return {**result, "stateMismatch": name, "stateExpected": expected}
+    # Call the named function with independent arguments: a correct printed
+    # value alone does not demonstrate that the function returns it.
+    check = case.get("functionCheck")
+    if check:
+        try:
+            with contextlib.redirect_stdout(LimitedOutput()), contextlib.redirect_stderr(LimitedOutput()):
+                value = scope[check["name"]](*copy.deepcopy(check["args"]))
+        except (Exception, SystemExit) as exc:
+            return {**result, "functionMismatch": check["name"],
+                    "functionError": f"{type(exc).__name__}: {exc}"[:8000]}
+        expected = check["expected"]
+        if type(value) is not type(expected) or value != expected:
+            return {**result, "functionMismatch": check["name"]}
+    return result
 
 
 def missing_requirement(nodes, req):
@@ -113,7 +132,7 @@ def grade(code, spec):
         elif kind == "price":
             inputs["price"] = case["price"]
             variant = set_initial_price(variant, case["price"])
-        actual = run_case(variant, inputs)
+        actual = run_case(variant, inputs, case)
         if i == 0:
             result.update(out=actual["out"], err=actual["err"])
         if "error" in actual:
@@ -123,6 +142,12 @@ def grade(code, spec):
         if actual["out"].removesuffix("\n") != case["expected"]:
             return {**result, "reason": "incorrect_output" if i == 0 else "not_general",
                     "failedCase": case, "actual": actual["out"]}
+        if "stateMismatch" in actual:
+            return {**result, "reason": "wrong_state", "name": actual["stateMismatch"],
+                    "expectedValue": actual["stateExpected"], "failedCase": case}
+        if "functionMismatch" in actual:
+            return {**result, "reason": "wrong_return", "name": actual["functionMismatch"],
+                    "functionError": actual.get("functionError"), "failedCase": case}
         result["passed"] += 1
     return {**result, "ok": True}
 

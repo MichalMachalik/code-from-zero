@@ -18,7 +18,7 @@ Beginner course expansion · 13 bilingual lessons · 116 challenges (40 executab
 - 01.03–01.12 Operators, types, strings, comparisons, conditions, for/while loops, lists, functions, debugging and final challenge / Operátory, typy, řetězce, porovnávání, podmínky, cykly, seznamy, funkce, ladění a závěrečná výzva
 - Multiple choice, fill-in, predict output, executable code exercises
 - Local browser progress, daily streak, XP without duplicate rewards
-- No backend or account. Python tasks check actual output and exercise-specific requirements using Python AST analysis and multiple test cases where appropriate. This is educational grading, not a proof of correctness or a security boundary.
+- No backend or account. Python tasks check actual output, exercise-specific AST requirements, multiple input cases, and (where required) final variable values and independent function return values. This is educational grading, not a proof of correctness or a security boundary.
 - Python runs in a Web Worker through pinned Pyodide 314.0.8, loaded from jsDelivr. No code sent to a grading server. First load needs internet.
 
 ## Curriculum / Osnova

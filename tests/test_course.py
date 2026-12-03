@@ -38,6 +38,31 @@ class CourseTests(unittest.TestCase):
                 self.assertTrue(result["ok"], result)
                 self.assertEqual(result["passed"], result["total"])
 
+    def test_real_state_and_return(self):
+        questions = {q["id"]: q for l in lessons for q in l["questions"]}
+        bad = {
+            "01-02-k": 'if False:\n    score = score + 5\nprint(score + 5)',
+            "01-02-l": 'total = 0\nprint(price * quantity + total)',
+            "01-10-g": 'if False:\n    items.append(value)\nprint([value][-1])',
+            "01-11-f": 'def double(x):\n    return n * 2\nprint(double(n))',
+            "01-11-g": 'def add(a, b):\n    return x + y\nprint(add(x, y))',
+            "01-11-h": 'def is_even(x):\n    return n % 2 == 0\nprint(is_even(n))',
+            "01-12-h": 'def positive_sum(items):\n    total = 0\n    for item in values:\n        if item > 0:\n            total += item\n    return total\nprint(positive_sum(values))',
+            "01-09-h": 'while False:\n    print(limit)\nprint("1\\n2\\n3")',
+        }
+        for qid, code in bad.items():
+            with self.subTest(qid=qid):
+                result = grader.grade(code, questions[qid]["grade"])
+                self.assertFalse(result["ok"], result)
+
+    def test_all_code_rejects_bad_syntax_and_wrong_output(self):
+        for lesson in lessons:
+            for q in lesson["questions"]:
+                if q["type"] == "code":
+                    with self.subTest(qid=q["id"]):
+                        self.assertFalse(grader.grade("print(", q["grade"])["ok"])
+                        self.assertFalse(grader.grade("print('WRONG')", q["grade"])["ok"])
+
     def test_fixed_answers_rejected(self):
         for lesson in lessons:
             for q in lesson["questions"]:

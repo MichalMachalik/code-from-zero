@@ -511,17 +511,17 @@ export const lessons = [
         "id": "01-01-g",
         "type": "predict",
         "prompt": {
-          "cs": "Co se vypíše na druhém řádku?",
-          "en": "What is printed on the second line?"
+          "cs": "Co se vypíše pouze na druhém řádku výstupu?",
+          "en": "What is printed on the second line of output only?"
         },
         "answer": "B",
         "hint": {
-          "cs": "Příkazy běží postupně.",
-          "en": "Statements execute in order."
+          "cs": "Každé běžné volání print() zakončí výstup novým řádkem. Otázka se ptá jen na druhý řádek.",
+          "en": "Each ordinary print() call ends its output with a newline. The question asks only for the second line."
         },
         "why": {
-          "cs": "Druhý print vypíše B.",
-          "en": "The second print displays B."
+          "cs": "První print() vypíše A na první řádek. Druhý print() vypíše B na druhý řádek.",
+          "en": "The first print() displays A on line one. The second print() displays B on line two."
         },
         "code": "print(\"A\")\nprint(\"B\")"
       },
@@ -664,15 +664,15 @@ export const lessons = [
     "notes": {
       "cs": [
         "Python je programovací jazyk. Funkce print() vypisuje hodnoty. Uvozovky označují text; čísla bez uvozovek lze počítat.",
-        "Příkazy na samostatných řádcích se vykonávají postupně. # zahajuje komentář, který Python ignoruje.",
+        "Příkazy na samostatných řádcích se vykonávají postupně. # zahajuje komentář, který Python ignoruje. Každé běžné volání print() zakončí výstup novým řádkem.",
         "+ sčítá čísla nebo spojuje text. * násobí čísla. Výrazy uvnitř print() se vyhodnotí před výpisem. Závorky a uvozovky musí být uzavřené."
       ],
       "en": [
         "Python is a programming language. The print() function displays values. Quotes delimit text; unquoted numbers can be calculated.",
-        "Statements on separate lines execute in order. # begins a comment that Python ignores.",
+        "Statements on separate lines execute in order. # begins a comment that Python ignores. By default, every print() call ends its output with a newline.",
         "+ adds numbers or joins text. * multiplies numbers. Expressions inside print() are evaluated before printing. Parentheses and quotes must be closed."
       ],
-      "example": "print(\"Hello\")\n# A comment\nprint(2 + 3)\n# Output: Hello, then 5"
+      "example": "print(\"A\")\nprint(\"B\")\n# Output:\n# A\n# B"
     }
   },
   {
@@ -1001,19 +1001,28 @@ export const lessons = [
               "inputs": {
                 "score": 10
               },
-              "expected": "15"
+              "expected": "15",
+              "state": {
+                "score": 15
+              }
             },
             {
               "inputs": {
                 "score": 0
               },
-              "expected": "5"
+              "expected": "5",
+              "state": {
+                "score": 5
+              }
             },
             {
               "inputs": {
                 "score": 32
               },
-              "expected": "37"
+              "expected": "37",
+              "state": {
+                "score": 37
+              }
             }
           ]
         }
@@ -1070,21 +1079,30 @@ export const lessons = [
                 "price": 20,
                 "quantity": 4
               },
-              "expected": "80"
+              "expected": "80",
+              "state": {
+                "total": 80
+              }
             },
             {
               "inputs": {
                 "price": 9,
                 "quantity": 3
               },
-              "expected": "27"
+              "expected": "27",
+              "state": {
+                "total": 27
+              }
             },
             {
               "inputs": {
                 "price": 2,
                 "quantity": 0
               },
-              "expected": "0"
+              "expected": "0",
+              "state": {
+                "total": 0
+              }
             }
           ]
         }
@@ -1094,12 +1112,14 @@ export const lessons = [
       "cs": [
         "Přiřazení = spojí jméno proměnné s hodnotou. == testuje rovnost. Jména rozlišují malá a velká písmena.",
         "Python nejdříve vyhodnotí pravou stranu přiřazení a pak přiřadí výsledek jménu vlevo. Hodnotu můžeš později změnit.",
-        "Používej výstižná jména: price, quantity, total. Výpočet s proměnnými může fungovat pro různé vstupy."
+        "Používej výstižná jména: price, quantity, total. Výpočet s proměnnými může fungovat pro různé vstupy.",
+        "Zkrácený zápis score += 5 je zde ekvivalentní score = score + 5."
       ],
       "en": [
         "Assignment = associates a variable name with a value. == tests equality. Names are case-sensitive.",
         "Python evaluates the right-hand side of an assignment first, then binds the result to the name on the left. You can change the value later.",
-        "Use descriptive names: price, quantity, total. Calculations with variables can work for different inputs."
+        "Use descriptive names: price, quantity, total. Calculations with variables can work for different inputs.",
+        "For numbers, score += 5 is shorthand for score = score + 5."
       ],
       "example": "points = 4\npoints = points + 2\nprint(points)  # 6"
     }
@@ -1770,8 +1790,8 @@ export const lessons = [
         "id": "01-05-b",
         "type": "predict",
         "prompt": {
-          "cs": "Co vypíše len()?",
-          "en": "What does len() print?"
+          "cs": "Co tento program vypíše?",
+          "en": "What does this program print?"
         },
         "answer": "4",
         "hint": {
@@ -2642,11 +2662,13 @@ export const lessons = [
     "notes": {
       "cs": [
         "for prochází hodnoty jednu po druhé. range(n) poskytuje čísla 0 až n-1; range(1, n+1) čísla 1 až n. Pravá hranice se nezapočítává.",
-        "Proměnná cyklu se při každém průchodu mění. Součet počítej v total, které začíná na 0 a v každém průchodu se zvyšuje."
+        "Proměnná cyklu se při každém průchodu mění. Součet počítej v total, které začíná na 0 a v každém průchodu se zvyšuje.",
+        "total += i je zkrácený zápis total = total + i pro tento číselný součet."
       ],
       "en": [
         "for visits values one by one. range(n) gives 0 through n-1; range(1, n+1) gives 1 through n. The right boundary is excluded.",
-        "The loop variable changes each iteration. Accumulate a sum in total, starting at 0 and increasing on each pass."
+        "The loop variable changes each iteration. Accumulate a sum in total, starting at 0 and increasing on each pass.",
+        "For this numeric sum, total += i is shorthand for total = total + i."
       ],
       "example": "total = 0\nfor i in range(1, 4):\n    total = total + i\nprint(total)  # 6"
     },
@@ -2959,11 +2981,13 @@ export const lessons = [
     "notes": {
       "cs": [
         "while opakuje odsazený blok, dokud platí podmínka. Podmínku kontroluje před každým průchodem. Pokud je od začátku nepravdivá, blok neproběhne ani jednou.",
-        "Měň hodnotu ovlivňující podmínku, jinak může vzniknout nekonečný cyklus. break ukončí nejbližší cyklus."
+        "Měň hodnotu ovlivňující podmínku, jinak může vzniknout nekonečný cyklus. break ukončí nejbližší cyklus.",
+        "U čísel lze použít také n -= 1 místo n = n - 1 a value *= 2 místo value = value * 2."
       ],
       "en": [
         "while repeats an indented block while a condition is true. The condition is checked before each iteration. If false initially, the block never runs.",
-        "Change a value affecting the condition; otherwise an infinite loop may occur. break exits the nearest loop."
+        "Change a value affecting the condition; otherwise an infinite loop may occur. break exits the nearest loop.",
+        "For numbers, n -= 1 is shorthand for n = n - 1 and value *= 2 for value = value * 2."
       ],
       "example": "n = 3\nwhile n > 0:\n    print(n)\n    n = n - 1"
     },
@@ -3191,8 +3215,8 @@ export const lessons = [
         "id": "01-09-h",
         "type": "code",
         "prompt": {
-          "cs": "Oprav cyklus, aby vypsal 1, 2, 3 na samostatných řádcích a skončil. Zachovej while.",
-          "en": "Fix the loop to print 1, 2, 3 on separate lines and terminate. Keep while."
+          "cs": "Oprav cyklus, aby vypsal čísla od 1 do připravené hodnoty limit včetně, každé na vlastním řádku, a skončil. Zachovej while.",
+          "en": "Fix the loop so it prints 1 through the provided limit, one number per line, and terminates. Keep while."
         },
         "answer": "1\n2\n3",
         "hint": {
@@ -3203,8 +3227,8 @@ export const lessons = [
           "cs": "Změna řídicí proměnné zabrání nekonečnému cyklu.",
           "en": "Updating the control variable prevents an infinite loop."
         },
-        "starter": "i = 1\nwhile i <= 3:\n    print(i)\n",
-        "code": "",
+        "starter": "i = 1\nwhile i <= limit:\n    print(i)\n",
+        "code": "limit = 3",
         "grade": {
           "kind": "exercise",
           "requirements": [
@@ -3213,14 +3237,32 @@ export const lessons = [
               "label": "while"
             },
             {
+              "load": "limit",
+              "label": "limit"
+            },
+            {
               "call": "print",
               "label": "print()"
             }
           ],
           "cases": [
             {
-              "inputs": {},
+              "inputs": {
+                "limit": 3
+              },
               "expected": "1\n2\n3"
+            },
+            {
+              "inputs": {
+                "limit": 1
+              },
+              "expected": "1"
+            },
+            {
+              "inputs": {
+                "limit": 5
+              },
+              "expected": "1\n2\n3\n4\n5"
             }
           ]
         }
@@ -3466,14 +3508,26 @@ export const lessons = [
                 ],
                 "value": 9
               },
-              "expected": "9"
+              "expected": "9",
+              "state": {
+                "items": [
+                  1,
+                  2,
+                  9
+                ]
+              }
             },
             {
               "inputs": {
                 "items": [],
                 "value": 5
               },
-              "expected": "5"
+              "expected": "5",
+              "state": {
+                "items": [
+                  5
+                ]
+              }
             },
             {
               "inputs": {
@@ -3482,7 +3536,13 @@ export const lessons = [
                 ],
                 "value": 0
               },
-              "expected": "0"
+              "expected": "0",
+              "state": {
+                "items": [
+                  8,
+                  0
+                ]
+              }
             }
           ]
         }
@@ -3732,19 +3792,40 @@ export const lessons = [
               "inputs": {
                 "n": 4
               },
-              "expected": "8"
+              "expected": "8",
+              "functionCheck": {
+                "name": "double",
+                "args": [
+                  -8
+                ],
+                "expected": -16
+              }
             },
             {
               "inputs": {
                 "n": 0
               },
-              "expected": "0"
+              "expected": "0",
+              "functionCheck": {
+                "name": "double",
+                "args": [
+                  13
+                ],
+                "expected": 26
+              }
             },
             {
               "inputs": {
                 "n": -3
               },
-              "expected": "-6"
+              "expected": "-6",
+              "functionCheck": {
+                "name": "double",
+                "args": [
+                  2
+                ],
+                "expected": 4
+              }
             }
           ]
         }
@@ -3805,21 +3886,45 @@ export const lessons = [
                 "x": 2,
                 "y": 7
               },
-              "expected": "9"
+              "expected": "9",
+              "functionCheck": {
+                "name": "add",
+                "args": [
+                  6,
+                  9
+                ],
+                "expected": 15
+              }
             },
             {
               "inputs": {
                 "x": -3,
                 "y": 2
               },
-              "expected": "-1"
+              "expected": "-1",
+              "functionCheck": {
+                "name": "add",
+                "args": [
+                  3,
+                  -5
+                ],
+                "expected": -2
+              }
             },
             {
               "inputs": {
                 "x": 0,
                 "y": 0
               },
-              "expected": "0"
+              "expected": "0",
+              "functionCheck": {
+                "name": "add",
+                "args": [
+                  -10,
+                  4
+                ],
+                "expected": -6
+              }
             }
           ]
         }
@@ -3875,25 +3980,53 @@ export const lessons = [
               "inputs": {
                 "n": 6
               },
-              "expected": "True"
+              "expected": "True",
+              "functionCheck": {
+                "name": "is_even",
+                "args": [
+                  3
+                ],
+                "expected": false
+              }
             },
             {
               "inputs": {
                 "n": 7
               },
-              "expected": "False"
+              "expected": "False",
+              "functionCheck": {
+                "name": "is_even",
+                "args": [
+                  12
+                ],
+                "expected": true
+              }
             },
             {
               "inputs": {
                 "n": 0
               },
-              "expected": "True"
+              "expected": "True",
+              "functionCheck": {
+                "name": "is_even",
+                "args": [
+                  -7
+                ],
+                "expected": false
+              }
             },
             {
               "inputs": {
                 "n": -3
               },
-              "expected": "False"
+              "expected": "False",
+              "functionCheck": {
+                "name": "is_even",
+                "args": [
+                  8
+                ],
+                "expected": true
+              }
             }
           ]
         }
@@ -4334,13 +4467,34 @@ export const lessons = [
                   0
                 ]
               },
-              "expected": "10"
+              "expected": "10",
+              "functionCheck": {
+                "name": "positive_sum",
+                "args": [
+                  [
+                    3,
+                    -2,
+                    8
+                  ]
+                ],
+                "expected": 11
+              }
             },
             {
               "inputs": {
                 "values": []
               },
-              "expected": "0"
+              "expected": "0",
+              "functionCheck": {
+                "name": "positive_sum",
+                "args": [
+                  [
+                    -1,
+                    -5
+                  ]
+                ],
+                "expected": 0
+              }
             },
             {
               "inputs": {
@@ -4349,7 +4503,18 @@ export const lessons = [
                   -4
                 ]
               },
-              "expected": "0"
+              "expected": "0",
+              "functionCheck": {
+                "name": "positive_sum",
+                "args": [
+                  [
+                    2,
+                    4,
+                    0
+                  ]
+                ],
+                "expected": 6
+              }
             },
             {
               "inputs": {
@@ -4359,7 +4524,18 @@ export const lessons = [
                   5
                 ]
               },
-              "expected": "8"
+              "expected": "8",
+              "functionCheck": {
+                "name": "positive_sum",
+                "args": [
+                  [
+                    10,
+                    0,
+                    -1
+                  ]
+                ],
+                "expected": 10
+              }
             }
           ]
         }
