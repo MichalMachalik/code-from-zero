@@ -17,7 +17,7 @@ Early prototype v0.1 · 3 bilingual lessons · 16 challenges · 11-level curricu
 - 01.02 Variables / Proměnné
 - Multiple choice, fill-in, predict output, executable code exercises
 - Local browser progress, daily streak, XP without duplicate rewards
-- No backend or account. Code tasks compare output rather than proving the algorithm is correct.
+- No backend or account. Python tasks check actual output and exercise-specific requirements using Python AST analysis and multiple test cases where appropriate. This is educational grading, not a proof of correctness or a security boundary.
 - Python runs in a Web Worker through pinned Pyodide 314.0.8, loaded from jsDelivr. No code sent to a grading server. First load needs internet.
 
 ## Curriculum / Osnova
@@ -37,6 +37,8 @@ For local development: from the repository root run `python -m http.server 8000 
 - `docs/course.js` — bilingual content, stable exercise IDs, curriculum
 - `docs/app.js` — interaction, progress, and grading
 - `docs/python-worker.js` — Python execution with time limits
+- `docs/python-grader.py` — exercise-specific syntax-tree checks and test cases
+- `tests/test_python_grader.py` — regression tests; run `python -m unittest discover -s tests`
 - `docs/style.css` — responsive visual design
 - `docs/index.html` — site entry point
 - `docs/terms.html` — terms of use

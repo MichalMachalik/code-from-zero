@@ -241,8 +241,8 @@ export const lessons = [
         "id": "01-01-e",
         "type": "code",
         "prompt": {
-          "cs": "Napiš program, který vypíše přesně: Python",
-          "en": "Write a program that prints exactly: Python"
+          "cs": "Pomocí print() vypiš přesně text: Python",
+          "en": "Use print() to display exactly: Python"
         },
         "answer": "Python",
         "starter": "",
@@ -251,16 +251,24 @@ export const lessons = [
           "en": "Try print(\"Python\")."
         },
         "why": {
-          "cs": "Tvůj vlastní kód se spustil v Pythonu a vypsal požadovaný text.",
-          "en": "Your own code ran in Python and printed the requested text."
+          "cs": "Použil jsi print() a program vypsal přesně požadovaný text.",
+          "en": "You used print() and the program displayed exactly the requested text."
+        },
+        "grade": {
+          "kind": "text",
+          "cases": [
+            {
+              "expected": "Python"
+            }
+          ]
         }
       },
       {
         "id": "01-01-f",
         "type": "code",
         "prompt": {
-          "cs": "Vypočítej a vypiš výsledek 6 × 7.",
-          "en": "Calculate and print the result of 6 × 7."
+          "cs": "Pomocí operátoru * vypočítej 6 × 7 a výsledek vypiš funkcí print().",
+          "en": "Use the * operator to calculate 6 × 7 and display the result with print()."
         },
         "answer": "42",
         "starter": "print(",
@@ -269,8 +277,28 @@ export const lessons = [
           "en": "In Python, * means multiplication. Remember to close the parenthesis."
         },
         "why": {
-          "cs": "Výstup je 42. Kontrolujeme výstup, ne přesný zápis řešení.",
-          "en": "The output is 42. We check output, not the exact spelling of the solution."
+          "cs": "Použil jsi násobení a výpočet funguje i po změně obou čísel.",
+          "en": "You used multiplication, and the calculation also works when both numbers change."
+        },
+        "grade": {
+          "kind": "multiply",
+          "cases": [
+            {
+              "a": 6,
+              "b": 7,
+              "expected": "42"
+            },
+            {
+              "a": 8,
+              "b": 9,
+              "expected": "72"
+            },
+            {
+              "a": 4,
+              "b": 11,
+              "expected": "44"
+            }
+          ]
         }
       }
     ]
@@ -375,8 +403,8 @@ export const lessons = [
         "id": "01-02-e",
         "type": "code",
         "prompt": {
-          "cs": "Vypočítej cenu tří položek a vypiš výsledek. Použij připravenou proměnnou price.",
-          "en": "Calculate and print the price of three items. Use the provided price variable."
+          "cs": "Vynásob připravenou proměnnou price třemi a výsledek vypiš funkcí print(). Neměň počáteční hodnotu price = 20; kontrola vyzkouší i jiné ceny.",
+          "en": "Multiply the provided price variable by three and display the result with print(). Keep the initial price = 20; the grader will also test other prices."
         },
         "answer": "60",
         "starter": "price = 20\n# Your code here\n",
@@ -385,8 +413,29 @@ export const lessons = [
           "en": "print(price * 3)"
         },
         "why": {
-          "cs": "Výstup 60 je správný. Úloha ověřuje výsledek, nikoli použití proměnné.",
-          "en": "Output 60 is correct. The task checks the result, not whether a variable was used."
+          "cs": "Použil jsi proměnnou a násobení. Výpočet funguje pro všechny čtyři testované ceny, nejen pro 20.",
+          "en": "You used the variable and multiplication. Your calculation works for all four tested prices, not just 20."
+        },
+        "grade": {
+          "kind": "price",
+          "cases": [
+            {
+              "price": 20,
+              "expected": "60"
+            },
+            {
+              "price": 7,
+              "expected": "21"
+            },
+            {
+              "price": 125,
+              "expected": "375"
+            },
+            {
+              "price": 0,
+              "expected": "0"
+            }
+          ]
         }
       }
     ]

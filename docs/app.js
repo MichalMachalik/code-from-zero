@@ -1,4 +1,4 @@
-import {lessons,roadmap} from "./course.js";
+import {lessons,roadmap} from "./course.js?v=20261203-07";
 const KEY="cfz-progress-v1";
 const LANGUAGE_KEY="cfz-language-v1";
 const defaults=()=>({lang:"en",solved:[],completed:[],dates:[]});
@@ -72,15 +72,39 @@ function game(){
  const feedback=el("div","feedback");feedback.hidden=true;feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");add(box,feedback);
  const actions=el("div","actions"),hintBtn=btn(t("Nápověda","Hint"),()=>{hintOpen=!hintOpen;hint.hidden=!hintOpen;hintBtn.setAttribute("aria-expanded",String(hintOpen));});hintBtn.setAttribute("aria-expanded",String(hintOpen));
  const check=btn(t("Zkontrolovat","Check"),submit,"primary");check.disabled=q.type==="choice"?selected===null:!input.value.trim();add(actions,hintBtn,check);add(box,actions);add(root,box);
- function result(ok,detail=""){busy=false;header();feedback.hidden=false;feedback.className="feedback "+(ok?"good":"bad");feedback.textContent=(ok?t("✓ Správně. ","✓ Correct. ")+tr(q.why):t("Nesprávně. Zkus to znovu.","Incorrect. Try again."))+(detail?"\n\n"+detail:"");if(ok){checked=true;award(q);if(l.questions.every(item=>state.solved.includes(item.id))&&!state.completed.includes(l.id)){state.completed.push(l.id);save();header();}choices.forEach(b=>b.disabled=true);if(input)input.disabled=true;check.textContent=t("Pokračovat →","Continue →");check.disabled=false;progress.value=step+1;check.onclick=next;}else{if(input)input.disabled=false;choices.forEach(b=>b.disabled=false);check.textContent=t("Zkontrolovat","Check");check.disabled=false;}check.focus();}
+ function result(ok,detail="",systemError=false){busy=false;header();feedback.hidden=false;feedback.className="feedback "+(ok?"good":"bad");feedback.textContent=(ok?t("✓ Správně. ","✓ Correct. ")+tr(q.why):systemError?t("Kontrolu se nepodařilo spustit. Zkus to znovu.","The grader could not run. Try again."):t("Nesprávně. Zkus to znovu.","Incorrect. Try again."))+(detail?"\n\n"+detail:"");if(ok){checked=true;award(q);if(l.questions.every(item=>state.solved.includes(item.id))&&!state.completed.includes(l.id)){state.completed.push(l.id);save();header();}choices.forEach(b=>b.disabled=true);if(input)input.disabled=true;check.textContent=t("Pokračovat →","Continue →");check.disabled=false;progress.value=step+1;check.onclick=next;}else{if(input)input.disabled=false;choices.forEach(b=>b.disabled=false);check.textContent=t("Zkontrolovat","Check");check.disabled=false;}check.focus();}
  async function submit(){if(checked||busy)return;if(q.type==="choice"){if(selected!==null)result(selected===q.answer);return;}answer=input.value;if(!answer.trim())return;if(q.type!=="code"){result(answer.trim()===q.answer);return;}
  busy=true;input.disabled=true;check.disabled=true;feedback.hidden=false;feedback.className="feedback";feedback.textContent=t("Spouštím Python…","Running Python…");const token=++runId;
- try{const r=await runPython(answer,msg=>{if(token===runId)feedback.textContent=msg;});if(token!==runId)return;if(r.error){result(false,r.error);return;}const actual=(r.out||"").replace(/\r\n/g,"\n").trimEnd();result(actual===q.answer,t("Výstup:","Output:")+"\n"+(actual||t("(prázdný)","(empty)"))+(r.err?"\n"+r.err:""));}catch(e){if(token!==runId)return;result(false,String(e.message||e));}
+ try{const r=await runPython(answer,q.grade,msg=>{if(token===runId)feedback.textContent=msg;});if(token!==runId)return;if(r.internalError){result(false,r.internalError,true);return;}result(r.ok===true,gradeFeedback(r));}catch(e){if(token!==runId)return;result(false,String(e.message||e),true);}
  }
  if(checked){feedback.hidden=false;feedback.className="feedback good";feedback.textContent=t("✓ Správně. ","✓ Correct. ")+tr(q.why);choices.forEach(b=>b.disabled=true);if(input)input.disabled=true;check.textContent=t("Pokračovat →","Continue →");check.disabled=false;check.onclick=next;}
 }
-function runPython(code,status){return new Promise((resolve,reject)=>{let timer,settled=false;const w=new Worker(new URL("./python-worker.js",import.meta.url),{type:"module"});worker=w;function finish(err,r){if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(worker===w)worker=null;if(err)reject(err);else resolve(r);}
+function gradeFeedback(r){
+ const messages={
+  need_multiplication:t("Použij operátor násobení *. Nestačí vypsat hotový výsledek.","Use the multiplication operator *. Printing a hard-coded answer is not enough."),
+  need_price:t("Použij hodnotu proměnné price ve výpočtu, nikoli pevně zadanou cenu.","Use the value of the price variable in your calculation, not a hard-coded price."),
+  need_print:t("Výsledek vypiš pomocí print().","Display the result with print()."),
+  incorrect_output:t("Výstup neodpovídá očekávanému výsledku.","The output does not match the expected result."),
+  not_general:t("Původní výsledek je správný, ale po změně vstupních hodnot řešení nefunguje.","The original result is correct, but the solution fails when the input values change."),
+  python_error:t("Python při kontrole narazil na chybu.","Python encountered an error during grading.")
+ };
+ const parts=[];
+ const output=value=>String(value??"").replace(/\r\n/g,"\n").replace(/\n$/,"")||t("(prázdný)","(empty)");
+ if(!r.ok&&messages[r.reason])parts.push(messages[r.reason]);
+ if(r.error)parts.push(r.error);
+ if(r.failedCase&&["incorrect_output","not_general","python_error"].includes(r.reason)){
+  const c=r.failedCase;
+  if(c.price!==undefined)parts.push(t("Testovaná cena: ","Tested price: ")+c.price);
+  else if(c.a!==undefined)parts.push(t("Testovaný výpočet: ","Tested calculation: ")+c.a+" × "+c.b);
+  if(r.actual!==undefined)parts.push(t("Očekávaný výstup: ","Expected output: ")+c.expected+"\n"+t("Tvůj výstup: ","Your output: ")+output(r.actual));
+ }
+ if(r.ok)parts.push(t("Výstup:","Output:")+"\n"+output(r.out));
+ if(Number.isInteger(r.passed)&&Number.isInteger(r.total))parts.push(t("Úspěšné testy: ","Tests passed: ")+r.passed+"/"+r.total);
+ if(r.err&&r.ok)parts.push(r.err);
+ return parts.join("\n\n");
+}
+function runPython(code,spec,status){return new Promise((resolve,reject)=>{let timer,settled=false;const w=new Worker(new URL("./python-worker.js?v=20261203-07",import.meta.url),{type:"module"});worker=w;function finish(err,r){if(settled)return;settled=true;clearTimeout(timer);w.terminate();if(worker===w)worker=null;if(err)reject(err);else resolve(r);}
 timer=setTimeout(()=>finish(new Error(t("Načítání Pythonu překročilo limit. Zkus to znovu.","Python loading timed out. Try again."))),90000);
 w.onerror=()=>finish(new Error(t("Python se nepodařilo načíst. Zkontroluj internet a podporu prohlížeče.","Python failed to load. Check your connection and browser support.")));
-w.onmessage=({data})=>{if(data.ready){clearTimeout(timer);status(t("Python načten. Vyhodnocuji kód…","Python loaded. Evaluating code…"));timer=setTimeout(()=>finish(new Error(t("Program překročil 5 sekund. Zkontroluj například nekonečný cyklus.","Program exceeded 5 seconds. Check for an infinite loop."))),5000);}else finish(null,data);};w.postMessage({code});});}
+w.onmessage=({data})=>{if(data.ready){clearTimeout(timer);status(t("Python načten. Vyhodnocuji kód…","Python loaded. Evaluating code…"));timer=setTimeout(()=>finish(new Error(t("Program překročil 5 sekund. Zkontroluj například nekonečný cyklus.","Program exceeded 5 seconds. Check for an infinite loop."))),5000);}else finish(null,data);};w.postMessage({code,spec});});}
 render();

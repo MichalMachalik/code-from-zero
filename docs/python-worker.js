@@ -1,21 +1,28 @@
-// The interpreter runs in the student's browser, not on a server.
+// Execute and grade in the student's browser, not on a server.
 import { loadPyodide } from "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.mjs";
-const ready = loadPyodide();
+const ready = Promise.all([
+  loadPyodide(),
+  fetch(new URL("./python-grader.py?v=20261203-07", import.meta.url)).then(response => {
+    if (!response.ok) throw new Error("Python grader could not be loaded");
+    return response.text();
+  })
+]);
 self.onmessage = async ({data}) => {
-  let out = "", err = "";
   try {
-    const py = await ready;
+    const [py, grader] = await ready;
     self.postMessage({ready:true});
-    const add = (old, value) => (old + value + "\n").slice(0, 8000);
-    py.setStdout({batched: s => { out = add(out,s); }});
-    py.setStderr({batched: s => { err = add(err,s); }});
     const dict = py.globals.get("dict");
     const globals = dict();
     try {
-      await py.runPythonAsync(data.code, {globals});
-      self.postMessage({out,err});
+      if (!data.spec || !Array.isArray(data.spec.cases) || !data.spec.cases.length) {
+        throw new Error("Exercise has no grading specification");
+      }
+      globals.set("__cfz_code", data.code);
+      globals.set("__cfz_spec_json", JSON.stringify(data.spec));
+      const result = await py.runPythonAsync(grader + "\ngrade_json(__cfz_code, __cfz_spec_json)", {globals});
+      self.postMessage(JSON.parse(result));
     } finally { globals.destroy(); dict.destroy(); }
   } catch (e) {
-    self.postMessage({error:String(e).slice(0,8000),out,err});
+    self.postMessage({internalError:String(e).slice(0,8000)});
   }
 };

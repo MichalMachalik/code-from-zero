@@ -2,3 +2,4 @@
 /docs/**/*.js -linguist-documentation
 /docs/**/*.html -linguist-documentation
 /docs/**/*.css -linguist-documentation
+/docs/**/*.py -linguist-documentation
