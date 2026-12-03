@@ -4,6 +4,16 @@ const defaults=()=>({lang:"cs",solved:[],completed:[],dates:[]});
 let state=defaults(), storageOK=true;
 try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved&&Array.isArray(saved.solved)&&Array.isArray(saved.completed)&&Array.isArray(saved.dates)){state={lang:saved.lang==="en"?"en":"cs",solved:[...new Set(saved.solved)],completed:[...new Set(saved.completed)],dates:[...new Set(saved.dates)]};}}catch{storageOK=false;}
 const root=document.querySelector("#app");
+const THEME_KEY="cfz-theme-v1";
+const themeButton=document.querySelector("#theme");
+function applyTheme(mode,persist=false){
+ const theme=mode==="dark"?"dark":"light";
+ document.documentElement.dataset.theme=theme;
+ if(persist){try{localStorage.setItem(THEME_KEY,theme);}catch{}}
+ const label=theme==="dark"?t("Přepnout na světlý režim","Switch to light mode"):t("Přepnout na tmavý režim","Switch to dark mode");
+ themeButton.setAttribute("aria-label",label);themeButton.setAttribute("title",label);themeButton.setAttribute("aria-pressed",String(theme==="dark"));
+}
+themeButton.onclick=()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark",true);
 let active=null,step=0,selected=null,answer="",hintOpen=false,checked=false,busy=false,worker=null,runId=0;
 const t=(cs,en)=>state.lang==="cs"?cs:en;
 const tr=o=>o[state.lang];
@@ -16,7 +26,7 @@ const btn=(txt,fn,cls="")=>{const b=el("button",cls,txt);b.type="button";b.oncli
 const p=(txt,cls="")=>el("p",cls,txt);
 const h=(tag,txt)=>el(tag,"",txt);
 const xp=()=>state.solved.filter(id=>lessons.some(l=>l.questions.some(q=>q.id===id))).length*10+state.completed.filter(id=>lessons.some(l=>l.id===id)).length*20;
-function header(){document.documentElement.lang=state.lang;document.querySelector("#skip").textContent=t("Přejít k obsahu","Skip to content");document.querySelector("#xp").textContent=xp()+" XP";document.querySelector("#streak").textContent=streak()+" "+t(streak()===1?"den v řadě":streak()>=2&&streak()<=4?"dny v řadě":"dní v řadě",streak()===1?"day streak":"day streak");for(const lang of ["cs","en"])document.querySelector("#"+lang).setAttribute("aria-pressed",String(state.lang===lang));document.querySelector("#copyright").textContent="© 2026 MichalMachalik · "+t("Všechna práva vyhrazena","All rights reserved");document.querySelector("#terms").textContent=t("Podmínky použití","Terms of use");document.querySelector("#terms").href="terms.html?lang="+state.lang;}
+function header(){document.documentElement.lang=state.lang;applyTheme(document.documentElement.dataset.theme);document.querySelector("#skip").textContent=t("Přejít k obsahu","Skip to content");document.querySelector("#xp").textContent=xp()+" XP";document.querySelector("#streak").textContent=streak()+" "+t(streak()===1?"den v řadě":streak()>=2&&streak()<=4?"dny v řadě":"dní v řadě",streak()===1?"day streak":"day streak");for(const lang of ["cs","en"])document.querySelector("#"+lang).setAttribute("aria-pressed",String(state.lang===lang));document.querySelector("#copyright").textContent="© 2026 MichalMachalik · "+t("Všechna práva vyhrazena","All rights reserved");document.querySelector("#terms").textContent=t("Podmínky použití","Terms of use");document.querySelector("#terms").href="terms.html?lang="+state.lang;}
 for(const lang of ["cs","en"])document.querySelector("#"+lang).onclick=()=>{if(busy)return;state.lang=lang;save();render();};
 const unlocked=i=>i===0||state.completed.includes(lessons[i-1].id);
 function render(){header();root.replaceChildren();if(active===null)home();else if(step<0)intro();else if(step>=lessons[active].questions.length)complete();else game();}
