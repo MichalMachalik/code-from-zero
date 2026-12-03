@@ -1,0 +1,4 @@
+# GitHub Pages application source, not documentation.
+/docs/**/*.js -linguist-documentation
+/docs/**/*.html -linguist-documentation
+/docs/**/*.css -linguist-documentation
