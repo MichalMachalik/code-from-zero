@@ -1,8 +1,8 @@
 # Code from Zero
 
-[![Otevřít akademii / Open academy](https://img.shields.io/badge/OTEV%C5%98%C3%8DT%20AKADEMII%20%2F%20OPEN%20ACADEMY-087B57?style=for-the-badge&logo=github&logoColor=white)](https://michalmachalik.github.io/code-from-zero/)
-
 **Free bilingual interactive programming academy | Bezplatná dvojjazyčná interaktivní akademie programování**
+
+[![Open Code from Zero academy / Otevřít akademii](readme-assets/open-academy.svg)](https://michalmachalik.github.io/code-from-zero/)
 
 Learn by doing: short challenges, immediate feedback, real Python execution, XP and unlockable lessons. From the first line of code to advanced computer science and software engineering.
 
