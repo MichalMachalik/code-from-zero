@@ -3,3 +3,20 @@
 /docs/**/*.html -linguist-documentation
 /docs/**/*.css -linguist-documentation
 /docs/**/*.py -linguist-documentation
+
+# First-party source and authored configuration (GitHub Linguist).
+*.js linguist-language=JavaScript linguist-detectable -linguist-documentation
+*.mjs linguist-language=JavaScript linguist-detectable -linguist-documentation
+*.ts linguist-language=TypeScript linguist-detectable -linguist-documentation
+*.py linguist-language=Python linguist-detectable -linguist-documentation
+*.html linguist-language=HTML linguist-detectable -linguist-documentation
+*.css linguist-language=CSS linguist-detectable -linguist-documentation
+/.github/workflows/*.yml linguist-language=YAML linguist-detectable -linguist-documentation
+/package.json linguist-language=JSON linguist-detectable -linguist-documentation
+/tsconfig.json linguist-language=JSON linguist-detectable -linguist-documentation
+
+# Generated output, dependency code and non-source data.
+/docs/progress.js linguist-generated
+/tests/course_solutions.json -linguist-detectable
+package-lock.json linguist-generated
+/readme-assets/** linguist-documentation
