@@ -10,13 +10,16 @@ Uč se hraním: krátké výzvy, okamžitá zpětná vazba, skutečný Python, X
 
 ## Status / Stav
 
-Beginner course expansion · 13 bilingual lessons · 116 challenges (40 executable Python exercises) · 11-level curriculum.
+Beginner course expansion · 27 bilingual lessons · 250 challenges (107 executable Python exercises) · 11-level curriculum.
 
 - 00.01 Computing foundations / Základy informatiky
 - 01.01 First Python program / První Python program
 - 01.02 Variables / Proměnné
 - 01.03–01.12 Operators, types, strings, comparisons, conditions, for/while loops, lists, functions, debugging and final challenge / Operátory, typy, řetězce, porovnávání, podmínky, cykly, seznamy, funkce, ladění a závěrečná výzva
-- Multiple choice, fill-in, predict output, executable code exercises
+- 01.13–01.23 Input, dictionaries, tuples, sets, slicing, sorting, comprehensions, exceptions, modules, files, JSON, functions, classes and tests / Vstup, slovníky, n-tice, množiny, řezy, řazení, comprehension, výjimky, moduly, soubory, JSON, funkce, třídy a testy
+- 01.24–01.26 Calculator, inventory and budget projects / Projekty kalkulačka, sklad a rozpočet
+- Multiple choice, fill-in, predict output, executable code exercises; progressive hints with explicit example solution
+- Review mistakes after solving them, without duplicate XP; keyboard-friendly Python editor
 - Local browser progress, daily streak, XP without duplicate rewards
 - No backend or account. Python tasks check actual output, exercise-specific AST requirements, multiple input cases, and (where required) final variable values and independent function return values. This is educational grading, not a proof of correctness or a security boundary.
 - Python runs in a Web Worker through pinned Pyodide 314.0.8, loaded from jsDelivr. No code sent to a grading server. First load needs internet.
@@ -25,7 +28,7 @@ Beginner course expansion · 13 bilingual lessons · 116 challenges (40 executab
 
 00 foundations → 01 Python → 02 algorithms and data structures → 03 professional development → 04 databases and backend → 05 web and TypeScript → 06 C#, C++, Rust → 07 systems and security → 08 cloud and architecture → 09 AI and ML → 10 advanced computer science.
 
-Advanced topics branch into specialties. The initial 13 lessons cover foundational computing and introductory Python. Later areas remain planned. Existing exercise IDs and earned XP are retained when lessons are expanded.
+Advanced topics branch into specialties. The initial 27 lessons cover foundational computing and beginner Python through practical projects. Later areas remain planned. Existing exercise IDs and earned XP are retained when lessons are expanded.
 
 ## Publish / Publikace
 
@@ -42,6 +45,8 @@ For local development: from the repository root run `python -m http.server 8000 
 - `tests/test_python_grader.py` — regression tests; run `python -m unittest discover -s tests`
 - `tests/test_course.py` — validate answers, code solutions and incorrect submissions
 - `tests/test_ui.mjs` — simulate the complete bilingual course; run `node tests/test_ui.mjs`
+- `tests/test_browser.mjs` — real Chromium and Pyodide browser checks (Playwright)
+- `.github/workflows/quality.yml` — automated checks on pushes and pull requests
 - `docs/style.css` — responsive visual design
 - `docs/index.html` — site entry point
 - `docs/terms.html` — terms of use

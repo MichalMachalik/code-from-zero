@@ -30,7 +30,8 @@ class CourseTests(unittest.TestCase):
                     self.assertTrue(q[key]["en"])
                 if q["type"] == "choice":
                     self.assertIn(q["answer"], range(len(q["options"])))
-        self.assertEqual(len(ids), 116)
+        self.assertEqual(len(ids), 250)
+        self.assertEqual(len(lessons), 27)
 
     def test_prediction_answers(self):
         for lesson in lessons:
@@ -96,6 +97,18 @@ class CourseTests(unittest.TestCase):
                     with self.subTest(qid=q["id"]):
                         self.assertFalse(grader.grade("print(", q["grade"])["ok"])
                         self.assertFalse(grader.grade("print('WRONG')", q["grade"])["ok"])
+
+    def test_input_and_file_contracts(self):
+        questions = {q["id"]: q for l in lessons for q in l["questions"]}
+        q = questions["01-13-f"]
+        self.assertTrue(grader.grade(q["solution"], q["grade"])["ok"])
+        self.assertFalse(grader.grade('print("Ada")', q["grade"])["ok"])
+        q = questions["01-20-g"]
+        self.assertTrue(grader.grade(q["solution"], q["grade"])["ok"])
+        bad = 'if False:\n    with open("result.txt", "w") as f:\n        f.write(text)\nprint("Done")'
+        result = grader.grade(bad, q["grade"])
+        self.assertFalse(result["ok"], result)
+        self.assertEqual(result["reason"], "wrong_file")
 
     def test_fixed_answers_rejected(self):
         for lesson in lessons:

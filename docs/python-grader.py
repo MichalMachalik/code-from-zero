@@ -5,6 +5,9 @@ import contextlib
 import copy
 import io
 import json
+import os
+import tempfile
+from pathlib import Path
 
 
 class LimitedOutput(io.StringIO):
@@ -37,7 +40,7 @@ def set_initial_price(tree, value):
     return tree
 
 
-def run_case(tree, inputs, case):
+def _execute_case(tree, inputs, case):
     out, err = LimitedOutput(), LimitedOutput()
     printed = False
 
@@ -46,7 +49,17 @@ def run_case(tree, inputs, case):
         printed = True
         return builtins.print(*args, **kwargs)
 
-    scope = {"__name__": "__main__", "print": observed_print, **inputs}
+    lines = iter(case.get("stdin", []))
+
+    def observed_input(prompt=""):
+        if prompt:
+            builtins.print(prompt, end="")
+        try:
+            return next(lines)
+        except StopIteration:
+            raise EOFError("No more test input") from None
+
+    scope = {"__name__": "__main__", "print": observed_print, "input": observed_input, **inputs}
     try:
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
             exec(compile(ast.fix_missing_locations(tree), "<student>", "exec"), scope)
@@ -73,6 +86,31 @@ def run_case(tree, inputs, case):
         if type(value) is not type(expected) or value != expected:
             return {**result, "functionMismatch": check["name"]}
     return result
+
+
+def run_case(tree, inputs, case):
+    # Test files are recreated for every case; never reuse a previous result.
+    if "files" not in case and "fileCheck" not in case:
+        return _execute_case(tree, inputs, case)
+    with tempfile.TemporaryDirectory(prefix="cfz-") as directory:
+        previous = os.getcwd()
+        try:
+            os.chdir(directory)
+            for name, content in case.get("files", {}).items():
+                Path(name).write_text(content, encoding="utf-8")
+            result = _execute_case(tree, inputs, case)
+            if "error" in result:
+                return result
+            for name, expected in case.get("fileCheck", {}).items():
+                try:
+                    actual = Path(directory, name).read_text(encoding="utf-8")
+                except (OSError, UnicodeError):
+                    actual = None
+                if actual != expected:
+                    return {**result, "fileMismatch": name, "fileExpected": expected}
+            return result
+        finally:
+            os.chdir(previous)
 
 
 def missing_requirement(nodes, req):
@@ -142,6 +180,9 @@ def grade(code, spec):
         if actual["out"].removesuffix("\n") != case["expected"]:
             return {**result, "reason": "incorrect_output" if i == 0 else "not_general",
                     "failedCase": case, "actual": actual["out"]}
+        if "fileMismatch" in actual:
+            return {**result, "reason": "wrong_file", "name": actual["fileMismatch"],
+                    "expectedValue": actual["fileExpected"], "failedCase": case}
         if "stateMismatch" in actual:
             return {**result, "reason": "wrong_state", "name": actual["stateMismatch"],
                     "expectedValue": actual["stateExpected"], "failedCase": case}

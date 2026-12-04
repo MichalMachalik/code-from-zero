@@ -149,3 +149,10 @@ footer.wrap { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 
   .card .num { grid-row: auto; }
   .game { margin-top: 28px; }
 }
+
+/* Compact course groups and graduated help. */
+.lesson-group { margin: 15px 0; border-top: 1px solid var(--line); }
+.lesson-group > summary { cursor: pointer; font-weight: 650; padding: 14px 0; }
+.review-start { margin-left: 8px; margin-top: 8px; }
+.hint { white-space: pre-wrap; overflow-wrap: anywhere; }
+.editor-help { color: var(--muted); font-size: .78rem; margin: 5px 0 12px; }

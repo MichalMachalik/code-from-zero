@@ -467,7 +467,8 @@ export const lessons = [
               "expected": "Python"
             }
           ]
-        }
+        },
+        "solution": "print(\"Python\")"
       },
       {
         "id": "01-01-f",
@@ -505,7 +506,8 @@ export const lessons = [
               "expected": "44"
             }
           ]
-        }
+        },
+        "solution": "print(6 * 7)"
       },
       {
         "id": "01-01-g",
@@ -624,7 +626,8 @@ export const lessons = [
               "expected": "Hello\n10"
             }
           ]
-        }
+        },
+        "solution": "print(\"Hello\")\nprint(10)"
       },
       {
         "id": "01-01-l",
@@ -658,7 +661,8 @@ export const lessons = [
               "expected": "Hello"
             }
           ]
-        }
+        },
+        "solution": "print(\"Hello\")"
       }
     ],
     "notes": {
@@ -808,7 +812,8 @@ export const lessons = [
               "expected": "0"
             }
           ]
-        }
+        },
+        "solution": "price = 20\nprint(price * 3)"
       },
       {
         "id": "01-02-f",
@@ -956,7 +961,8 @@ export const lessons = [
               "expected": "2"
             }
           ]
-        }
+        },
+        "solution": "print(a + b)"
       },
       {
         "id": "01-02-k",
@@ -1025,7 +1031,8 @@ export const lessons = [
               }
             }
           ]
-        }
+        },
+        "solution": "score = score + 5\nprint(score)"
       },
       {
         "id": "01-02-l",
@@ -1105,7 +1112,8 @@ export const lessons = [
               }
             }
           ]
-        }
+        },
+        "solution": "total = price * quantity\nprint(total)"
       }
     ],
     "notes": {
@@ -1303,7 +1311,8 @@ export const lessons = [
               "expected": "1"
             }
           ]
-        }
+        },
+        "solution": "print(n % 3)"
       },
       {
         "id": "01-03-g",
@@ -1366,7 +1375,8 @@ export const lessons = [
               "expected": "0"
             }
           ]
-        }
+        },
+        "solution": "print(count // size)"
       },
       {
         "id": "01-03-h",
@@ -1422,7 +1432,8 @@ export const lessons = [
               "expected": "1"
             }
           ]
-        }
+        },
+        "solution": "print(side ** 2)"
       }
     ]
   },
@@ -1622,7 +1633,8 @@ export const lessons = [
               "expected": "43"
             }
           ]
-        }
+        },
+        "solution": "print(int(age) + 1)"
       },
       {
         "id": "01-04-g",
@@ -1682,7 +1694,8 @@ export const lessons = [
               "expected": "8.0"
             }
           ]
-        }
+        },
+        "solution": "print(float(amount) * 2)"
       },
       {
         "id": "01-04-h",
@@ -1742,7 +1755,8 @@ export const lessons = [
               "expected": "12 items"
             }
           ]
-        }
+        },
+        "solution": "print(str(count) + \" items\")"
       }
     ]
   },
@@ -1925,7 +1939,8 @@ export const lessons = [
               "expected": "11"
             }
           ]
-        }
+        },
+        "solution": "print(len(word))"
       },
       {
         "id": "01-05-g",
@@ -1981,7 +1996,8 @@ export const lessons = [
               "expected": "A"
             }
           ]
-        }
+        },
+        "solution": "print(word[0])"
       },
       {
         "id": "01-05-h",
@@ -2037,7 +2053,8 @@ export const lessons = [
               "expected": "Alice"
             }
           ]
-        }
+        },
+        "solution": "print(name.strip())"
       }
     ]
   },
@@ -2220,7 +2237,8 @@ export const lessons = [
               "expected": "True"
             }
           ]
-        }
+        },
+        "solution": "print(age >= 18)"
       },
       {
         "id": "01-06-g",
@@ -2282,7 +2300,8 @@ export const lessons = [
               "expected": "False"
             }
           ]
-        }
+        },
+        "solution": "print(n >= 1 and n <= 10)"
       },
       {
         "id": "01-06-h",
@@ -2332,7 +2351,8 @@ export const lessons = [
               "expected": "True"
             }
           ]
-        }
+        },
+        "solution": "print(not active)"
       }
     ]
   },
@@ -2519,7 +2539,8 @@ export const lessons = [
               "expected": "Adult"
             }
           ]
-        }
+        },
+        "solution": "if age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")"
       },
       {
         "id": "01-07-g",
@@ -2585,7 +2606,8 @@ export const lessons = [
               "expected": "Odd"
             }
           ]
-        }
+        },
+        "solution": "if n % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")"
       },
       {
         "id": "01-07-h",
@@ -2645,7 +2667,8 @@ export const lessons = [
               "expected": "Negative"
             }
           ]
-        }
+        },
+        "solution": "if n > 0:\n    print(\"Positive\")\nelif n == 0:\n    print(\"Zero\")\nelse:\n    print(\"Negative\")"
       }
     ]
   },
@@ -2834,7 +2857,8 @@ export const lessons = [
               "expected": "0\n1\n2\n3\n4"
             }
           ]
-        }
+        },
+        "solution": "for i in range(n):\n    print(i)"
       },
       {
         "id": "01-08-g",
@@ -2904,7 +2928,8 @@ export const lessons = [
               "expected": "21"
             }
           ]
-        }
+        },
+        "solution": "total = 0\nfor i in range(1, n + 1):\n    total += i\nprint(total)"
       },
       {
         "id": "01-08-h",
@@ -2964,7 +2989,8 @@ export const lessons = [
               "expected": "2\n4\n6\n8"
             }
           ]
-        }
+        },
+        "solution": "for i in range(1, n + 1):\n    print(i * 2)"
       }
     ]
   },
@@ -3149,7 +3175,8 @@ export const lessons = [
               "expected": "5\n4\n3\n2\n1"
             }
           ]
-        }
+        },
+        "solution": "while n > 0:\n    print(n)\n    n -= 1"
       },
       {
         "id": "01-09-g",
@@ -3209,7 +3236,8 @@ export const lessons = [
               "expected": "100"
             }
           ]
-        }
+        },
+        "solution": "while value < 100:\n    value *= 2\nprint(value)"
       },
       {
         "id": "01-09-h",
@@ -3265,7 +3293,8 @@ export const lessons = [
               "expected": "1\n2\n3\n4\n5"
             }
           ]
-        }
+        },
+        "solution": "i = 1\nwhile i <= limit:\n    print(i)\n    i += 1"
       }
     ]
   },
@@ -3455,7 +3484,8 @@ export const lessons = [
               "expected": "2"
             }
           ]
-        }
+        },
+        "solution": "print(len(items))"
       },
       {
         "id": "01-10-g",
@@ -3545,7 +3575,8 @@ export const lessons = [
               }
             }
           ]
-        }
+        },
+        "solution": "items.append(value)\nprint(items[-1])"
       },
       {
         "id": "01-10-h",
@@ -3612,7 +3643,8 @@ export const lessons = [
               "expected": "2"
             }
           ]
-        }
+        },
+        "solution": "total = 0\nfor item in items:\n    total += item\nprint(total)"
       }
     ]
   },
@@ -3828,7 +3860,8 @@ export const lessons = [
               }
             }
           ]
-        }
+        },
+        "solution": "def double(x):\n    return x * 2\nprint(double(n))"
       },
       {
         "id": "01-11-g",
@@ -3927,7 +3960,8 @@ export const lessons = [
               }
             }
           ]
-        }
+        },
+        "solution": "def add(a, b):\n    return a + b\nprint(add(x, y))"
       },
       {
         "id": "01-11-h",
@@ -4029,7 +4063,8 @@ export const lessons = [
               }
             }
           ]
-        }
+        },
+        "solution": "def is_even(x):\n    return x % 2 == 0\nprint(is_even(n))"
       }
     ]
   },
@@ -4211,7 +4246,8 @@ export const lessons = [
               "expected": "0"
             }
           ]
-        }
+        },
+        "solution": "print(price * quantity)"
       },
       {
         "id": "01-12-e",
@@ -4263,7 +4299,8 @@ export const lessons = [
               "expected": "0"
             }
           ]
-        }
+        },
+        "solution": "print(score)"
       },
       {
         "id": "01-12-f",
@@ -4323,7 +4360,8 @@ export const lessons = [
               "expected": "22"
             }
           ]
-        }
+        },
+        "solution": "print(int(number) + 1)"
       },
       {
         "id": "01-12-g",
@@ -4405,7 +4443,8 @@ export const lessons = [
               "expected": "3"
             }
           ]
-        }
+        },
+        "solution": "count = 0\nfor value in values:\n    if value > 0:\n        count += 1\nprint(count)"
       },
       {
         "id": "01-12-h",
@@ -4538,7 +4577,7040 @@ export const lessons = [
               }
             }
           ]
-        }
+        },
+        "solution": "def positive_sum(items):\n    total = 0\n    for item in items:\n        if item > 0:\n            total += item\n    return total\nprint(positive_sum(values))"
+      }
+    ]
+  },
+  {
+    "id": "01-13",
+    "title": {
+      "cs": "Vstup uživatele",
+      "en": "User input"
+    },
+    "desc": {
+      "cs": "Čtení vstupů a převod na čísla.",
+      "en": "Read inputs and convert them to numbers."
+    },
+    "notes": {
+      "cs": [
+        "input() načte jeden řádek textu. I když uživatel napíše číslo, výsledkem je str. int() nebo float() umožní výpočty.",
+        "V našich úlohách jsou vstupy připravené předem. Použij input() bez textu v závorkách, aby se vypisoval pouze požadovaný výsledek. Každé volání přečte další řádek.",
+        "Ve skutečném terminálu lze přidat výzvu input(\"Name: \"). Pořadí čtení musí odpovídat pořadí vstupů."
+      ],
+      "en": [
+        "input() reads one line of text. Even if the user types a number, the result is str. int() or float() enables arithmetic.",
+        "Our exercises supply inputs in advance. Use input() without a prompt so only the requested result is displayed. Each call reads the next line.",
+        "In a real terminal you can add a prompt with input(\"Name: \"). Read inputs in the order they are provided."
+      ],
+      "example": "name = input()\nage = int(input())\nprint(name)\nprint(age + 1)"
+    },
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Jaký typ vrací input()?",
+          "en": "What type does input() return?"
+        },
+        "options": [
+          {
+            "cs": "int",
+            "en": "int"
+          },
+          {
+            "cs": "str",
+            "en": "str"
+          },
+          {
+            "cs": "bool",
+            "en": "bool"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Vstup je nejprve text.",
+          "en": "Input is initially text."
+        },
+        "why": {
+          "cs": "input() vrací řetězec, i když obsahuje číslice.",
+          "en": "input() returns a string even when it contains digits."
+        },
+        "id": "01-13-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "text = \"7\"\nprint(text + \"3\")",
+        "answer": "73",
+        "hint": {
+          "cs": "Obě hodnoty jsou text.",
+          "en": "Both values are strings."
+        },
+        "why": {
+          "cs": "+ spojí řetězce.",
+          "en": "+ concatenates strings."
+        },
+        "id": "01-13-b"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň funkci pro načtení jednoho řádku.",
+          "en": "Fill in the function that reads one line."
+        },
+        "code": "name = ____()",
+        "answer": "input",
+        "hint": {
+          "cs": "Načítá vstup uživatele.",
+          "en": "Reads user input."
+        },
+        "why": {
+          "cs": "input() načte text.",
+          "en": "input() reads text."
+        },
+        "id": "01-13-c"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše po převodu?",
+          "en": "What is printed after conversion?"
+        },
+        "code": "text = \"7\"\nprint(int(text) + 3)",
+        "answer": "10",
+        "hint": {
+          "cs": "Nejdřív vznikne číslo.",
+          "en": "Convert to a number first."
+        },
+        "why": {
+          "cs": "Číselný součet je 10.",
+          "en": "The numeric sum is 10."
+        },
+        "id": "01-13-d"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Který zápis načte celé číslo pro výpočet?",
+          "en": "Which expression reads an integer for arithmetic?"
+        },
+        "options": [
+          {
+            "cs": "str(input())",
+            "en": "str(input())"
+          },
+          {
+            "cs": "input() + 1",
+            "en": "input() + 1"
+          },
+          {
+            "cs": "int(input())",
+            "en": "int(input())"
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "cs": "Potřebuješ int.",
+          "en": "You need int."
+        },
+        "why": {
+          "cs": "int() převede načtený text na celé číslo.",
+          "en": "int() converts the input string to an integer."
+        },
+        "id": "01-13-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Načti jedno jméno pomocí input() bez výzvy a vypiš ho.",
+          "en": "Read one name using input() without a prompt and print it."
+        },
+        "answer": "Ada",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "Ada",
+              "stdin": [
+                "Ada"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "Bob",
+              "stdin": [
+                "Bob"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "Eva",
+              "stdin": [
+                "Eva"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Ulož výsledek input() do name.",
+          "en": "Store the result of input() in name."
+        },
+        "why": {
+          "cs": "Program reaguje na každý zadaný text.",
+          "en": "The program responds to each input string."
+        },
+        "id": "01-13-f",
+        "solution": "name = input()\nprint(name)"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Načti celé číslo pomocí int(input()) a vypiš jeho dvojnásobek pomocí *.",
+          "en": "Read an integer using int(input()) and print twice its value using *."
+        },
+        "answer": "14",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "node": "Mult",
+              "label": "*"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "14",
+              "stdin": [
+                "7"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "0",
+              "stdin": [
+                "0"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "-8",
+              "stdin": [
+                "-4"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "n = int(input()), potom n * 2.",
+          "en": "n = int(input()), then n * 2."
+        },
+        "why": {
+          "cs": "Převod a násobení fungují i pro záporná čísla.",
+          "en": "Conversion and multiplication work for negative numbers too."
+        },
+        "id": "01-13-g",
+        "solution": "n = int(input())\nprint(n * 2)"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Načti dvě celá čísla na dvou řádcích. Vypiš součet.",
+          "en": "Read two integers on two lines. Print their sum."
+        },
+        "answer": "12",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "12",
+              "stdin": [
+                "5",
+                "7"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "-2",
+              "stdin": [
+                "-5",
+                "3"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "0",
+              "stdin": [
+                "0",
+                "0"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Načti a a b samostatně.",
+          "en": "Read a and b separately."
+        },
+        "why": {
+          "cs": "Dvě volání input() získají dvě hodnoty.",
+          "en": "Two input() calls retrieve two values."
+        },
+        "id": "01-13-h",
+        "solution": "a = int(input())\nb = int(input())\nprint(a + b)"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Načti desetinnou cenu a celé množství. Vypiš součin, použij float(), int() a *.",
+          "en": "Read a decimal price and an integer quantity. Print the product using float(), int() and *."
+        },
+        "answer": "7.5",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "float",
+              "label": "float()"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "node": "Mult",
+              "label": "*"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "7.5",
+              "stdin": [
+                "2.5",
+                "3"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "0.0",
+              "stdin": [
+                "1.25",
+                "0"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "10.0",
+              "stdin": [
+                "5",
+                "2"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Načti price jako float a quantity jako int.",
+          "en": "Read price as float and quantity as int."
+        },
+        "why": {
+          "cs": "Správné typy umožní výpočet celkové ceny.",
+          "en": "Correct types enable the total price calculation."
+        },
+        "id": "01-13-i",
+        "solution": "price = float(input())\nquantity = int(input())\nprint(price * quantity)"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Načti slovo a pomocí len() vypiš jeho délku.",
+          "en": "Read a word and print its length using len()."
+        },
+        "answer": "4",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "len",
+              "label": "len()"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "4",
+              "stdin": [
+                "code"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "0",
+              "stdin": [
+                ""
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "6",
+              "stdin": [
+                "Python"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "len(input())",
+          "en": "len(input())"
+        },
+        "why": {
+          "cs": "Prázdný vstup má délku nula.",
+          "en": "An empty input has length zero."
+        },
+        "id": "01-13-j",
+        "solution": "print(len(input()))"
+      }
+    ]
+  },
+  {
+    "id": "01-14",
+    "title": {
+      "cs": "Slovníky",
+      "en": "Dictionaries"
+    },
+    "desc": {
+      "cs": "Klíče, hodnoty a bezpečné vyhledávání.",
+      "en": "Keys, values and safe lookups."
+    },
+    "notes": {
+      "cs": [
+        "Slovník dict ukládá dvojice klíč: hodnota. Hodnotu získáš pomocí data[key]; neexistující klíč způsobí KeyError.",
+        "data.get(key, default) vrátí náhradní hodnotu, pokud klíč chybí. Přiřazení data[key] = value přidá nebo změní položku.",
+        "Operátor in testuje přítomnost klíče. data.items() poskytuje dvojice klíč a hodnota pro cyklus."
+      ],
+      "en": [
+        "A dict stores key-value pairs. Read a value with data[key]; a missing key raises KeyError.",
+        "data.get(key, default) returns a fallback for a missing key. data[key] = value adds or updates an entry.",
+        "The in operator tests key membership. data.items() supplies key-value pairs for iteration."
+      ],
+      "example": "stock = {\"apple\": 3}\nstock[\"apple\"] += 2\nprint(stock.get(\"pear\", 0))\nprint(stock[\"apple\"])"
+    },
+    "questions": [
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "d = {\"a\": 4, \"b\": 7}\nprint(d[\"b\"])",
+        "answer": "7",
+        "hint": {
+          "cs": "Klíč b odkazuje na hodnotu.",
+          "en": "The key b refers to a value."
+        },
+        "why": {
+          "cs": "Hodnota klíče b je 7.",
+          "en": "The value of key b is 7."
+        },
+        "id": "01-14-a"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Co nastane při data[\"missing\"], pokud klíč chybí?",
+          "en": "What happens when data[\"missing\"] has no matching key?"
+        },
+        "options": [
+          {
+            "cs": "KeyError",
+            "en": "KeyError"
+          },
+          {
+            "cs": "Výsledek 0",
+            "en": "Result 0"
+          },
+          {
+            "cs": "Automatické přidání klíče",
+            "en": "Automatic key insertion"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Běžný přístup vyžaduje existující klíč.",
+          "en": "Ordinary indexing requires an existing key."
+        },
+        "why": {
+          "cs": "Chybějící klíč vyvolá KeyError.",
+          "en": "A missing key raises KeyError."
+        },
+        "id": "01-14-b"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň metodu s náhradní hodnotou.",
+          "en": "Fill in the method with a fallback value."
+        },
+        "code": "print(data.____(\"missing\", 0))",
+        "answer": "get",
+        "hint": {
+          "cs": "Metoda pro bezpečný přístup.",
+          "en": "A safe lookup method."
+        },
+        "why": {
+          "cs": "get() přijímá výchozí hodnotu.",
+          "en": "get() accepts a default value."
+        },
+        "id": "01-14-c"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Jaký bude výstup?",
+          "en": "What is the output?"
+        },
+        "code": "d = {\"a\": 1}\nd[\"a\"] = 9\nprint(len(d))",
+        "answer": "1",
+        "hint": {
+          "cs": "Změnil se existující klíč.",
+          "en": "An existing key was updated."
+        },
+        "why": {
+          "cs": "Slovník má stále jednu dvojici.",
+          "en": "The dictionary still has one entry."
+        },
+        "id": "01-14-d"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "d = {\"a\": 5}\nprint(\"b\" in d)",
+        "answer": "False",
+        "hint": {
+          "cs": "in hledá klíč.",
+          "en": "in checks keys."
+        },
+        "why": {
+          "cs": "Klíč b ve slovníku není.",
+          "en": "Key b is absent."
+        },
+        "id": "01-14-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš hodnotu z data pro připravený existující key pomocí hranatých závorek.",
+          "en": "Print the value of the existing key in data using brackets."
+        },
+        "answer": "8",
+        "starter": "",
+        "code": "data = {\"a\": 5, \"b\": 8}\nkey = \"b\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "load": "data",
+              "label": "data"
+            },
+            {
+              "load": "key",
+              "label": "key"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "data": {
+                  "a": 5,
+                  "b": 8
+                },
+                "key": "b"
+              },
+              "expected": "8"
+            },
+            {
+              "inputs": {
+                "data": {
+                  "x": 0
+                },
+                "key": "x"
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "data": {
+                  "a": 12
+                },
+                "key": "a"
+              },
+              "expected": "12"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "data[key]",
+          "en": "data[key]"
+        },
+        "why": {
+          "cs": "Stejný zápis funguje pro různé klíče.",
+          "en": "The same expression works for different keys."
+        },
+        "id": "01-14-f",
+        "solution": "print(data[key])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Pomocí get() vypiš hodnotu key ze stock, nebo 0, když chybí.",
+          "en": "Use get() to print the value of key in stock, or 0 if absent."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "stock = {\"apple\": 3}\nkey = \"apple\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "method": "get",
+              "label": ".get()"
+            },
+            {
+              "load": "stock",
+              "label": "stock"
+            },
+            {
+              "load": "key",
+              "label": "key"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "stock": {
+                  "apple": 3
+                },
+                "key": "apple"
+              },
+              "expected": "3"
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "apple": 3
+                },
+                "key": "pear"
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "pear": 8
+                },
+                "key": "pear"
+              },
+              "expected": "8"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "stock.get(key, 0)",
+          "en": "stock.get(key, 0)"
+        },
+        "why": {
+          "cs": "Bezpečný přístup nevyvolá KeyError.",
+          "en": "Safe lookup avoids KeyError."
+        },
+        "id": "01-14-g",
+        "solution": "print(stock.get(key, 0))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Přidej nebo změň stock[key] na amount a vypiš hodnotu. Zachovej ostatní položky.",
+          "en": "Set stock[key] to amount and print the value. Preserve the other entries."
+        },
+        "answer": "9",
+        "starter": "",
+        "code": "stock = {\"a\": 1, \"b\": 2}\nkey = \"a\"\namount = 9",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "load": "stock",
+              "label": "stock"
+            },
+            {
+              "load": "key",
+              "label": "key"
+            },
+            {
+              "load": "amount",
+              "label": "amount"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "stock": {
+                  "a": 1,
+                  "b": 2
+                },
+                "key": "a",
+                "amount": 9
+              },
+              "expected": "9",
+              "state": {
+                "stock": {
+                  "a": 9,
+                  "b": 2
+                }
+              }
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "a": 1
+                },
+                "key": "b",
+                "amount": 3
+              },
+              "expected": "3",
+              "state": {
+                "stock": {
+                  "a": 1,
+                  "b": 3
+                }
+              }
+            },
+            {
+              "inputs": {
+                "stock": {},
+                "key": "x",
+                "amount": 0
+              },
+              "expected": "0",
+              "state": {
+                "stock": {
+                  "x": 0
+                }
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "stock[key] = amount",
+          "en": "stock[key] = amount"
+        },
+        "why": {
+          "cs": "Test ověřuje i konečný obsah slovníku.",
+          "en": "The test checks the final dictionary too."
+        },
+        "id": "01-14-h",
+        "solution": "stock[key] = amount\nprint(stock[key])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš True, pokud key existuje v data, jinak False. Použij in.",
+          "en": "Print True if key exists in data, otherwise False. Use in."
+        },
+        "answer": "True",
+        "starter": "",
+        "code": "data = {\"a\": 0}\nkey = \"a\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "In",
+              "label": "in"
+            },
+            {
+              "load": "data",
+              "label": "data"
+            },
+            {
+              "load": "key",
+              "label": "key"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "data": {
+                  "a": 0
+                },
+                "key": "a"
+              },
+              "expected": "True"
+            },
+            {
+              "inputs": {
+                "data": {},
+                "key": "a"
+              },
+              "expected": "False"
+            },
+            {
+              "inputs": {
+                "data": {
+                  "b": 1
+                },
+                "key": "a"
+              },
+              "expected": "False"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "key in data",
+          "en": "key in data"
+        },
+        "why": {
+          "cs": "Nulová hodnota neznamená chybějící klíč.",
+          "en": "A zero value does not mean a missing key."
+        },
+        "id": "01-14-i",
+        "solution": "print(key in data)"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Pomocí for a items() sečti všechny hodnoty ze stock. Vypiš součet.",
+          "en": "Use for and items() to sum all values in stock. Print the sum."
+        },
+        "answer": "8",
+        "starter": "",
+        "code": "stock = {\"a\": 3, \"b\": 5}",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "For",
+              "label": "for"
+            },
+            {
+              "method": "items",
+              "label": ".items()"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "load": "stock",
+              "label": "stock"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "stock": {
+                  "a": 3,
+                  "b": 5
+                }
+              },
+              "expected": "8"
+            },
+            {
+              "inputs": {
+                "stock": {}
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "x": 10,
+                  "y": 2,
+                  "z": 1
+                }
+              },
+              "expected": "13"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "for key, value in stock.items(): přičti value.",
+          "en": "for key, value in stock.items(): add value."
+        },
+        "why": {
+          "cs": "Cyklus zpracuje libovolný počet dvojic.",
+          "en": "The loop handles any number of pairs."
+        },
+        "id": "01-14-j",
+        "solution": "total = 0\nfor key, value in stock.items():\n    total += value\nprint(total)"
+      }
+    ]
+  },
+  {
+    "id": "01-15",
+    "title": {
+      "cs": "N-tice a množiny",
+      "en": "Tuples and sets"
+    },
+    "desc": {
+      "cs": "Neměnné dvojice, jedinečné hodnoty a průnik.",
+      "en": "Immutable pairs, unique values and intersections."
+    },
+    "notes": {
+      "cs": [
+        "Tuple je neměnná posloupnost, například (2, 5). Hodnoty lze rozbalit do x, y = point. Jednoprvková tuple potřebuje čárku: (2,).",
+        "Set obsahuje jedinečné prvky bez zaručeného pořadí. set(items) odstraní duplicity. Prázdná množina je set(), ne {} (to je slovník).",
+        "intersection() vrátí společné prvky dvou množin, union() jejich sjednocení. sorted() vytvoří seřazený seznam pro předvídatelný výstup."
+      ],
+      "en": [
+        "A tuple is an immutable sequence, e.g. (2, 5). Unpack values using x, y = point. A one-element tuple needs a comma: (2,).",
+        "A set holds unique elements with no guaranteed order. set(items) removes duplicates. An empty set is set(), not {} (a dictionary).",
+        "intersection() returns common elements, union() combines them. sorted() creates a sorted list for predictable output."
+      ],
+      "example": "point = (4, 7)\nx, y = point\nprint(x)\nprint(len(set([1, 1, 2])))"
+    },
+    "questions": [
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "point = (4, 7)\nx, y = point\nprint(y)",
+        "answer": "7",
+        "hint": {
+          "cs": "Rozbalení respektuje pořadí.",
+          "en": "Unpacking preserves order."
+        },
+        "why": {
+          "cs": "Druhá hodnota je 7.",
+          "en": "The second value is 7."
+        },
+        "id": "01-15-a"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Který zápis je jednoprvková n-tice?",
+          "en": "Which expression is a one-element tuple?"
+        },
+        "options": [
+          {
+            "cs": "(5)",
+            "en": "(5)"
+          },
+          {
+            "cs": "[5]",
+            "en": "[5]"
+          },
+          {
+            "cs": "(5,)",
+            "en": "(5,)"
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "cs": "Rozhodující je čárka.",
+          "en": "The comma is essential."
+        },
+        "why": {
+          "cs": "(5) je pouze číslo v závorkách.",
+          "en": "(5) is just a number in parentheses."
+        },
+        "id": "01-15-b"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Kolik jedinečných prvků je v množině?",
+          "en": "How many unique elements are in the set?"
+        },
+        "code": "print(len(set([1, 2, 1, 2, 3])))",
+        "answer": "3",
+        "hint": {
+          "cs": "Duplicity se odstraní.",
+          "en": "Duplicates are removed."
+        },
+        "why": {
+          "cs": "Zůstanou 1, 2 a 3.",
+          "en": "Only 1, 2 and 3 remain."
+        },
+        "id": "01-15-c"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň funkci pro prázdnou množinu.",
+          "en": "Fill in the empty set constructor."
+        },
+        "code": "unique = ____()",
+        "answer": "set",
+        "hint": {
+          "cs": "{} vytváří slovník.",
+          "en": "{} creates a dictionary."
+        },
+        "why": {
+          "cs": "set() vytváří prázdnou množinu.",
+          "en": "set() creates an empty set."
+        },
+        "id": "01-15-d"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Lze přímo změnit prvek tuple pomocí point[0] = 9?",
+          "en": "Can point[0] = 9 directly change a tuple element?"
+        },
+        "options": [
+          {
+            "cs": "Ano, vždy.",
+            "en": "Yes, always."
+          },
+          {
+            "cs": "Ne, tuple je neměnná.",
+            "en": "No, a tuple is immutable."
+          },
+          {
+            "cs": "Ano, pouze u čísel.",
+            "en": "Yes, only for numbers."
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Tuple se po vytvoření nemění tímto způsobem.",
+          "en": "A tuple cannot be changed in that way."
+        },
+        "why": {
+          "cs": "Přiřazení prvku vyvolá TypeError.",
+          "en": "Item assignment raises TypeError."
+        },
+        "id": "01-15-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vytvoř tuple z připravených x a y a vypiš druhý prvek pomocí indexu.",
+          "en": "Create a tuple from x and y and print its second element using indexing."
+        },
+        "answer": "8",
+        "starter": "",
+        "code": "x = 2\ny = 8",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Tuple",
+              "label": "tuple literal"
+            },
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "load": "x",
+              "label": "x"
+            },
+            {
+              "load": "y",
+              "label": "y"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "x": 2,
+                "y": 8
+              },
+              "expected": "8"
+            },
+            {
+              "inputs": {
+                "x": -3,
+                "y": 0
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "x": 9,
+                "y": 1
+              },
+              "expected": "1"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "point = (x, y); použij point[1].",
+          "en": "point = (x, y); use point[1]."
+        },
+        "why": {
+          "cs": "Tuple uchová pořadí hodnot.",
+          "en": "A tuple preserves value order."
+        },
+        "id": "01-15-f",
+        "solution": "point = (x, y)\nprint(point[1])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš počet různých hodnot v items pomocí set() a len().",
+          "en": "Print the number of distinct values in items using set() and len()."
+        },
+        "answer": "2",
+        "starter": "",
+        "code": "items = [1, 1, 2]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "set",
+              "label": "set()"
+            },
+            {
+              "call": "len",
+              "label": "len()"
+            },
+            {
+              "load": "items",
+              "label": "items"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "items": [
+                  1,
+                  1,
+                  2
+                ]
+              },
+              "expected": "2"
+            },
+            {
+              "inputs": {
+                "items": []
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "items": [
+                  4,
+                  4,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              "expected": "3"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "len(set(items))",
+          "en": "len(set(items))"
+        },
+        "why": {
+          "cs": "Duplicity se nepočítají opakovaně.",
+          "en": "Duplicates are counted only once."
+        },
+        "id": "01-15-g",
+        "solution": "print(len(set(items)))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš seřazený seznam jedinečných čísel z items pomocí sorted() a set().",
+          "en": "Print a sorted list of distinct numbers in items using sorted() and set()."
+        },
+        "answer": "[1, 2, 3]",
+        "starter": "",
+        "code": "items = [3, 1, 3, 2]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "set",
+              "label": "set()"
+            },
+            {
+              "call": "sorted",
+              "label": "sorted()"
+            },
+            {
+              "load": "items",
+              "label": "items"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "items": [
+                  3,
+                  1,
+                  3,
+                  2
+                ]
+              },
+              "expected": "[1, 2, 3]"
+            },
+            {
+              "inputs": {
+                "items": []
+              },
+              "expected": "[]"
+            },
+            {
+              "inputs": {
+                "items": [
+                  -1,
+                  4,
+                  -1
+                ]
+              },
+              "expected": "[-1, 4]"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "sorted(set(items))",
+          "en": "sorted(set(items))"
+        },
+        "why": {
+          "cs": "Seřazení odstraní závislost na pořadí množiny.",
+          "en": "Sorting removes dependence on set order."
+        },
+        "id": "01-15-h",
+        "solution": "print(sorted(set(items)))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš seřazený seznam společných prvků a a b pomocí intersection().",
+          "en": "Print the sorted common elements of a and b using intersection()."
+        },
+        "answer": "[2, 3]",
+        "starter": "",
+        "code": "a = [1, 2, 3]\nb = [2, 3, 4]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "set",
+              "label": "set()"
+            },
+            {
+              "method": "intersection",
+              "label": ".intersection()"
+            },
+            {
+              "call": "sorted",
+              "label": "sorted()"
+            },
+            {
+              "load": "a",
+              "label": "a"
+            },
+            {
+              "load": "b",
+              "label": "b"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "a": [
+                  1,
+                  2,
+                  3
+                ],
+                "b": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "expected": "[2, 3]"
+            },
+            {
+              "inputs": {
+                "a": [
+                  1
+                ],
+                "b": [
+                  9
+                ]
+              },
+              "expected": "[]"
+            },
+            {
+              "inputs": {
+                "a": [
+                  5,
+                  5
+                ],
+                "b": [
+                  5
+                ]
+              },
+              "expected": "[5]"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "set(a).intersection(set(b))",
+          "en": "set(a).intersection(set(b))"
+        },
+        "why": {
+          "cs": "Průnik obsahuje prvky v obou množinách.",
+          "en": "An intersection contains elements present in both sets."
+        },
+        "id": "01-15-i",
+        "solution": "print(sorted(set(a).intersection(set(b))))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš počet různých prvků dohromady v a a b pomocí union().",
+          "en": "Print the combined distinct count of a and b using union()."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "a = [1, 2]\nb = [2, 3]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "set",
+              "label": "set()"
+            },
+            {
+              "method": "union",
+              "label": ".union()"
+            },
+            {
+              "call": "len",
+              "label": "len()"
+            },
+            {
+              "load": "a",
+              "label": "a"
+            },
+            {
+              "load": "b",
+              "label": "b"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "a": [
+                  1,
+                  2
+                ],
+                "b": [
+                  2,
+                  3
+                ]
+              },
+              "expected": "3"
+            },
+            {
+              "inputs": {
+                "a": [],
+                "b": []
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "a": [
+                  4,
+                  4
+                ],
+                "b": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              "expected": "3"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "len(set(a).union(set(b)))",
+          "en": "len(set(a).union(set(b)))"
+        },
+        "why": {
+          "cs": "Sjednocení zahrnuje každý prvek právě jednou.",
+          "en": "A union includes each element once."
+        },
+        "id": "01-15-j",
+        "solution": "print(len(set(a).union(set(b))))"
+      }
+    ]
+  },
+  {
+    "id": "01-16",
+    "title": {
+      "cs": "Řezy, formátování a text",
+      "en": "Slicing and formatting"
+    },
+    "desc": {
+      "cs": "Výběr částí textu, split(), join() a f-string.",
+      "en": "Select parts of strings, split(), join() and f-strings."
+    },
+    "notes": {
+      "cs": [
+        "text[start:stop] vybírá část textu; stop se nezahrnuje. Vynechaný začátek či konec znamená příslušný okraj. text[::-1] obrátí posloupnost.",
+        "split() rozdělí text na slova podle bílých znaků. oddělovač.join(parts) spojí seznam textových hodnot s daným oddělovačem.",
+        "f-string začíná f před uvozovkou. Výrazy v {} se vloží do textu; například f\"{price:.2f}\" formátuje číslo na dvě desetinná místa."
+      ],
+      "en": [
+        "text[start:stop] selects a substring; stop is excluded. Omitted bounds mean the corresponding end. text[::-1] reverses a sequence.",
+        "split() separates text into words by whitespace. separator.join(parts) combines a list of strings with the separator.",
+        "An f-string starts with f before its quote. Expressions inside {} are inserted; e.g. f\"{price:.2f}\" formats a number to two decimal places."
+      ],
+      "example": "word = \"Python\"\nprint(word[:3])\nprint(word[::-1])\nprice = 2.5\nprint(f\"{price:.2f}\")"
+    },
+    "questions": [
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "print(\"Python\"[1:4])",
+        "answer": "yth",
+        "hint": {
+          "cs": "Index 4 se nezahrnuje.",
+          "en": "Index 4 is excluded."
+        },
+        "why": {
+          "cs": "Výběr zahrne indexy 1, 2 a 3.",
+          "en": "The slice includes indices 1, 2 and 3."
+        },
+        "id": "01-16-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "print(\"abc\"[::-1])",
+        "answer": "cba",
+        "hint": {
+          "cs": "Krok -1 jde od konce.",
+          "en": "A step of -1 goes backwards."
+        },
+        "why": {
+          "cs": "Řez vrátí obrácený text.",
+          "en": "The slice returns reversed text."
+        },
+        "id": "01-16-b"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň metodu rozdělení textu na slova.",
+          "en": "Fill in the method that splits text into words."
+        },
+        "code": "parts = text.____()",
+        "answer": "split",
+        "hint": {
+          "cs": "Metoda rozdělí text podle bílých znaků.",
+          "en": "The method splits on whitespace."
+        },
+        "why": {
+          "cs": "split() vrací seznam řetězců.",
+          "en": "split() returns a list of strings."
+        },
+        "id": "01-16-c"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "print(\"-\".join([\"a\", \"b\", \"c\"]))",
+        "answer": "a-b-c",
+        "hint": {
+          "cs": "Pomlčka oddělí sousední položky.",
+          "en": "The hyphen separates adjacent items."
+        },
+        "why": {
+          "cs": "join() nevkládá oddělovač na konec.",
+          "en": "join() does not append a separator at the end."
+        },
+        "id": "01-16-d"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Co znamená :.2f ve f-stringu?",
+          "en": "What does :.2f mean in an f-string?"
+        },
+        "options": [
+          {
+            "cs": "Dvě číslice po desetinné tečce.",
+            "en": "Two digits after the decimal point."
+          },
+          {
+            "cs": "První dva znaky.",
+            "en": "The first two characters."
+          },
+          {
+            "cs": "Dvojnásobek hodnoty.",
+            "en": "Twice the value."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Jde o formát desetinného čísla.",
+          "en": "It is a numeric formatting specification."
+        },
+        "why": {
+          "cs": "Formát .2f vypíše dvě desetinná místa.",
+          "en": "The .2f format displays two decimal places."
+        },
+        "id": "01-16-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš první tři znaky text pomocí řezu. Kratší text ponech celý.",
+          "en": "Print the first three characters of text using a slice. Keep shorter text intact."
+        },
+        "answer": "Pyt",
+        "starter": "",
+        "code": "text = \"Python\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Slice",
+              "label": "slice"
+            },
+            {
+              "load": "text",
+              "label": "text"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "text": "Python"
+              },
+              "expected": "Pyt"
+            },
+            {
+              "inputs": {
+                "text": "Hi"
+              },
+              "expected": "Hi"
+            },
+            {
+              "inputs": {
+                "text": "coding"
+              },
+              "expected": "cod"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "text[:3]",
+          "en": "text[:3]"
+        },
+        "why": {
+          "cs": "Řez bezpečně skončí na konci krátkého textu.",
+          "en": "The slice safely stops at the end of short text."
+        },
+        "id": "01-16-f",
+        "solution": "print(text[:3])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Obrať připravený text pomocí řezu s krokem -1 a vypiš ho.",
+          "en": "Reverse text using a slice with step -1 and print it."
+        },
+        "answer": "cba",
+        "starter": "",
+        "code": "text = \"abc\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Slice",
+              "label": "slice"
+            },
+            {
+              "load": "text",
+              "label": "text"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "text": "abc"
+              },
+              "expected": "cba"
+            },
+            {
+              "inputs": {
+                "text": "a"
+              },
+              "expected": "a"
+            },
+            {
+              "inputs": {
+                "text": "race"
+              },
+              "expected": "ecar"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "text[::-1]",
+          "en": "text[::-1]"
+        },
+        "why": {
+          "cs": "Záporný krok prochází text pozpátku.",
+          "en": "A negative step traverses text backwards."
+        },
+        "id": "01-16-g",
+        "solution": "print(text[::-1])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš počet slov v text pomocí split() a len().",
+          "en": "Print the word count in text using split() and len()."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "text = \"one two three\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "method": "split",
+              "label": ".split()"
+            },
+            {
+              "call": "len",
+              "label": "len()"
+            },
+            {
+              "load": "text",
+              "label": "text"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "text": "one two three"
+              },
+              "expected": "3"
+            },
+            {
+              "inputs": {
+                "text": "  a   b  "
+              },
+              "expected": "2"
+            },
+            {
+              "inputs": {
+                "text": ""
+              },
+              "expected": "0"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "len(text.split())",
+          "en": "len(text.split())"
+        },
+        "why": {
+          "cs": "split() bez oddělovače zvládá i více mezer.",
+          "en": "split() without a separator handles repeated spaces."
+        },
+        "id": "01-16-h",
+        "solution": "print(len(text.split()))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Spoj parts čárkou a mezerou pomocí join() a výsledek vypiš.",
+          "en": "Join parts with a comma and space using join() and print the result."
+        },
+        "answer": "red, blue",
+        "starter": "",
+        "code": "parts = [\"red\", \"blue\"]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "method": "join",
+              "label": ".join()"
+            },
+            {
+              "load": "parts",
+              "label": "parts"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "parts": [
+                  "red",
+                  "blue"
+                ]
+              },
+              "expected": "red, blue"
+            },
+            {
+              "inputs": {
+                "parts": [
+                  "one"
+                ]
+              },
+              "expected": "one"
+            },
+            {
+              "inputs": {
+                "parts": []
+              },
+              "expected": ""
+            }
+          ]
+        },
+        "hint": {
+          "cs": "\", \".join(parts)",
+          "en": "\", \".join(parts)"
+        },
+        "why": {
+          "cs": "Oddělovač patří pouze mezi položky.",
+          "en": "The separator belongs only between items."
+        },
+        "id": "01-16-i",
+        "solution": "print(\", \".join(parts))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Pomocí f-stringu vypiš přesně Price: a cenu na dvě desetinná místa, s mezerou za dvojtečkou.",
+          "en": "Use an f-string to print Price: and the price with two decimal places, with a space after the colon."
+        },
+        "answer": "Price: 2.50",
+        "starter": "",
+        "code": "price = 2.5",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "JoinedStr",
+              "label": "f-string"
+            },
+            {
+              "load": "price",
+              "label": "price"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "price": 2.5
+              },
+              "expected": "Price: 2.50"
+            },
+            {
+              "inputs": {
+                "price": 10
+              },
+              "expected": "Price: 10.00"
+            },
+            {
+              "inputs": {
+                "price": 0.125
+              },
+              "expected": "Price: 0.12"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "f\"Price: {price:.2f}\"",
+          "en": "f\"Price: {price:.2f}\""
+        },
+        "why": {
+          "cs": "Formát .2f určuje zobrazení, ne původní hodnotu.",
+          "en": "The .2f format changes display, not the original value."
+        },
+        "id": "01-16-j",
+        "solution": "print(f\"Price: {price:.2f}\")"
+      }
+    ]
+  },
+  {
+    "id": "01-17",
+    "title": {
+      "cs": "Třídění a list comprehension",
+      "en": "Sorting and list comprehensions"
+    },
+    "desc": {
+      "cs": "Transformace seznamů a výběr prvků.",
+      "en": "Transform and filter lists."
+    },
+    "notes": {
+      "cs": [
+        "sorted(items) vrátí nový seřazený seznam, items.sort() mění původní seznam a vrací None. reverse=True obrátí pořadí třídění.",
+        "List comprehension [expression for item in items] vytvoří nový seznam. Volitelné if za cyklem vybírá pouze prvky splňující podmínku.",
+        "min(), max() a sum() jsou vestavěné funkce. min a max bez výchozí hodnoty vyžadují neprázdnou kolekci."
+      ],
+      "en": [
+        "sorted(items) returns a new sorted list, while items.sort() mutates the original and returns None. reverse=True sorts in reverse order.",
+        "A list comprehension [expression for item in items] creates a new list. An optional if after the loop keeps only matching elements.",
+        "min(), max() and sum() are built-in functions. min and max without a default require a non-empty collection."
+      ],
+      "example": "values = [3, 1, 2]\nprint(sorted(values))\nprint([n * 2 for n in values if n > 1])"
+    },
+    "questions": [
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "a = [3, 1, 2]\nprint(sorted(a))",
+        "answer": "[1, 2, 3]",
+        "hint": {
+          "cs": "sorted řadí vzestupně.",
+          "en": "sorted orders ascending."
+        },
+        "why": {
+          "cs": "Výsledkem je nový seřazený seznam.",
+          "en": "The result is a new sorted list."
+        },
+        "id": "01-17-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "a = [2, 1]\nb = sorted(a)\nprint(a)",
+        "answer": "[2, 1]",
+        "hint": {
+          "cs": "sorted nemění a.",
+          "en": "sorted does not mutate a."
+        },
+        "why": {
+          "cs": "Původní pořadí zůstane stejné.",
+          "en": "The original order remains."
+        },
+        "id": "01-17-b"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň funkci vracející součet hodnot.",
+          "en": "Fill in the function returning the sum."
+        },
+        "code": "print(____(values))",
+        "answer": "sum",
+        "hint": {
+          "cs": "Název má tři písmena.",
+          "en": "The name has three letters."
+        },
+        "why": {
+          "cs": "sum() sčítá prvky.",
+          "en": "sum() adds elements."
+        },
+        "id": "01-17-c"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "print([n * 2 for n in [1, 3, 5]])",
+        "answer": "[2, 6, 10]",
+        "hint": {
+          "cs": "Vynásob každý prvek dvěma.",
+          "en": "Double each element."
+        },
+        "why": {
+          "cs": "Comprehension vytváří nový seznam.",
+          "en": "A comprehension creates a new list."
+        },
+        "id": "01-17-d"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Co vrací items.sort()?",
+          "en": "What does items.sort() return?"
+        },
+        "options": [
+          {
+            "cs": "Nový seznam.",
+            "en": "A new list."
+          },
+          {
+            "cs": "None",
+            "en": "None"
+          },
+          {
+            "cs": "Největší číslo.",
+            "en": "The largest number."
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Metoda mění items na místě.",
+          "en": "The method mutates items in place."
+        },
+        "why": {
+          "cs": "Výsledek není seřazený seznam, ten je uložen v items.",
+          "en": "The sorted list is stored in items, not returned."
+        },
+        "id": "01-17-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš seřazený seznam values sestupně pomocí sorted().",
+          "en": "Print values sorted in descending order using sorted()."
+        },
+        "answer": "[3, 2, 1]",
+        "starter": "",
+        "code": "values = [3, 1, 2]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "sorted",
+              "label": "sorted()"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  3,
+                  1,
+                  2
+                ]
+              },
+              "expected": "[3, 2, 1]"
+            },
+            {
+              "inputs": {
+                "values": []
+              },
+              "expected": "[]"
+            },
+            {
+              "inputs": {
+                "values": [
+                  -2,
+                  0,
+                  3
+                ]
+              },
+              "expected": "[3, 0, -2]"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "sorted(values, reverse=True)",
+          "en": "sorted(values, reverse=True)"
+        },
+        "why": {
+          "cs": "reverse=True obrací směr řazení.",
+          "en": "reverse=True reverses the sort order."
+        },
+        "id": "01-17-f",
+        "solution": "print(sorted(values, reverse=True))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vytvoř a vypiš seznam druhých mocnin values pomocí list comprehension a **.",
+          "en": "Create and print the squares of values using a list comprehension and **."
+        },
+        "answer": "[1, 4, 9]",
+        "starter": "",
+        "code": "values = [1, 2, 3]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "ListComp",
+              "label": "list comprehension"
+            },
+            {
+              "node": "Pow",
+              "label": "**"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "expected": "[1, 4, 9]"
+            },
+            {
+              "inputs": {
+                "values": []
+              },
+              "expected": "[]"
+            },
+            {
+              "inputs": {
+                "values": [
+                  -3,
+                  0
+                ]
+              },
+              "expected": "[9, 0]"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "[n ** 2 for n in values]",
+          "en": "[n ** 2 for n in values]"
+        },
+        "why": {
+          "cs": "Každý vstup má vlastní druhou mocninu.",
+          "en": "Each input has its own square."
+        },
+        "id": "01-17-g",
+        "solution": "print([n ** 2 for n in values])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Pomocí list comprehension vyber pouze kladné hodnoty values a vypiš seznam v původním pořadí.",
+          "en": "Use a list comprehension to keep only positive values and print them in original order."
+        },
+        "answer": "[4, 2]",
+        "starter": "",
+        "code": "values = [-1, 4, 0, 2]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "ListComp",
+              "label": "list comprehension"
+            },
+            {
+              "node": "Gt",
+              "label": ">"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  -1,
+                  4,
+                  0,
+                  2
+                ]
+              },
+              "expected": "[4, 2]"
+            },
+            {
+              "inputs": {
+                "values": []
+              },
+              "expected": "[]"
+            },
+            {
+              "inputs": {
+                "values": [
+                  0,
+                  -3
+                ]
+              },
+              "expected": "[]"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "[n for n in values if n > 0]",
+          "en": "[n for n in values if n > 0]"
+        },
+        "why": {
+          "cs": "Nula není kladná.",
+          "en": "Zero is not positive."
+        },
+        "id": "01-17-h",
+        "solution": "print([n for n in values if n > 0])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš rozdíl maxima a minima neprázdného values pomocí max(), min() a -.",
+          "en": "Print the difference between the maximum and minimum of non-empty values using max(), min() and -."
+        },
+        "answer": "8",
+        "starter": "",
+        "code": "values = [3, 9, 1]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "min",
+              "label": "min()"
+            },
+            {
+              "call": "max",
+              "label": "max()"
+            },
+            {
+              "node": "Sub",
+              "label": "-"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  3,
+                  9,
+                  1
+                ]
+              },
+              "expected": "8"
+            },
+            {
+              "inputs": {
+                "values": [
+                  7
+                ]
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "values": [
+                  -8,
+                  -2,
+                  0
+                ]
+              },
+              "expected": "8"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "max(values) - min(values)",
+          "en": "max(values) - min(values)"
+        },
+        "why": {
+          "cs": "Rozpětí měří rozdíl krajních hodnot.",
+          "en": "The range measures the difference between extremes."
+        },
+        "id": "01-17-i",
+        "solution": "print(max(values) - min(values))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Seřaď připravený seznam values na místě pomocí sort() a vypiš ho.",
+          "en": "Sort values in place using sort() and print it."
+        },
+        "answer": "[1, 2, 3]",
+        "starter": "",
+        "code": "values = [3, 1, 2]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "method": "sort",
+              "label": ".sort()"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  3,
+                  1,
+                  2
+                ]
+              },
+              "expected": "[1, 2, 3]",
+              "state": {
+                "values": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            },
+            {
+              "inputs": {
+                "values": []
+              },
+              "expected": "[]",
+              "state": {
+                "values": []
+              }
+            },
+            {
+              "inputs": {
+                "values": [
+                  2,
+                  -1
+                ]
+              },
+              "expected": "[-1, 2]",
+              "state": {
+                "values": [
+                  -1,
+                  2
+                ]
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "values.sort(), pak print(values).",
+          "en": "values.sort(), then print(values)."
+        },
+        "why": {
+          "cs": "Ověřuje se i změna původního seznamu.",
+          "en": "The original list mutation is also checked."
+        },
+        "id": "01-17-j",
+        "solution": "values.sort()\nprint(values)"
+      }
+    ]
+  },
+  {
+    "id": "01-18",
+    "title": {
+      "cs": "Výjimky a ošetření chyb",
+      "en": "Exceptions and error handling"
+    },
+    "desc": {
+      "cs": "try, except a bezpečné zpracování vstupů.",
+      "en": "try, except and safe input handling."
+    },
+    "notes": {
+      "cs": [
+        "Výjimka je chyba vzniklá během běhu programu. try spustí blok a except zachytí vybraný typ výjimky. Používej konkrétní typ místo holého except.",
+        "ValueError nastane například při int(\"abc\"), ZeroDivisionError při dělení nulou, KeyError při neexistujícím klíči. Nezakrývej chyby, které neumíš řešit.",
+        "else u try běží, když výjimka nenastala. finally slouží k úklidu bez ohledu na výsledek běhu."
+      ],
+      "en": [
+        "An exception is an error during execution. try runs a block and except handles a selected exception type. Prefer specific exception types to a bare except.",
+        "ValueError can occur with int(\"abc\"), ZeroDivisionError with division by zero, KeyError with a missing key. Do not hide errors you cannot handle.",
+        "A try's else runs if no exception occurred. finally performs cleanup regardless of the outcome."
+      ],
+      "example": "try:\n    n = int(\"abc\")\nexcept ValueError:\n    print(\"Invalid\")"
+    },
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Jakou výjimku vyvolá int(\"abc\")?",
+          "en": "Which exception does int(\"abc\") raise?"
+        },
+        "options": [
+          {
+            "cs": "KeyError",
+            "en": "KeyError"
+          },
+          {
+            "cs": "ValueError",
+            "en": "ValueError"
+          },
+          {
+            "cs": "ZeroDivisionError",
+            "en": "ZeroDivisionError"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Převod má neplatnou hodnotu.",
+          "en": "The conversion has an invalid value."
+        },
+        "why": {
+          "cs": "Text abc není zápis celého čísla.",
+          "en": "abc is not an integer representation."
+        },
+        "id": "01-18-a"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň typ výjimky pro dělení nulou.",
+          "en": "Fill in the exception type for division by zero."
+        },
+        "code": "try:\n    print(1 / 0)\nexcept ____:\n    print(\"Error\")",
+        "answer": "ZeroDivisionError",
+        "hint": {
+          "cs": "Název popisuje dělení nulou.",
+          "en": "The name describes division by zero."
+        },
+        "why": {
+          "cs": "Python vyvolá ZeroDivisionError.",
+          "en": "Python raises ZeroDivisionError."
+        },
+        "id": "01-18-b"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "try:\n    print(int(\"x\"))\nexcept ValueError:\n    print(\"Invalid\")",
+        "answer": "Invalid",
+        "hint": {
+          "cs": "Převod x selže.",
+          "en": "Converting x fails."
+        },
+        "why": {
+          "cs": "Vykoná se except.",
+          "en": "The except block runs."
+        },
+        "id": "01-18-c"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "try:\n    n = int(\"3\")\nexcept ValueError:\n    print(\"Bad\")\nelse:\n    print(n)",
+        "answer": "3",
+        "hint": {
+          "cs": "Převod uspěje.",
+          "en": "Conversion succeeds."
+        },
+        "why": {
+          "cs": "else běží, pokud try nevyvolalo výjimku.",
+          "en": "else runs when try raises no exception."
+        },
+        "id": "01-18-d"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Kdy se běžně vykoná finally?",
+          "en": "When does finally normally execute?"
+        },
+        "options": [
+          {
+            "cs": "Jen při úspěchu.",
+            "en": "Only on success."
+          },
+          {
+            "cs": "Jen při chybě.",
+            "en": "Only on error."
+          },
+          {
+            "cs": "Při opuštění try, i při chybě.",
+            "en": "When leaving try, including on error."
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "cs": "Slouží k úklidu.",
+          "en": "It is for cleanup."
+        },
+        "why": {
+          "cs": "finally se běžně vykoná v obou situacích.",
+          "en": "finally normally runs in both situations."
+        },
+        "id": "01-18-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Převeď text na int a vypiš číslo. Pokud převod selže, zachyť ValueError a vypiš Invalid.",
+          "en": "Convert text to int and print the number. If conversion fails, catch ValueError and print Invalid."
+        },
+        "answer": "12",
+        "starter": "",
+        "code": "text = \"12\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Try",
+              "label": "try"
+            },
+            {
+              "node": "ExceptHandler",
+              "label": "except"
+            },
+            {
+              "load": "ValueError",
+              "label": "ValueError"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "load": "text",
+              "label": "text"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "text": "12"
+              },
+              "expected": "12"
+            },
+            {
+              "inputs": {
+                "text": "abc"
+              },
+              "expected": "Invalid"
+            },
+            {
+              "inputs": {
+                "text": "-7"
+              },
+              "expected": "-7"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "try: print(int(text)); except ValueError: print(\"Invalid\").",
+          "en": "try: print(int(text)); except ValueError: print(\"Invalid\")."
+        },
+        "why": {
+          "cs": "Platný i neplatný vstup se zpracují předvídatelně.",
+          "en": "Valid and invalid inputs are handled predictably."
+        },
+        "id": "01-18-f",
+        "solution": "try:\n    print(int(text))\nexcept ValueError:\n    print(\"Invalid\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vypiš a / b. Při dělení nulou zachyť ZeroDivisionError a vypiš Error.",
+          "en": "Print a / b. Catch ZeroDivisionError and print Error when dividing by zero."
+        },
+        "answer": "3.0",
+        "starter": "",
+        "code": "a = 6\nb = 2",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Try",
+              "label": "try"
+            },
+            {
+              "load": "ZeroDivisionError",
+              "label": "ZeroDivisionError"
+            },
+            {
+              "node": "Div",
+              "label": "/"
+            },
+            {
+              "load": "a",
+              "label": "a"
+            },
+            {
+              "load": "b",
+              "label": "b"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "a": 6,
+                "b": 2
+              },
+              "expected": "3.0"
+            },
+            {
+              "inputs": {
+                "a": 5,
+                "b": 0
+              },
+              "expected": "Error"
+            },
+            {
+              "inputs": {
+                "a": 0,
+                "b": 4
+              },
+              "expected": "0.0"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Zachyť konkrétní výjimku ZeroDivisionError.",
+          "en": "Catch the specific ZeroDivisionError exception."
+        },
+        "why": {
+          "cs": "Dělení nulou již nezastaví program nečekaně.",
+          "en": "Division by zero no longer stops the program unexpectedly."
+        },
+        "id": "01-18-g",
+        "solution": "try:\n    print(a / b)\nexcept ZeroDivisionError:\n    print(\"Error\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Přistup k data[key] a vypiš hodnotu. Zachyť KeyError a vypiš Missing, když klíč chybí.",
+          "en": "Access data[key] and print the value. Catch KeyError and print Missing if absent."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "data = {\"a\": 3}\nkey = \"a\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Try",
+              "label": "try"
+            },
+            {
+              "load": "KeyError",
+              "label": "KeyError"
+            },
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "load": "data",
+              "label": "data"
+            },
+            {
+              "load": "key",
+              "label": "key"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "data": {
+                  "a": 3
+                },
+                "key": "a"
+              },
+              "expected": "3"
+            },
+            {
+              "inputs": {
+                "data": {
+                  "a": 3
+                },
+                "key": "b"
+              },
+              "expected": "Missing"
+            },
+            {
+              "inputs": {
+                "data": {
+                  "x": 0
+                },
+                "key": "x"
+              },
+              "expected": "0"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Zkus data[key] uvnitř try.",
+          "en": "Try data[key] inside try."
+        },
+        "why": {
+          "cs": "Zachycuje se pouze očekávaný problém.",
+          "en": "Only the expected problem is handled."
+        },
+        "id": "01-18-h",
+        "solution": "try:\n    print(data[key])\nexcept KeyError:\n    print(\"Missing\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Načti jeden řádek input() bez výzvy, převeď na int a vypiš. Neplatný vstup ošetři přes ValueError výpisem Invalid.",
+          "en": "Read one input() line without a prompt, convert to int and print. Handle invalid input with ValueError by printing Invalid."
+        },
+        "answer": "8",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Try",
+              "label": "try"
+            },
+            {
+              "load": "ValueError",
+              "label": "ValueError"
+            },
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "8",
+              "stdin": [
+                "8"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "Invalid",
+              "stdin": [
+                "hello"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "0",
+              "stdin": [
+                "0"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Převod input() patří do try.",
+          "en": "Put input() conversion in try."
+        },
+        "why": {
+          "cs": "Výjimka umožní užitečnou reakci na špatný vstup.",
+          "en": "An exception enables helpful handling of invalid input."
+        },
+        "id": "01-18-i",
+        "solution": "try:\n    print(int(input()))\nexcept ValueError:\n    print(\"Invalid\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Použij try a except ValueError. Vypiš součet platných celých čísel v texts, neplatná přeskoč.",
+          "en": "Use try and except ValueError. Print the sum of valid integers in texts, skipping invalid entries."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "texts = [\"1\", \"x\", \"2\"]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Try",
+              "label": "try"
+            },
+            {
+              "node": "For",
+              "label": "for"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "load": "ValueError",
+              "label": "ValueError"
+            },
+            {
+              "load": "texts",
+              "label": "texts"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "texts": [
+                  "1",
+                  "x",
+                  "2"
+                ]
+              },
+              "expected": "3"
+            },
+            {
+              "inputs": {
+                "texts": [
+                  "x",
+                  ""
+                ]
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "texts": [
+                  "-3",
+                  "5"
+                ]
+              },
+              "expected": "2"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "V cyklu přičti int(text); při ValueError použij pass (nic nedělej).",
+          "en": "In a loop add int(text); use pass (do nothing) on ValueError."
+        },
+        "why": {
+          "cs": "Jedna špatná položka nezastaví zpracování seznamu.",
+          "en": "One invalid item does not stop the rest."
+        },
+        "id": "01-18-j",
+        "solution": "total = 0\nfor text in texts:\n    try:\n        total += int(text)\n    except ValueError:\n        pass\nprint(total)"
+      }
+    ]
+  },
+  {
+    "id": "01-19",
+    "title": {
+      "cs": "Moduly a standardní knihovna",
+      "en": "Modules and the standard library"
+    },
+    "desc": {
+      "cs": "import, math a statistics.",
+      "en": "import, math and statistics."
+    },
+    "notes": {
+      "cs": [
+        "Modul je soubor s Python kódem a jmenným prostorem. import math načte modul; math.sqrt(9) volá jeho funkci. from math import sqrt umožní volat sqrt přímo.",
+        "math.floor(x) zaokrouhluje dolů, math.ceil(x) nahoru a math.sqrt(x) počítá odmocninu z nezáporného čísla. math.pi je konstanta.",
+        "statistics.mean(values) vypočítá aritmetický průměr a statistics.median(values) medián. Obě vyžadují neprázdná data. Pro úlohy používej standardní knihovnu, bez instalace balíčků."
+      ],
+      "en": [
+        "A module is a file of Python code and a namespace. import math loads the module; math.sqrt(9) calls its function. from math import sqrt permits direct sqrt calls.",
+        "math.floor(x) rounds down, math.ceil(x) rounds up and math.sqrt(x) computes a square root of a non-negative number. math.pi is a constant.",
+        "statistics.mean(values) calculates an arithmetic mean and statistics.median(values) a median. Both require non-empty data. Use the standard library for these exercises; no packages need installing."
+      ],
+      "example": "import math\nimport statistics\nprint(math.sqrt(16))\nprint(statistics.mean([1, 2, 3]))"
+    },
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň klíčové slovo pro načtení modulu.",
+          "en": "Fill in the keyword for loading a module."
+        },
+        "code": "____ math",
+        "answer": "import",
+        "hint": {
+          "cs": "Načti jmenný prostor modulu.",
+          "en": "Load the module namespace."
+        },
+        "why": {
+          "cs": "import zpřístupní modul.",
+          "en": "import makes a module available."
+        },
+        "id": "01-19-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "import math\nprint(math.sqrt(25))",
+        "answer": "5.0",
+        "hint": {
+          "cs": "Odmocnina z 25 je 5.",
+          "en": "The square root of 25 is 5."
+        },
+        "why": {
+          "cs": "math.sqrt vrací float.",
+          "en": "math.sqrt returns a float."
+        },
+        "id": "01-19-b"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "import math\nprint(math.floor(-1.2))",
+        "answer": "-2",
+        "hint": {
+          "cs": "Dolů znamená směrem k menším číslům.",
+          "en": "Down means toward smaller numbers."
+        },
+        "why": {
+          "cs": "-2 je největší celé číslo nepřevyšující -1.2.",
+          "en": "-2 is the greatest integer not exceeding -1.2."
+        },
+        "id": "01-19-c"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Který zápis volá funkci ceil po import math?",
+          "en": "Which expression calls ceil after import math?"
+        },
+        "options": [
+          {
+            "cs": "math.ceil(2.1)",
+            "en": "math.ceil(2.1)"
+          },
+          {
+            "cs": "ceil.math(2.1)",
+            "en": "ceil.math(2.1)"
+          },
+          {
+            "cs": "math(ceil(2.1))",
+            "en": "math(ceil(2.1))"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Modul je před tečkou.",
+          "en": "The module precedes the dot."
+        },
+        "why": {
+          "cs": "Tečka vybírá funkci z modulu.",
+          "en": "The dot selects a function from the module."
+        },
+        "id": "01-19-d"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "import statistics\nprint(statistics.median([1, 9, 3]))",
+        "answer": "3",
+        "hint": {
+          "cs": "Seřaď hodnoty a vyber prostřední.",
+          "en": "Sort the values and choose the middle one."
+        },
+        "why": {
+          "cs": "Medián je 3.",
+          "en": "The median is 3."
+        },
+        "id": "01-19-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Importuj math a pomocí math.ceil() vypiš nejmenší celé číslo alespoň x.",
+          "en": "Import math and print the smallest integer at least x using math.ceil()."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "x = 2.1",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Import",
+              "label": "import math"
+            },
+            {
+              "method": "ceil",
+              "label": ".ceil()"
+            },
+            {
+              "load": "x",
+              "label": "x"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "x": 2.1
+              },
+              "expected": "3"
+            },
+            {
+              "inputs": {
+                "x": -1.2
+              },
+              "expected": "-1"
+            },
+            {
+              "inputs": {
+                "x": 4
+              },
+              "expected": "4"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "import math; print(math.ceil(x)).",
+          "en": "import math; print(math.ceil(x))."
+        },
+        "why": {
+          "cs": "ceil zaokrouhluje směrem nahoru.",
+          "en": "ceil rounds upward."
+        },
+        "id": "01-19-f",
+        "solution": "import math\nprint(math.ceil(x))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Importuj math a vypiš odmocninu z nezáporného n pomocí math.sqrt().",
+          "en": "Import math and print the square root of non-negative n using math.sqrt()."
+        },
+        "answer": "4.0",
+        "starter": "",
+        "code": "n = 16",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Import",
+              "label": "import math"
+            },
+            {
+              "method": "sqrt",
+              "label": ".sqrt()"
+            },
+            {
+              "load": "n",
+              "label": "n"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "n": 16
+              },
+              "expected": "4.0"
+            },
+            {
+              "inputs": {
+                "n": 0
+              },
+              "expected": "0.0"
+            },
+            {
+              "inputs": {
+                "n": 81
+              },
+              "expected": "9.0"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "math.sqrt(n)",
+          "en": "math.sqrt(n)"
+        },
+        "why": {
+          "cs": "Odmocnina má i pro celé výsledky typ float.",
+          "en": "The square root is a float even for whole-valued results."
+        },
+        "id": "01-19-g",
+        "solution": "import math\nprint(math.sqrt(n))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Importuj statistics a pomocí statistics.mean() vypiš průměr neprázdného values.",
+          "en": "Import statistics and print the mean of non-empty values using statistics.mean()."
+        },
+        "answer": "2",
+        "starter": "",
+        "code": "values = [1, 2, 3]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Import",
+              "label": "import statistics"
+            },
+            {
+              "method": "mean",
+              "label": ".mean()"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "expected": "2"
+            },
+            {
+              "inputs": {
+                "values": [
+                  1,
+                  2
+                ]
+              },
+              "expected": "1.5"
+            },
+            {
+              "inputs": {
+                "values": [
+                  10
+                ]
+              },
+              "expected": "10"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "statistics.mean(values)",
+          "en": "statistics.mean(values)"
+        },
+        "why": {
+          "cs": "Aritmetický průměr je součet dělený počtem prvků.",
+          "en": "Arithmetic mean is the sum divided by the count."
+        },
+        "id": "01-19-h",
+        "solution": "import statistics\nprint(statistics.mean(values))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Importuj statistics a vypiš medián neprázdného values pomocí median().",
+          "en": "Import statistics and print the median of non-empty values using median()."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "values = [9, 1, 3]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Import",
+              "label": "import statistics"
+            },
+            {
+              "method": "median",
+              "label": ".median()"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  9,
+                  1,
+                  3
+                ]
+              },
+              "expected": "3"
+            },
+            {
+              "inputs": {
+                "values": [
+                  1,
+                  3
+                ]
+              },
+              "expected": "2.0"
+            },
+            {
+              "inputs": {
+                "values": [
+                  100
+                ]
+              },
+              "expected": "100"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "statistics.median(values)",
+          "en": "statistics.median(values)"
+        },
+        "why": {
+          "cs": "U sudého počtu prvků je medián průměr dvou prostředních.",
+          "en": "For even counts, the median averages the two middle values."
+        },
+        "id": "01-19-i",
+        "solution": "import statistics\nprint(statistics.median(values))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Importuj math a pomocí math.ceil() vypiš počet krabic po capacity kusech potřebný pro count kusů. capacity je kladná.",
+          "en": "Import math and use math.ceil() to print the number of boxes of capacity needed for count items. capacity is positive."
+        },
+        "answer": "4",
+        "starter": "",
+        "code": "count = 17\ncapacity = 5",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Import",
+              "label": "import math"
+            },
+            {
+              "method": "ceil",
+              "label": ".ceil()"
+            },
+            {
+              "node": "Div",
+              "label": "/"
+            },
+            {
+              "load": "count",
+              "label": "count"
+            },
+            {
+              "load": "capacity",
+              "label": "capacity"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "count": 17,
+                "capacity": 5
+              },
+              "expected": "4"
+            },
+            {
+              "inputs": {
+                "count": 20,
+                "capacity": 5
+              },
+              "expected": "4"
+            },
+            {
+              "inputs": {
+                "count": 0,
+                "capacity": 3
+              },
+              "expected": "0"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "math.ceil(count / capacity)",
+          "en": "math.ceil(count / capacity)"
+        },
+        "why": {
+          "cs": "I poslední neúplná krabice se počítá.",
+          "en": "The final partial box counts too."
+        },
+        "id": "01-19-j",
+        "solution": "import math\nprint(math.ceil(count / capacity))"
+      }
+    ]
+  },
+  {
+    "id": "01-20",
+    "title": {
+      "cs": "Soubory a JSON",
+      "en": "Files and JSON"
+    },
+    "desc": {
+      "cs": "Čtení, zápis a strukturovaná data.",
+      "en": "Reading, writing and structured data."
+    },
+    "notes": {
+      "cs": [
+        "with open(\"data.txt\", encoding=\"utf-8\") as file: otevře soubor pro čtení a po bloku jej automaticky zavře. file.read() vrátí celý text. Režim \"w\" soubor vytvoří nebo přepíše.",
+        "V úlohách se soubory používáme dočasné testovací soubory vytvořené pro každý pokus; nezapisuj mimo ně. Při skutečném vývoji vždy zvaž, zda smíš existující soubor přepsat.",
+        "JSON je textový formát pro strukturovaná data. json.loads(text) převede JSON text na Python hodnoty, json.dumps(value) vytvoří JSON text. JSON používá true, false a null; Python True, False a None."
+      ],
+      "en": [
+        "with open(\"data.txt\", encoding=\"utf-8\") as file: opens a file for reading and closes it after the block. file.read() returns all text. Mode \"w\" creates or overwrites a file.",
+        "File exercises use temporary test files created for each attempt; do not write outside them. In real development, always consider whether you may overwrite an existing file.",
+        "JSON is a text format for structured data. json.loads(text) converts JSON text to Python values, json.dumps(value) creates JSON text. JSON uses true, false and null; Python uses True, False and None."
+      ],
+      "example": "import json\ndata = json.loads('{\"count\": 3}')\nprint(data[\"count\"])\nwith open(\"data.txt\", \"w\", encoding=\"utf-8\") as file:\n    file.write(\"Hello\")"
+    },
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Který režim open() přepíše existující soubor?",
+          "en": "Which open() mode overwrites an existing file?"
+        },
+        "options": [
+          {
+            "cs": "r",
+            "en": "r"
+          },
+          {
+            "cs": "w",
+            "en": "w"
+          },
+          {
+            "cs": "Pouze encoding",
+            "en": "Only encoding"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "w znamená write.",
+          "en": "w means write."
+        },
+        "why": {
+          "cs": "Režim w může původní obsah smazat.",
+          "en": "Mode w can erase existing content."
+        },
+        "id": "01-20-a"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň klíčové slovo pro automatické zavření souboru.",
+          "en": "Fill in the keyword for automatic file closing."
+        },
+        "code": "____ open(\"data.txt\", encoding=\"utf-8\") as file:\n    text = file.read()",
+        "answer": "with",
+        "hint": {
+          "cs": "Jde o kontextový blok.",
+          "en": "It is a context block."
+        },
+        "why": {
+          "cs": "with zavře soubor při opuštění bloku.",
+          "en": "with closes the file when leaving the block."
+        },
+        "id": "01-20-b"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "import json\nprint(json.loads('{\"count\": 3}')[\"count\"])",
+        "answer": "3",
+        "hint": {
+          "cs": "loads vytvoří slovník.",
+          "en": "loads creates a dictionary."
+        },
+        "why": {
+          "cs": "Klíč count má hodnotu 3.",
+          "en": "The count key holds 3."
+        },
+        "id": "01-20-c"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Co vrací json.dumps()?",
+          "en": "What does json.dumps() return?"
+        },
+        "options": [
+          {
+            "cs": "JSON text.",
+            "en": "JSON text."
+          },
+          {
+            "cs": "Otevřený soubor.",
+            "en": "An open file."
+          },
+          {
+            "cs": "Vždy číslo.",
+            "en": "Always a number."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "dumps serializuje hodnotu.",
+          "en": "dumps serializes a value."
+        },
+        "why": {
+          "cs": "Výsledkem je řetězec ve formátu JSON.",
+          "en": "The result is a JSON string."
+        },
+        "id": "01-20-d"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "import json\nprint(json.loads(\"true\"))",
+        "answer": "True",
+        "hint": {
+          "cs": "JSON true se převádí na bool.",
+          "en": "JSON true converts to bool."
+        },
+        "why": {
+          "cs": "Python zobrazí True s velkým T.",
+          "en": "Python prints True with a capital T."
+        },
+        "id": "01-20-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Přečti testovací soubor data.txt pomocí with a read() a vypiš jeho obsah bez dalšího nového řádku, použij end=\"\".",
+          "en": "Read test file data.txt using with and read() and print its content without an extra newline using end=\"\"."
+        },
+        "answer": "Hello",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "With",
+              "label": "with"
+            },
+            {
+              "call": "open",
+              "label": "open()"
+            },
+            {
+              "method": "read",
+              "label": ".read()"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "Hello",
+              "files": {
+                "data.txt": "Hello"
+              },
+              "fileCheck": {
+                "data.txt": "Hello"
+              }
+            },
+            {
+              "inputs": {},
+              "expected": "Python",
+              "files": {
+                "data.txt": "Python"
+              },
+              "fileCheck": {
+                "data.txt": "Python"
+              }
+            },
+            {
+              "inputs": {},
+              "expected": "",
+              "files": {
+                "data.txt": ""
+              },
+              "fileCheck": {
+                "data.txt": ""
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "with open(..., encoding=\"utf-8\") as file: print(file.read(), end=\"\").",
+          "en": "with open(..., encoding=\"utf-8\") as file: print(file.read(), end=\"\")."
+        },
+        "why": {
+          "cs": "Soubor se zavře a obsah zůstane beze změny.",
+          "en": "The file is closed and its content stays unchanged."
+        },
+        "id": "01-20-f",
+        "solution": "with open(\"data.txt\", encoding=\"utf-8\") as file:\n    print(file.read(), end=\"\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Pomocí with zapiš text do result.txt v režimu w a vypiš Done. Nepřidávej nový řádek do souboru.",
+          "en": "Use with to write text to result.txt in w mode and print Done. Do not add a newline to the file."
+        },
+        "answer": "Done",
+        "starter": "",
+        "code": "text = \"Hello\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "With",
+              "label": "with"
+            },
+            {
+              "call": "open",
+              "label": "open()"
+            },
+            {
+              "method": "write",
+              "label": ".write()"
+            },
+            {
+              "load": "text",
+              "label": "text"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "text": "Hello"
+              },
+              "expected": "Done",
+              "files": {
+                "result.txt": "old"
+              },
+              "fileCheck": {
+                "result.txt": "Hello"
+              }
+            },
+            {
+              "inputs": {
+                "text": ""
+              },
+              "expected": "Done",
+              "files": {
+                "result.txt": "old"
+              },
+              "fileCheck": {
+                "result.txt": ""
+              }
+            },
+            {
+              "inputs": {
+                "text": "Čau"
+              },
+              "expected": "Done",
+              "files": {},
+              "fileCheck": {
+                "result.txt": "Čau"
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "open(\"result.txt\", \"w\", encoding=\"utf-8\"); file.write(text).",
+          "en": "open(\"result.txt\", \"w\", encoding=\"utf-8\"); file.write(text)."
+        },
+        "why": {
+          "cs": "Kontrola ověřuje skutečný zapsaný obsah.",
+          "en": "The check verifies the actual written content."
+        },
+        "id": "01-20-g",
+        "solution": "with open(\"result.txt\", \"w\", encoding=\"utf-8\") as file:\n    file.write(text)\nprint(\"Done\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Importuj json, načti payload pomocí json.loads() a vypiš hodnotu count.",
+          "en": "Import json, parse payload using json.loads() and print count."
+        },
+        "answer": "5",
+        "starter": "",
+        "code": "payload = \"{\\\"count\\\": 5}\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Import",
+              "label": "import json"
+            },
+            {
+              "method": "loads",
+              "label": ".loads()"
+            },
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "load": "payload",
+              "label": "payload"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "payload": "{\"count\": 5}"
+              },
+              "expected": "5"
+            },
+            {
+              "inputs": {
+                "payload": "{\"count\": 0}"
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "payload": "{\"count\": 12, \"ok\": true}"
+              },
+              "expected": "12"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "json.loads(payload)[\"count\"]",
+          "en": "json.loads(payload)[\"count\"]"
+        },
+        "why": {
+          "cs": "Strukturovaný text se převede na slovník.",
+          "en": "Structured text becomes a dictionary."
+        },
+        "id": "01-20-h",
+        "solution": "import json\nprint(json.loads(payload)[\"count\"])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Importuj json a vypiš JSON reprezentaci připraveného seznamu values pomocí json.dumps().",
+          "en": "Import json and print the JSON representation of values using json.dumps()."
+        },
+        "answer": "[1, 2]",
+        "starter": "",
+        "code": "values = [1, 2]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Import",
+              "label": "import json"
+            },
+            {
+              "method": "dumps",
+              "label": ".dumps()"
+            },
+            {
+              "load": "values",
+              "label": "values"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  1,
+                  2
+                ]
+              },
+              "expected": "[1, 2]"
+            },
+            {
+              "inputs": {
+                "values": []
+              },
+              "expected": "[]"
+            },
+            {
+              "inputs": {
+                "values": [
+                  true,
+                  null
+                ]
+              },
+              "expected": "[true, null]"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "json.dumps(values)",
+          "en": "json.dumps(values)"
+        },
+        "why": {
+          "cs": "JSON má vlastní zápis logických a prázdných hodnot.",
+          "en": "JSON has its own Boolean and null notation."
+        },
+        "id": "01-20-i",
+        "solution": "import json\nprint(json.dumps(values))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Přečti testovací data.json pomocí with a json.load(file), vypiš součet čísel pod klíčem values.",
+          "en": "Read test file data.json using with and json.load(file), then print the sum of numbers under values."
+        },
+        "answer": "6",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "With",
+              "label": "with"
+            },
+            {
+              "call": "open",
+              "label": "open()"
+            },
+            {
+              "method": "load",
+              "label": ".load()"
+            },
+            {
+              "call": "sum",
+              "label": "sum()"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "6",
+              "files": {
+                "data.json": "{\"values\":[1,2,3]}"
+              }
+            },
+            {
+              "inputs": {},
+              "expected": "0",
+              "files": {
+                "data.json": "{\"values\":[]}"
+              }
+            },
+            {
+              "inputs": {},
+              "expected": "-2",
+              "files": {
+                "data.json": "{\"values\":[-5,3]}"
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "data = json.load(file); sum(data[\"values\"]).",
+          "en": "data = json.load(file); sum(data[\"values\"])."
+        },
+        "why": {
+          "cs": "json.load čte přímo ze souboru, loads z textu.",
+          "en": "json.load reads from a file, loads from a string."
+        },
+        "id": "01-20-j",
+        "solution": "import json\nwith open(\"data.json\", encoding=\"utf-8\") as file:\n    data = json.load(file)\nprint(sum(data[\"values\"]))"
+      }
+    ]
+  },
+  {
+    "id": "01-21",
+    "title": {
+      "cs": "Funkce do hloubky",
+      "en": "Functions in depth"
+    },
+    "desc": {
+      "cs": "Výchozí argumenty, lokální proměnné a rozklad problému.",
+      "en": "Default arguments, local variables and decomposition."
+    },
+    "notes": {
+      "cs": [
+        "Parametr s výchozí hodnotou, například def total(price, quantity=1), je volitelný. Při volání můžeš zadat quantity podle jména.",
+        "Proměnné vytvořené uvnitř funkce jsou obvykle lokální. Rozděl složitou funkci na menší funkce a testuj je nezávislým voláním."
+      ],
+      "en": [
+        "A parameter with a default, e.g. def total(price, quantity=1), is optional. Calls can supply quantity by name.",
+        "Variables created inside a function are usually local. Break complex functions into smaller functions and test them independently."
+      ],
+      "example": "def subtotal(price, quantity=1):\n    return price * quantity\n\nprint(subtotal(5))\nprint(subtotal(5, quantity=3))"
+    },
+    "questions": [
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "def power(n, exponent=2):\n    return n ** exponent\nprint(power(4))",
+        "answer": "16",
+        "hint": {
+          "cs": "Exponent nebyl předán.",
+          "en": "The exponent was omitted."
+        },
+        "why": {
+          "cs": "Použije se výchozí hodnota 2.",
+          "en": "The default value 2 is used."
+        },
+        "id": "01-21-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "def calc(a, b=2):\n    return a * b\nprint(calc(3, b=4))",
+        "answer": "12",
+        "hint": {
+          "cs": "Pojmenovaný argument přepíše výchozí hodnotu.",
+          "en": "The keyword argument overrides the default."
+        },
+        "why": {
+          "cs": "b je při tomto volání 4.",
+          "en": "b is 4 in this call."
+        },
+        "id": "01-21-b"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Kde je obvykle dostupná proměnná vytvořená uvnitř funkce?",
+          "en": "Where is a variable created inside a function normally available?"
+        },
+        "options": [
+          {
+            "cs": "V každé jiné funkci.",
+            "en": "In every other function."
+          },
+          {
+            "cs": "V těle dané funkce.",
+            "en": "Inside that function."
+          },
+          {
+            "cs": "Jen v JSON.",
+            "en": "Only in JSON."
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Rozlišuj lokální a vnější prostor.",
+          "en": "Distinguish local and outer scope."
+        },
+        "why": {
+          "cs": "Lokální proměnná nemusí existovat mimo funkci.",
+          "en": "A local variable need not exist outside the function."
+        },
+        "id": "01-21-c"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "x = 9\ndef f():\n    x = 2\n    return x\nprint(x)",
+        "answer": "9",
+        "hint": {
+          "cs": "Lokální přiřazení nemění vnější x.",
+          "en": "Local assignment does not change the outer x."
+        },
+        "why": {
+          "cs": "Vnější hodnota zůstává 9.",
+          "en": "The outer value remains 9."
+        },
+        "id": "01-21-d"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň příkaz předávající výsledek volajícímu.",
+          "en": "Fill in the statement returning a result."
+        },
+        "code": "def square(n):\n    ____ n * n",
+        "answer": "return",
+        "hint": {
+          "cs": "Nejde o print().",
+          "en": "It is not print()."
+        },
+        "why": {
+          "cs": "return umožňuje výsledek dále použít.",
+          "en": "return allows the result to be reused."
+        },
+        "id": "01-21-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Definuj total(price, quantity=1), která vrátí součin. Vypiš total(price).",
+          "en": "Define total(price, quantity=1) returning the product. Print total(price)."
+        },
+        "answer": "5",
+        "starter": "",
+        "code": "price = 5",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "total",
+              "label": "def total"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "node": "Mult",
+              "label": "*"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "price": 5
+              },
+              "expected": "5",
+              "functionCheck": {
+                "name": "total",
+                "args": [
+                  4,
+                  3
+                ],
+                "expected": 12
+              }
+            },
+            {
+              "inputs": {
+                "price": 9
+              },
+              "expected": "9",
+              "functionCheck": {
+                "name": "total",
+                "args": [
+                  7
+                ],
+                "expected": 7
+              }
+            },
+            {
+              "inputs": {
+                "price": 0
+              },
+              "expected": "0",
+              "functionCheck": {
+                "name": "total",
+                "args": [
+                  8,
+                  0
+                ],
+                "expected": 0
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Výchozí quantity nastav na 1.",
+          "en": "Set default quantity to 1."
+        },
+        "why": {
+          "cs": "Testuje se volání s výchozím i vlastním argumentem.",
+          "en": "Both default and explicit arguments are tested."
+        },
+        "id": "01-21-f",
+        "solution": "def total(price, quantity=1):\n    return price * quantity\nprint(total(price))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Definuj clamp(n, low, high), která omezí n na interval low až high včetně. Vypiš clamp(value, 0, 10).",
+          "en": "Define clamp(n, low, high) restricting n to the inclusive interval low to high. Print clamp(value, 0, 10)."
+        },
+        "answer": "10",
+        "starter": "",
+        "code": "value = 15",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "clamp",
+              "label": "def clamp"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "value": 15
+              },
+              "expected": "10",
+              "functionCheck": {
+                "name": "clamp",
+                "args": [
+                  -2,
+                  1,
+                  5
+                ],
+                "expected": 1
+              }
+            },
+            {
+              "inputs": {
+                "value": -3
+              },
+              "expected": "0",
+              "functionCheck": {
+                "name": "clamp",
+                "args": [
+                  4,
+                  2,
+                  7
+                ],
+                "expected": 4
+              }
+            },
+            {
+              "inputs": {
+                "value": 6
+              },
+              "expected": "6",
+              "functionCheck": {
+                "name": "clamp",
+                "args": [
+                  20,
+                  2,
+                  9
+                ],
+                "expected": 9
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Můžeš použít min(high, max(low, n)).",
+          "en": "You can use min(high, max(low, n))."
+        },
+        "why": {
+          "cs": "Hranice se aplikují i při nezávislém volání.",
+          "en": "Bounds are applied in independent calls too."
+        },
+        "id": "01-21-g",
+        "solution": "def clamp(n, low, high):\n    return min(high, max(low, n))\nprint(clamp(value, 0, 10))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Definuj square(n) vracející n * n a sum_squares(a, b) využívající square. Vypiš sum_squares(x, y).",
+          "en": "Define square(n) returning n * n and sum_squares(a, b) using square. Print sum_squares(x, y)."
+        },
+        "answer": "25",
+        "starter": "",
+        "code": "x = 3\ny = 4",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "square",
+              "label": "def square"
+            },
+            {
+              "function": "sum_squares",
+              "label": "def sum_squares"
+            },
+            {
+              "call": "square",
+              "label": "square()"
+            },
+            {
+              "call": "sum_squares",
+              "label": "sum_squares()"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "x": 3,
+                "y": 4
+              },
+              "expected": "25",
+              "functionCheck": {
+                "name": "sum_squares",
+                "args": [
+                  1,
+                  2
+                ],
+                "expected": 5
+              }
+            },
+            {
+              "inputs": {
+                "x": -2,
+                "y": 5
+              },
+              "expected": "29",
+              "functionCheck": {
+                "name": "sum_squares",
+                "args": [
+                  0,
+                  0
+                ],
+                "expected": 0
+              }
+            },
+            {
+              "inputs": {
+                "x": 0,
+                "y": 8
+              },
+              "expected": "64",
+              "functionCheck": {
+                "name": "sum_squares",
+                "args": [
+                  -4,
+                  3
+                ],
+                "expected": 25
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Druhá funkce může vrátit square(a) + square(b).",
+          "en": "The second function can return square(a) + square(b)."
+        },
+        "why": {
+          "cs": "Menší funkce lze znovu využít.",
+          "en": "Smaller functions can be reused."
+        },
+        "id": "01-21-h",
+        "solution": "def square(n):\n    return n * n\n\ndef sum_squares(a, b):\n    return square(a) + square(b)\nprint(sum_squares(x, y))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Definuj count_long(words, minimum), která vrátí počet slov s délkou alespoň minimum. Vypiš count_long(items, limit).",
+          "en": "Define count_long(words, minimum) returning the number of words at least minimum characters long. Print count_long(items, limit)."
+        },
+        "answer": "2",
+        "starter": "",
+        "code": "items = [\"a\", \"code\", \"test\"]\nlimit = 4",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "count_long",
+              "label": "def count_long"
+            },
+            {
+              "call": "len",
+              "label": "len()"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "node": "GtE",
+              "label": ">="
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "items": [
+                  "a",
+                  "code",
+                  "test"
+                ],
+                "limit": 4
+              },
+              "expected": "2",
+              "functionCheck": {
+                "name": "count_long",
+                "args": [
+                  [
+                    "xx",
+                    "x",
+                    "abc"
+                  ],
+                  2
+                ],
+                "expected": 2
+              }
+            },
+            {
+              "inputs": {
+                "items": [],
+                "limit": 3
+              },
+              "expected": "0",
+              "functionCheck": {
+                "name": "count_long",
+                "args": [
+                  [
+                    "a"
+                  ],
+                  1
+                ],
+                "expected": 1
+              }
+            },
+            {
+              "inputs": {
+                "items": [
+                  "a",
+                  "bb",
+                  "ccc"
+                ],
+                "limit": 2
+              },
+              "expected": "2",
+              "functionCheck": {
+                "name": "count_long",
+                "args": [
+                  [
+                    "a",
+                    "b"
+                  ],
+                  3
+                ],
+                "expected": 0
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Procházej words a porovnávej len(word) s minimum.",
+          "en": "Iterate words and compare len(word) with minimum."
+        },
+        "why": {
+          "cs": "Funkce pracuje s jinými kolekcemi i limity.",
+          "en": "The function works with other collections and limits."
+        },
+        "id": "01-21-i",
+        "solution": "def count_long(words, minimum):\n    count = 0\n    for word in words:\n        if len(word) >= minimum:\n            count += 1\n    return count\nprint(count_long(items, limit))"
+      }
+    ]
+  },
+  {
+    "id": "01-22",
+    "title": {
+      "cs": "Základy objektů a tříd",
+      "en": "Objects and classes"
+    },
+    "desc": {
+      "cs": "Třídy, instance, atributy a metody.",
+      "en": "Classes, instances, attributes and methods."
+    },
+    "notes": {
+      "cs": [
+        "Třída popisuje podobu a chování objektů; instance je konkrétní objekt. __init__(self, value) nastaví počáteční stav instance.",
+        "self odkazuje na instanci, pro kterou byla metoda zavolána. instance.method() předá self automaticky. Každá instance má vlastní hodnoty atributů."
+      ],
+      "en": [
+        "A class describes objects and behaviour; an instance is a concrete object. __init__(self, value) initializes instance state.",
+        "self refers to the instance whose method is being called. instance.method() supplies self automatically. Each instance has its own attribute values."
+      ],
+      "example": "class Counter:\n    def __init__(self, value):\n        self.value = value\n    def add(self, n):\n        self.value += n\n\nc = Counter(2)\nc.add(3)\nprint(c.value)"
+    },
+    "questions": [
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň klíčové slovo definice třídy.",
+          "en": "Fill in the class definition keyword."
+        },
+        "code": "____ Counter:\n    pass",
+        "answer": "class",
+        "hint": {
+          "cs": "Začíná na c.",
+          "en": "Starts with c."
+        },
+        "why": {
+          "cs": "class definuje třídu.",
+          "en": "class defines a class."
+        },
+        "id": "01-22-a"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Na co odkazuje self v běžné metodě?",
+          "en": "What does self refer to in an ordinary method?"
+        },
+        "options": [
+          {
+            "cs": "Na aktuální instanci.",
+            "en": "The current instance."
+          },
+          {
+            "cs": "Na všechny instance zároveň.",
+            "en": "All instances simultaneously."
+          },
+          {
+            "cs": "Na modul math.",
+            "en": "The math module."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Metoda pracuje s konkrétním objektem.",
+          "en": "A method operates on one object."
+        },
+        "why": {
+          "cs": "self umožňuje přístup k jeho atributům.",
+          "en": "self provides access to its attributes."
+        },
+        "id": "01-22-b"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň název inicializační metody.",
+          "en": "Fill in the initializer method name."
+        },
+        "code": "class Item:\n    def ____(self, name):\n        self.name = name",
+        "answer": "__init__",
+        "hint": {
+          "cs": "Dvě podtržítka z obou stran.",
+          "en": "Two underscores on each side."
+        },
+        "why": {
+          "cs": "__init__ inicializuje instanci.",
+          "en": "__init__ initializes the instance."
+        },
+        "id": "01-22-c"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "class Item:\n    def __init__(self, value):\n        self.value = value\na = Item(3)\nb = Item(8)\na.value = 5\nprint(b.value)",
+        "answer": "8",
+        "hint": {
+          "cs": "a a b jsou různé objekty.",
+          "en": "a and b are different objects."
+        },
+        "why": {
+          "cs": "Změna a.value nemění b.value.",
+          "en": "Changing a.value does not change b.value."
+        },
+        "id": "01-22-d"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Který zápis zavolá metodu add na counter?",
+          "en": "Which expression calls add on counter?"
+        },
+        "options": [
+          {
+            "cs": "add.counter(2)",
+            "en": "add.counter(2)"
+          },
+          {
+            "cs": "counter.add(2)",
+            "en": "counter.add(2)"
+          },
+          {
+            "cs": "counter = add",
+            "en": "counter = add"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Objekt je před tečkou.",
+          "en": "The object precedes the dot."
+        },
+        "why": {
+          "cs": "Metoda se volá pomocí tečky a závorek.",
+          "en": "A method is called with dot notation and parentheses."
+        },
+        "id": "01-22-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vytvoř Item s __init__(self, name), která uloží self.name. Vytvoř item z name a vypiš item.name.",
+          "en": "Create Item with __init__(self, name) storing self.name. Create item from name and print item.name."
+        },
+        "answer": "Book",
+        "starter": "",
+        "code": "name = \"Book\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "ClassDef",
+              "label": "class"
+            },
+            {
+              "function": "__init__",
+              "label": "def __init__"
+            },
+            {
+              "node": "Attribute",
+              "label": "attribute"
+            },
+            {
+              "call": "Item",
+              "label": "Item()"
+            },
+            {
+              "load": "name",
+              "label": "name"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "name": "Book"
+              },
+              "expected": "Book"
+            },
+            {
+              "inputs": {
+                "name": "Pen"
+              },
+              "expected": "Pen"
+            },
+            {
+              "inputs": {
+                "name": ""
+              },
+              "expected": ""
+            }
+          ]
+        },
+        "hint": {
+          "cs": "self.name = name",
+          "en": "self.name = name"
+        },
+        "why": {
+          "cs": "Instance drží vlastní atribut.",
+          "en": "The instance holds its own attribute."
+        },
+        "id": "01-22-f",
+        "solution": "class Item:\n    def __init__(self, name):\n        self.name = name\nitem = Item(name)\nprint(item.name)"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Definuj Counter s atributem value a metodou add(n), která zvýší value o n. Vytvoř Counter(start), zavolej add(delta) a vypiš value.",
+          "en": "Define Counter with value and method add(n) increasing value by n. Create Counter(start), call add(delta), and print value."
+        },
+        "answer": "5",
+        "starter": "",
+        "code": "start = 2\ndelta = 3",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "ClassDef",
+              "label": "class"
+            },
+            {
+              "function": "__init__",
+              "label": "def __init__"
+            },
+            {
+              "function": "add",
+              "label": "def add"
+            },
+            {
+              "method": "add",
+              "label": ".add()"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "start": 2,
+                "delta": 3
+              },
+              "expected": "5"
+            },
+            {
+              "inputs": {
+                "start": 10,
+                "delta": -4
+              },
+              "expected": "6"
+            },
+            {
+              "inputs": {
+                "start": 0,
+                "delta": 0
+              },
+              "expected": "0"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Uvnitř add použij self.value += n.",
+          "en": "Inside add, use self.value += n."
+        },
+        "why": {
+          "cs": "Metoda mění stav konkrétní instance.",
+          "en": "The method changes one instance's state."
+        },
+        "id": "01-22-g",
+        "solution": "class Counter:\n    def __init__(self, value):\n        self.value = value\n    def add(self, n):\n        self.value += n\ncounter = Counter(start)\ncounter.add(delta)\nprint(counter.value)"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vytvoř Rectangle(width, height) a metodu area(), která vrátí součin atributů. Vypiš Rectangle(w, h).area().",
+          "en": "Create Rectangle(width, height) and method area() returning the product of its attributes. Print Rectangle(w, h).area()."
+        },
+        "answer": "12",
+        "starter": "",
+        "code": "w = 3\nh = 4",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "ClassDef",
+              "label": "class"
+            },
+            {
+              "function": "__init__",
+              "label": "def __init__"
+            },
+            {
+              "function": "area",
+              "label": "def area"
+            },
+            {
+              "method": "area",
+              "label": ".area()"
+            },
+            {
+              "node": "Mult",
+              "label": "*"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "w": 3,
+                "h": 4
+              },
+              "expected": "12"
+            },
+            {
+              "inputs": {
+                "w": 0,
+                "h": 8
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "w": 2,
+                "h": 7
+              },
+              "expected": "14"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "area vrací self.width * self.height.",
+          "en": "area returns self.width * self.height."
+        },
+        "why": {
+          "cs": "Výpočet patří k datům objektu.",
+          "en": "The calculation belongs with the object's data."
+        },
+        "id": "01-22-h",
+        "solution": "class Rectangle:\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n    def area(self):\n        return self.width * self.height\nprint(Rectangle(w, h).area())"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Vytvoř dvě instance Counter(x) a Counter(y) s vlastní value a metodou add(n). Zvyš pouze první o delta. Vypiš obě hodnoty oddělené mezerou.",
+          "en": "Create two Counter instances with x and y, each with its own value and add(n). Increase only the first by delta. Print both values separated by a space."
+        },
+        "answer": "4 5",
+        "starter": "",
+        "code": "x = 1\ny = 5\ndelta = 3",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "ClassDef",
+              "label": "class"
+            },
+            {
+              "function": "add",
+              "label": "def add"
+            },
+            {
+              "method": "add",
+              "label": ".add()"
+            },
+            {
+              "call": "Counter",
+              "label": "Counter()"
+            },
+            {
+              "load": "x",
+              "label": "x"
+            },
+            {
+              "load": "y",
+              "label": "y"
+            },
+            {
+              "load": "delta",
+              "label": "delta"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "x": 1,
+                "y": 5,
+                "delta": 3
+              },
+              "expected": "4 5"
+            },
+            {
+              "inputs": {
+                "x": 9,
+                "y": 0,
+                "delta": -1
+              },
+              "expected": "8 0"
+            },
+            {
+              "inputs": {
+                "x": 0,
+                "y": 0,
+                "delta": 2
+              },
+              "expected": "2 0"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Použij dvě instance se self.value.",
+          "en": "Use two instances with self.value."
+        },
+        "why": {
+          "cs": "Každá instance má vlastní stav.",
+          "en": "Each instance has its own state."
+        },
+        "id": "01-22-i",
+        "solution": "class Counter:\n    def __init__(self, value):\n        self.value = value\n    def add(self, n):\n        self.value += n\na = Counter(x)\nb = Counter(y)\na.add(delta)\nprint(a.value, b.value)"
+      }
+    ]
+  },
+  {
+    "id": "01-23",
+    "title": {
+      "cs": "Testy a ladění programů",
+      "en": "Testing and debugging"
+    },
+    "desc": {
+      "cs": "Hraniční případy, assert a systematická oprava chyb.",
+      "en": "Boundary cases, assert and systematic bug fixing."
+    },
+    "notes": {
+      "cs": [
+        "Testovací případ obsahuje vstup a očekávaný výsledek. Zkus také nulu, hranice, prázdný seznam a záporné hodnoty, pokud dávají smysl.",
+        "assert podmínka vyvolá AssertionError, pokud je nepravdivá. Při ladění reprodukuj chybu, vytvoř test, který selže, oprav příčinu a znovu spusť testy."
+      ],
+      "en": [
+        "A test case contains an input and expected result. Also try zero, boundaries, empty lists and negative values where appropriate.",
+        "assert condition raises AssertionError when false. When debugging, reproduce the bug, create a failing test, fix its cause and rerun tests."
+      ],
+      "example": "def double(n):\n    return n * 2\nassert double(0) == 0\nassert double(-3) == -6\nprint(\"OK\")"
+    },
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Co by měl test obsahovat?",
+          "en": "What should a test contain?"
+        },
+        "options": [
+          {
+            "cs": "Výsledek bez vstupu.",
+            "en": "A result without input."
+          },
+          {
+            "cs": "Vstup a očekávaný výsledek.",
+            "en": "An input and expected result."
+          },
+          {
+            "cs": "Náhodný text.",
+            "en": "Random text."
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Co ověřuješ a s jakým očekáváním?",
+          "en": "What are you checking and what do you expect?"
+        },
+        "why": {
+          "cs": "Vstup a očekávání umožní porovnání.",
+          "en": "Input and expectation enable comparison."
+        },
+        "id": "01-23-a"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň příkaz vývojové kontroly.",
+          "en": "Fill in the assertion keyword."
+        },
+        "code": "____ double(4) == 8",
+        "answer": "assert",
+        "hint": {
+          "cs": "Nepravda vyvolá AssertionError.",
+          "en": "False raises AssertionError."
+        },
+        "why": {
+          "cs": "assert kontroluje podmínku.",
+          "en": "assert checks the condition."
+        },
+        "id": "01-23-b"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "assert 2 + 3 == 5\nprint(\"OK\")",
+        "answer": "OK",
+        "hint": {
+          "cs": "Podmínka je pravdivá.",
+          "en": "The condition is true."
+        },
+        "why": {
+          "cs": "Program pokračuje za assert.",
+          "en": "Execution continues after assert."
+        },
+        "id": "01-23-c"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Které hodnoty nejlépe ověří hranici age >= 18?",
+          "en": "Which values best test the boundary age >= 18?"
+        },
+        "options": [
+          {
+            "cs": "40",
+            "en": "40"
+          },
+          {
+            "cs": "1",
+            "en": "1"
+          },
+          {
+            "cs": "17 a 18",
+            "en": "17 and 18"
+          }
+        ],
+        "answer": 2,
+        "hint": {
+          "cs": "Ověř obě strany hranice.",
+          "en": "Check both sides of the boundary."
+        },
+        "why": {
+          "cs": "17 a 18 odhalí rozdíl mezi > a >=.",
+          "en": "17 and 18 reveal the difference between > and >=."
+        },
+        "id": "01-23-d"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Jak postupovat při opravě chyby?",
+          "en": "How should you fix a bug?"
+        },
+        "options": [
+          {
+            "cs": "Reprodukovat, přidat test, opravit, znovu testovat.",
+            "en": "Reproduce, add a test, fix, retest."
+          },
+          {
+            "cs": "Smazat neúspěšný test.",
+            "en": "Delete the failing test."
+          },
+          {
+            "cs": "Nahradit výsledek náhodným číslem.",
+            "en": "Replace the result with a random number."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Test musí zůstat důkazem opravy.",
+          "en": "Keep the test as evidence of the fix."
+        },
+        "why": {
+          "cs": "Regresní test chrání před návratem chyby.",
+          "en": "A regression test guards against recurrence."
+        },
+        "id": "01-23-e"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Oprav is_adult(age), aby hranice 18 byla zahrnuta. Přidej assert pro 17 i 18. Vypiš is_adult(n).",
+          "en": "Fix is_adult(age) so 18 is included. Add assertions for 17 and 18. Print is_adult(n)."
+        },
+        "answer": "True",
+        "starter": "def is_adult(age):\n    return age > 18\n",
+        "code": "n = 18",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "is_adult",
+              "label": "def is_adult"
+            },
+            {
+              "node": "Assert",
+              "label": "assert"
+            },
+            {
+              "node": "GtE",
+              "label": ">="
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "n": 18
+              },
+              "expected": "True",
+              "functionCheck": {
+                "name": "is_adult",
+                "args": [
+                  17
+                ],
+                "expected": false
+              }
+            },
+            {
+              "inputs": {
+                "n": 17
+              },
+              "expected": "False",
+              "functionCheck": {
+                "name": "is_adult",
+                "args": [
+                  30
+                ],
+                "expected": true
+              }
+            },
+            {
+              "inputs": {
+                "n": 0
+              },
+              "expected": "False",
+              "functionCheck": {
+                "name": "is_adult",
+                "args": [
+                  18
+                ],
+                "expected": true
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Změň > na >= a ověř oba hraniční vstupy.",
+          "en": "Change > to >= and check both boundaries."
+        },
+        "why": {
+          "cs": "Hranice je ověřena nezávislým voláním.",
+          "en": "The boundary is checked with an independent call."
+        },
+        "id": "01-23-f",
+        "solution": "def is_adult(age):\n    return age >= 18\nassert is_adult(17) == False\nassert is_adult(18) == True\nprint(is_adult(n))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Definuj safe_total(values), která vrátí součet i pro []. Přidej assert pro [] a [1, 2]. Vypiš safe_total(items).",
+          "en": "Define safe_total(values) returning the sum even for []. Add assertions for [] and [1, 2]. Print safe_total(items)."
+        },
+        "answer": "7",
+        "starter": "",
+        "code": "items = [3, 4]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "safe_total",
+              "label": "def safe_total"
+            },
+            {
+              "node": "Assert",
+              "label": "assert"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "items": [
+                  3,
+                  4
+                ]
+              },
+              "expected": "7",
+              "functionCheck": {
+                "name": "safe_total",
+                "args": [
+                  []
+                ],
+                "expected": 0
+              }
+            },
+            {
+              "inputs": {
+                "items": []
+              },
+              "expected": "0",
+              "functionCheck": {
+                "name": "safe_total",
+                "args": [
+                  [
+                    2,
+                    -3
+                  ]
+                ],
+                "expected": -1
+              }
+            },
+            {
+              "inputs": {
+                "items": [
+                  -2,
+                  5
+                ]
+              },
+              "expected": "3",
+              "functionCheck": {
+                "name": "safe_total",
+                "args": [
+                  [
+                    10
+                  ]
+                ],
+                "expected": 10
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "sum([]) je 0.",
+          "en": "sum([]) is 0."
+        },
+        "why": {
+          "cs": "Prázdná kolekce je platný hraniční případ.",
+          "en": "An empty collection is a valid boundary case."
+        },
+        "id": "01-23-g",
+        "solution": "def safe_total(values):\n    return sum(values)\nassert safe_total([]) == 0\nassert safe_total([1, 2]) == 3\nprint(safe_total(items))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Oprav discount(price): má vracet 80 % ceny. Vypiš discount(amount) formátované na dvě desetinná místa.",
+          "en": "Fix discount(price): it should return 80% of the price. Print discount(amount) formatted to two decimal places."
+        },
+        "answer": "80.00",
+        "starter": "def discount(price):\n    return price * 0.2\n",
+        "code": "amount = 100",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "discount",
+              "label": "def discount"
+            },
+            {
+              "node": "Mult",
+              "label": "*"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "node": "JoinedStr",
+              "label": "f-string"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "amount": 100
+              },
+              "expected": "80.00"
+            },
+            {
+              "inputs": {
+                "amount": 50
+              },
+              "expected": "40.00"
+            },
+            {
+              "inputs": {
+                "amount": 0
+              },
+              "expected": "0.00"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Násob 0.8, ne 0.2.",
+          "en": "Multiply by 0.8, not 0.2."
+        },
+        "why": {
+          "cs": "Sleva a zbývající cena jsou různé hodnoty.",
+          "en": "The discount and remaining price are different values."
+        },
+        "id": "01-23-h",
+        "solution": "def discount(price):\n    return price * 0.8\nprint(f\"{discount(amount):.2f}\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Definuj last_item(items, default), která vrátí poslední prvek, nebo default pro []. Přidej assert pro []. Vypiš last_item(values, 0).",
+          "en": "Define last_item(items, default) returning the last element, or default for []. Add an assertion for []. Print last_item(values, 0)."
+        },
+        "answer": "7",
+        "starter": "",
+        "code": "values = [3, 7]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "last_item",
+              "label": "def last_item"
+            },
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Assert",
+              "label": "assert"
+            },
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "values": [
+                  3,
+                  7
+                ]
+              },
+              "expected": "7",
+              "functionCheck": {
+                "name": "last_item",
+                "args": [
+                  [],
+                  99
+                ],
+                "expected": 99
+              }
+            },
+            {
+              "inputs": {
+                "values": []
+              },
+              "expected": "0",
+              "functionCheck": {
+                "name": "last_item",
+                "args": [
+                  [
+                    2,
+                    4
+                  ],
+                  9
+                ],
+                "expected": 4
+              }
+            },
+            {
+              "inputs": {
+                "values": [
+                  -2
+                ]
+              },
+              "expected": "-2",
+              "functionCheck": {
+                "name": "last_item",
+                "args": [
+                  [],
+                  -1
+                ],
+                "expected": -1
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Před items[-1] zkontroluj, zda seznam není prázdný.",
+          "en": "Before items[-1], check whether the list is empty."
+        },
+        "why": {
+          "cs": "Funkce se vyhne IndexError.",
+          "en": "The function avoids IndexError."
+        },
+        "id": "01-23-i",
+        "solution": "def last_item(items, default):\n    if len(items) == 0:\n        return default\n    return items[-1]\nassert last_item([], 9) == 9\nprint(last_item(values, 0))"
+      }
+    ]
+  },
+  {
+    "id": "01-24",
+    "title": {
+      "cs": "Projekt: kalkulačka",
+      "en": "Project: calculator"
+    },
+    "desc": {
+      "cs": "Od návrhu přes funkce po ošetření vstupů.",
+      "en": "From design through functions to input validation."
+    },
+    "notes": {
+      "cs": [
+        "Navrhni rozhraní kalkulačky: dvě čísla a operátor. Funkce počítá, vstupní část čte data a výstupní část zobrazuje výsledek.",
+        "Podporované operátory +, -, *, / vybírej pomocí if/elif. Nulu u dělení ošetři před výpočtem. Neplatný operátor musí dát jednoznačnou odpověď.",
+        "Každé cvičení je samostatný krok projektu. Na konci spojíš výpočet a ošetření chybných operátorů."
+      ],
+      "en": [
+        "Design a calculator interface: two numbers and an operator. A function calculates, an input part reads data, and an output part displays a result.",
+        "Choose +, -, *, / with if/elif. Handle zero divisors before computing. An unsupported operator needs a clear response.",
+        "Each challenge is a separate project step. The final exercise combines calculation and error handling."
+      ],
+      "example": "def calculate(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"*\":\n        return a * b\n    return \"Invalid\"\nprint(calculate(2, 4, \"*\"))"
+    },
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Co je vstupem kalkulačky?",
+          "en": "What is the calculator input?"
+        },
+        "options": [
+          {
+            "cs": "Výsledek výpočtu.",
+            "en": "The calculation result."
+          },
+          {
+            "cs": "Dvě čísla a operátor.",
+            "en": "Two numbers and an operator."
+          },
+          {
+            "cs": "Název programu.",
+            "en": "The program name."
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Vstup předchází zpracování.",
+          "en": "Input precedes processing."
+        },
+        "why": {
+          "cs": "Výsledek je výstup, ne vstup.",
+          "en": "The result is an output, not an input."
+        },
+        "id": "01-24-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Jaký bude výstup?",
+          "en": "What is the output?"
+        },
+        "code": "op = \"-\"\na, b = 8, 3\nif op == \"-\":\n    print(a - b)\nelse:\n    print(a + b)",
+        "answer": "5",
+        "hint": {
+          "cs": "Vybere se větev pro minus.",
+          "en": "The minus branch is selected."
+        },
+        "why": {
+          "cs": "8 - 3 = 5.",
+          "en": "8 - 3 = 5."
+        },
+        "id": "01-24-b"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň porovnání pro nulového dělitele.",
+          "en": "Fill in the comparison for a zero divisor."
+        },
+        "code": "if b ____ 0:\n    print(\"Error\")",
+        "answer": "==",
+        "hint": {
+          "cs": "Testuješ rovnost.",
+          "en": "You are checking equality."
+        },
+        "why": {
+          "cs": "== porovná b s nulou.",
+          "en": "== compares b with zero."
+        },
+        "id": "01-24-c"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Proč oddělit výpočet do calculate()?",
+          "en": "Why separate calculation into calculate()?"
+        },
+        "options": [
+          {
+            "cs": "Aby šel testovat s různými argumenty.",
+            "en": "So it can be tested with different arguments."
+          },
+          {
+            "cs": "Aby se nemusel používat return.",
+            "en": "To avoid using return."
+          },
+          {
+            "cs": "Aby vždy vracel stejný výsledek.",
+            "en": "So it always returns the same result."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Funkci lze volat samostatně.",
+          "en": "A function can be called separately."
+        },
+        "why": {
+          "cs": "Oddělení umožní nezávislé testy.",
+          "en": "Separation enables independent tests."
+        },
+        "id": "01-24-d"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 1: definuj calculate(a, b, op) pro + a -. Pro jiný op vrať Invalid. Vypiš calculate(x, y, operation).",
+          "en": "Step 1: define calculate(a, b, op) for + and -. Return Invalid for any other op. Print calculate(x, y, operation)."
+        },
+        "answer": "7",
+        "starter": "",
+        "code": "x = 5\ny = 2\noperation = \"+\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "calculate",
+              "label": "def calculate"
+            },
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "node": "Sub",
+              "label": "-"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "x": 5,
+                "y": 2,
+                "operation": "+"
+              },
+              "expected": "7",
+              "functionCheck": {
+                "name": "calculate",
+                "args": [
+                  5,
+                  8,
+                  "-"
+                ],
+                "expected": -3
+              }
+            },
+            {
+              "inputs": {
+                "x": 5,
+                "y": 2,
+                "operation": "-"
+              },
+              "expected": "3",
+              "functionCheck": {
+                "name": "calculate",
+                "args": [
+                  0,
+                  3,
+                  "+"
+                ],
+                "expected": 3
+              }
+            },
+            {
+              "inputs": {
+                "x": 1,
+                "y": 2,
+                "operation": "?"
+              },
+              "expected": "Invalid",
+              "functionCheck": {
+                "name": "calculate",
+                "args": [
+                  2,
+                  3,
+                  "*"
+                ],
+                "expected": "Invalid"
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Použij dvě podmínky a návrat Invalid.",
+          "en": "Use two conditions and an Invalid return."
+        },
+        "why": {
+          "cs": "Výpočet řeší i nepodporované operátory.",
+          "en": "The calculation handles unsupported operators."
+        },
+        "id": "01-24-e",
+        "solution": "def calculate(a, b, op):\n    if op == \"+\":\n        return a + b\n    if op == \"-\":\n        return a - b\n    return \"Invalid\"\nprint(calculate(x, y, operation))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 2: definuj divide(a, b). Pro b == 0 vrať Error, jinak a / b. Vypiš divide(x, y).",
+          "en": "Step 2: define divide(a, b). If b == 0, return Error, otherwise a / b. Print divide(x, y)."
+        },
+        "answer": "3.0",
+        "starter": "",
+        "code": "x = 6\ny = 2",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "divide",
+              "label": "def divide"
+            },
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Div",
+              "label": "/"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "x": 6,
+                "y": 2
+              },
+              "expected": "3.0",
+              "functionCheck": {
+                "name": "divide",
+                "args": [
+                  4,
+                  0
+                ],
+                "expected": "Error"
+              }
+            },
+            {
+              "inputs": {
+                "x": 9,
+                "y": 0
+              },
+              "expected": "Error",
+              "functionCheck": {
+                "name": "divide",
+                "args": [
+                  3,
+                  2
+                ],
+                "expected": 1.5
+              }
+            },
+            {
+              "inputs": {
+                "x": 0,
+                "y": 4
+              },
+              "expected": "0.0",
+              "functionCheck": {
+                "name": "divide",
+                "args": [
+                  -9,
+                  2
+                ],
+                "expected": -4.5
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Nejdřív zkontroluj dělitele.",
+          "en": "Check the divisor first."
+        },
+        "why": {
+          "cs": "Ošetříš chybný vstup předvídatelně.",
+          "en": "You handle invalid input predictably."
+        },
+        "id": "01-24-f",
+        "solution": "def divide(a, b):\n    if b == 0:\n        return \"Error\"\n    return a / b\nprint(divide(x, y))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 3: načti tři řádky: celé číslo, operátor, celé číslo. Pro + vypiš součet, pro * součin, jinak Invalid. Bez vstupních výzev.",
+          "en": "Step 3: read three lines: integer, operator, integer. For + print the sum, for * the product, otherwise Invalid. No input prompts."
+        },
+        "answer": "7",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "node": "Mult",
+              "label": "*"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "7",
+              "stdin": [
+                "3",
+                "+",
+                "4"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "12",
+              "stdin": [
+                "3",
+                "*",
+                "4"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "Invalid",
+              "stdin": [
+                "3",
+                "?",
+                "4"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Čísla načti jako int, operátor jako text.",
+          "en": "Read numbers as int and operator as text."
+        },
+        "why": {
+          "cs": "Vstup a rozhodnutí spolupracují.",
+          "en": "Input and decisions work together."
+        },
+        "id": "01-24-g",
+        "solution": "a = int(input())\nop = input()\nb = int(input())\nif op == \"+\":\n    print(a + b)\nelif op == \"*\":\n    print(a * b)\nelse:\n    print(\"Invalid\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 4: načti dvě celá čísla, vypiš součet, při neplatném čísle vypiš Invalid. Zachyť ValueError. Bez výzev.",
+          "en": "Step 4: read two integers, print their sum, or Invalid on an invalid number. Catch ValueError. No prompts."
+        },
+        "answer": "8",
+        "starter": "",
+        "code": "",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "call": "input",
+              "label": "input()"
+            },
+            {
+              "call": "int",
+              "label": "int()"
+            },
+            {
+              "node": "Try",
+              "label": "try"
+            },
+            {
+              "load": "ValueError",
+              "label": "ValueError"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {},
+              "expected": "8",
+              "stdin": [
+                "3",
+                "5"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "Invalid",
+              "stdin": [
+                "x",
+                "2"
+              ]
+            },
+            {
+              "inputs": {},
+              "expected": "Invalid",
+              "stdin": [
+                "2",
+                "x"
+              ]
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Převod patří do try.",
+          "en": "Put conversion inside try."
+        },
+        "why": {
+          "cs": "Chybný text nezpůsobí neošetřený pád.",
+          "en": "Invalid text no longer causes an unhandled crash."
+        },
+        "id": "01-24-h",
+        "solution": "try:\n    a = int(input())\n    b = int(input())\n    print(a + b)\nexcept ValueError:\n    print(\"Invalid\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Finální kalkulačka: definuj calculate(a,b,op) pro +,-,*,/. Při dělení nulou vrať Error, při jiném op Invalid. Vypiš calculate(x,y,operation).",
+          "en": "Final calculator: define calculate(a,b,op) for +,-,*,/. Return Error for division by zero and Invalid for other op values. Print calculate(x,y,operation)."
+        },
+        "answer": "2.0",
+        "starter": "",
+        "code": "x = 6\ny = 3\noperation = \"/\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "calculate",
+              "label": "def calculate"
+            },
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "node": "Sub",
+              "label": "-"
+            },
+            {
+              "node": "Mult",
+              "label": "*"
+            },
+            {
+              "node": "Div",
+              "label": "/"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "x": 6,
+                "y": 3,
+                "operation": "/"
+              },
+              "expected": "2.0",
+              "functionCheck": {
+                "name": "calculate",
+                "args": [
+                  2,
+                  8,
+                  "+"
+                ],
+                "expected": 10
+              }
+            },
+            {
+              "inputs": {
+                "x": 8,
+                "y": 0,
+                "operation": "/"
+              },
+              "expected": "Error",
+              "functionCheck": {
+                "name": "calculate",
+                "args": [
+                  4,
+                  2,
+                  "-"
+                ],
+                "expected": 2
+              }
+            },
+            {
+              "inputs": {
+                "x": 3,
+                "y": 5,
+                "operation": "*"
+              },
+              "expected": "15",
+              "functionCheck": {
+                "name": "calculate",
+                "args": [
+                  1,
+                  1,
+                  "?"
+                ],
+                "expected": "Invalid"
+              }
+            },
+            {
+              "inputs": {
+                "x": 1,
+                "y": 2,
+                "operation": "?"
+              },
+              "expected": "Invalid",
+              "functionCheck": {
+                "name": "calculate",
+                "args": [
+                  -3,
+                  4,
+                  "*"
+                ],
+                "expected": -12
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Podmínky vyberou operátor; u / zvlášť zkontroluj b.",
+          "en": "Use conditions to select the operator; check b separately for /."
+        },
+        "why": {
+          "cs": "Vytvořil jsi funkční a testovatelnou kalkulačku.",
+          "en": "You created a functional and testable calculator."
+        },
+        "id": "01-24-i",
+        "solution": "def calculate(a, b, op):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    elif op == \"*\":\n        return a * b\n    elif op == \"/\":\n        if b == 0:\n            return \"Error\"\n        return a / b\n    return \"Invalid\"\nprint(calculate(x, y, operation))"
+      }
+    ]
+  },
+  {
+    "id": "01-25",
+    "title": {
+      "cs": "Projekt: sklad",
+      "en": "Project: inventory"
+    },
+    "desc": {
+      "cs": "Evidence položek, aktualizace a kontrola stavu.",
+      "en": "Track items, update quantities and validate stock."
+    },
+    "notes": {
+      "cs": [
+        "Jednoduchý sklad reprezentuj slovníkem: název položky je klíč, množství je hodnota. get(name, 0) bezpečně zpracuje novou položku.",
+        "Příjem zvyšuje množství, výdej je snižuje. Výdej větší než dostupný počet musí být odmítnut bez změny zásob.",
+        "Ověř nejen výstup, ale i skutečný stav skladu po operaci."
+      ],
+      "en": [
+        "Represent inventory with a dictionary: an item name is a key and quantity is its value. get(name, 0) handles a new item safely.",
+        "Receiving increases quantity, dispatch reduces it. Dispatch exceeding stock must be rejected without changing inventory.",
+        "Verify not just the output but actual inventory state after operations."
+      ],
+      "example": "stock = {\"pen\": 5}\nstock[\"pen\"] += 3\nif stock.get(\"pen\", 0) >= 2:\n    stock[\"pen\"] -= 2\nprint(stock[\"pen\"])"
+    },
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Jaký datový typ je vhodný pro množství podle názvu zboží?",
+          "en": "Which type suits quantities indexed by item name?"
+        },
+        "options": [
+          {
+            "cs": "Slovník.",
+            "en": "Dictionary."
+          },
+          {
+            "cs": "Jediné celé číslo.",
+            "en": "One integer."
+          },
+          {
+            "cs": "Jedna logická hodnota.",
+            "en": "One Boolean."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Potřebuješ dvojice název a množství.",
+          "en": "You need name-quantity pairs."
+        },
+        "why": {
+          "cs": "Slovník umožní vyhledat množství podle názvu.",
+          "en": "A dictionary retrieves quantities by name."
+        },
+        "id": "01-25-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "stock = {\"pen\": 5}\nstock[\"pen\"] += 3\nprint(stock[\"pen\"])",
+        "answer": "8",
+        "hint": {
+          "cs": "Příjem přičítá.",
+          "en": "Receiving adds."
+        },
+        "why": {
+          "cs": "Zásoba se zvýší na 8.",
+          "en": "Stock increases to 8."
+        },
+        "id": "01-25-b"
+      },
+      {
+        "type": "fill",
+        "prompt": {
+          "cs": "Doplň metodu pro bezpečné zjištění množství.",
+          "en": "Fill in the safe lookup method."
+        },
+        "code": "print(stock.____(name, 0))",
+        "answer": "get",
+        "hint": {
+          "cs": "Chybějící klíč má hodnotu 0.",
+          "en": "Use 0 for absent keys."
+        },
+        "why": {
+          "cs": "get() zabrání KeyError.",
+          "en": "get() avoids KeyError."
+        },
+        "id": "01-25-c"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Co udělat při výdeji větším než zásoba?",
+          "en": "What should happen when dispatch exceeds stock?"
+        },
+        "options": [
+          {
+            "cs": "Povolit zápornou zásobu bez kontroly.",
+            "en": "Allow negative stock without checking."
+          },
+          {
+            "cs": "Odmítnout výdej, zásobu neměnit.",
+            "en": "Reject dispatch, leave stock unchanged."
+          },
+          {
+            "cs": "Smazat celý sklad.",
+            "en": "Delete all stock."
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "cs": "Nejprve ověř dostupnost.",
+          "en": "Check availability first."
+        },
+        "why": {
+          "cs": "Neplatná operace nesmí poškodit stav.",
+          "en": "An invalid operation must not corrupt state."
+        },
+        "id": "01-25-d"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 1: přičti amount k zásobě item ve stock pomocí get(). Vypiš nové množství a zachovej ostatní položky.",
+          "en": "Step 1: add amount to item in stock using get(). Print the new quantity and preserve other items."
+        },
+        "answer": "7",
+        "starter": "",
+        "code": "stock = {\"pen\": 5}\nitem = \"pen\"\namount = 2",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "method": "get",
+              "label": ".get()"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "stock": {
+                  "pen": 5
+                },
+                "item": "pen",
+                "amount": 2
+              },
+              "expected": "7",
+              "state": {
+                "stock": {
+                  "pen": 7
+                }
+              }
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "pen": 5
+                },
+                "item": "book",
+                "amount": 4
+              },
+              "expected": "4",
+              "state": {
+                "stock": {
+                  "pen": 5,
+                  "book": 4
+                }
+              }
+            },
+            {
+              "inputs": {
+                "stock": {},
+                "item": "box",
+                "amount": 0
+              },
+              "expected": "0",
+              "state": {
+                "stock": {
+                  "box": 0
+                }
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "stock[item] = stock.get(item, 0) + amount",
+          "en": "stock[item] = stock.get(item, 0) + amount"
+        },
+        "why": {
+          "cs": "Kontrolujeme skutečný stav skladu.",
+          "en": "We check actual inventory state."
+        },
+        "id": "01-25-e",
+        "solution": "stock[item] = stock.get(item, 0) + amount\nprint(stock[item])"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 2: pokud amount nepřevyšuje dostupnou zásobu, odečti jej a vypiš nové množství. Jinak vypiš Insufficient. item existuje, amount je nezáporné.",
+          "en": "Step 2: if amount does not exceed available stock, subtract it and print the new quantity. Otherwise print Insufficient. item exists, amount is non-negative."
+        },
+        "answer": "3",
+        "starter": "",
+        "code": "stock = {\"pen\": 5}\nitem = \"pen\"\namount = 2",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Sub",
+              "label": "-"
+            },
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "stock": {
+                  "pen": 5
+                },
+                "item": "pen",
+                "amount": 2
+              },
+              "expected": "3",
+              "state": {
+                "stock": {
+                  "pen": 3
+                }
+              }
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "pen": 1
+                },
+                "item": "pen",
+                "amount": 2
+              },
+              "expected": "Insufficient",
+              "state": {
+                "stock": {
+                  "pen": 1
+                }
+              }
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "box": 4
+                },
+                "item": "box",
+                "amount": 4
+              },
+              "expected": "0",
+              "state": {
+                "stock": {
+                  "box": 0
+                }
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Podmínka amount <= stock[item] před odečtením.",
+          "en": "Check amount <= stock[item] before subtracting."
+        },
+        "why": {
+          "cs": "Při odmítnutí se stav nezmění.",
+          "en": "State is unchanged on rejection."
+        },
+        "id": "01-25-f",
+        "solution": "if amount <= stock[item]:\n    stock[item] -= amount\n    print(stock[item])\nelse:\n    print(\"Insufficient\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 3: vypiš celkový počet všech kusů ve stock pomocí values() a sum().",
+          "en": "Step 3: print total quantity in stock using values() and sum()."
+        },
+        "answer": "7",
+        "starter": "",
+        "code": "stock = {\"pen\": 4, \"book\": 3}",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "method": "values",
+              "label": ".values()"
+            },
+            {
+              "call": "sum",
+              "label": "sum()"
+            },
+            {
+              "load": "stock",
+              "label": "stock"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "stock": {
+                  "pen": 4,
+                  "book": 3
+                }
+              },
+              "expected": "7"
+            },
+            {
+              "inputs": {
+                "stock": {}
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "x": 1,
+                  "y": 9,
+                  "z": 0
+                }
+              },
+              "expected": "10"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "sum(stock.values())",
+          "en": "sum(stock.values())"
+        },
+        "why": {
+          "cs": "Součet hodnot je celkový počet kusů.",
+          "en": "The sum of values is the total quantity."
+        },
+        "id": "01-25-g",
+        "solution": "print(sum(stock.values()))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 4: pomocí list comprehension a sorted() vypiš abecedně seřazený seznam názvů s množstvím menším než limit.",
+          "en": "Step 4: use a list comprehension and sorted() to print an alphabetically sorted list of item names with quantity below limit."
+        },
+        "answer": "['book', 'box']",
+        "starter": "",
+        "code": "stock = {\"pen\": 3, \"book\": 1, \"box\": 0}\nlimit = 3",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "ListComp",
+              "label": "list comprehension"
+            },
+            {
+              "call": "sorted",
+              "label": "sorted()"
+            },
+            {
+              "method": "items",
+              "label": ".items()"
+            },
+            {
+              "node": "Lt",
+              "label": "<"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "stock": {
+                  "pen": 3,
+                  "book": 1,
+                  "box": 0
+                },
+                "limit": 3
+              },
+              "expected": "['book', 'box']"
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "a": 4,
+                  "b": 5
+                },
+                "limit": 2
+              },
+              "expected": "[]"
+            },
+            {
+              "inputs": {
+                "stock": {
+                  "z": 0,
+                  "a": 2
+                },
+                "limit": 3
+              },
+              "expected": "['a', 'z']"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Vyber key pro key, value in stock.items() if value < limit.",
+          "en": "Select key for key, value in stock.items() if value < limit."
+        },
+        "why": {
+          "cs": "Výstup je předvídatelný i při různém pořadí klíčů.",
+          "en": "The output is predictable despite different key order."
+        },
+        "id": "01-25-h",
+        "solution": "print(sorted([key for key, value in stock.items() if value < limit]))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Finální sklad: definuj dispatch(stock, item, amount). Vrať False bez změny při amount <= 0 nebo nedostatečné zásobě, jinak odečti a vrať True. Vypiš dispatch(data, name, qty).",
+          "en": "Final inventory: define dispatch(stock, item, amount). Return False without mutation for amount <= 0 or insufficient stock, otherwise subtract and return True. Print dispatch(data, name, qty)."
+        },
+        "answer": "True",
+        "starter": "",
+        "code": "data = {\"pen\": 4}\nname = \"pen\"\nqty = 3",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "dispatch",
+              "label": "def dispatch"
+            },
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "method": "get",
+              "label": ".get()"
+            },
+            {
+              "node": "Sub",
+              "label": "-"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "data": {
+                  "pen": 4
+                },
+                "name": "pen",
+                "qty": 3
+              },
+              "expected": "True",
+              "state": {
+                "data": {
+                  "pen": 1
+                }
+              }
+            },
+            {
+              "inputs": {
+                "data": {
+                  "pen": 1
+                },
+                "name": "pen",
+                "qty": 2
+              },
+              "expected": "False",
+              "state": {
+                "data": {
+                  "pen": 1
+                }
+              }
+            },
+            {
+              "inputs": {
+                "data": {},
+                "name": "box",
+                "qty": 1
+              },
+              "expected": "False",
+              "state": {
+                "data": {}
+              }
+            },
+            {
+              "inputs": {
+                "data": {
+                  "a": 2
+                },
+                "name": "a",
+                "qty": -1
+              },
+              "expected": "False",
+              "state": {
+                "data": {
+                  "a": 2
+                }
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Nejdřív odmítni neplatnou operaci; až potom měň zásobu.",
+          "en": "Reject invalid operations first; only then mutate stock."
+        },
+        "why": {
+          "cs": "Funkce chrání platnost zásob.",
+          "en": "The function preserves inventory validity."
+        },
+        "id": "01-25-i",
+        "solution": "def dispatch(stock, item, amount):\n    if amount <= 0 or stock.get(item, 0) < amount:\n        return False\n    stock[item] -= amount\n    return True\nprint(dispatch(data, name, qty))"
+      }
+    ]
+  },
+  {
+    "id": "01-26",
+    "title": {
+      "cs": "Závěrečný projekt: rozpočet",
+      "en": "Final project: budget"
+    },
+    "desc": {
+      "cs": "Praktická analýza výdajů a souhrnný report.",
+      "en": "Practical expense analysis and a summary report."
+    },
+    "notes": {
+      "cs": [
+        "Výdaj je slovník s category a amount. Kolekce výdajů je seznam těchto slovníků. Používáme celá čísla v nejmenších měnových jednotkách, aby nevznikaly chyby zaokrouhlení.",
+        "Souhrn vzniká sečtením výdajů. Kategorie lze agregovat ve slovníku pomocí get(category, 0). Funkce oddělují výpočet od zobrazení.",
+        "Projekt je jednoduchá lokální simulace. Testuj prázdná data, opakované kategorie, nulu a překročení rozpočtu."
+      ],
+      "en": [
+        "An expense is a dictionary with category and amount. Expenses are a list of these dictionaries. We use integers in the smallest currency unit to avoid rounding issues.",
+        "A summary comes from summing expenses. Categories can be aggregated in a dictionary using get(category, 0). Functions separate calculation from display.",
+        "The project is a simple local simulation. Test empty data, repeated categories, zero and budget overspending."
+      ],
+      "example": "expenses = [{\"category\": \"food\", \"amount\": 200}, {\"category\": \"food\", \"amount\": 50}]\ntotals = {}\nfor expense in expenses:\n    category = expense[\"category\"]\n    totals[category] = totals.get(category, 0) + expense[\"amount\"]\nprint(totals[\"food\"])"
+    },
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Proč reprezentujeme malé měnové jednotky celými čísly?",
+          "en": "Why represent smallest currency units as integers?"
+        },
+        "options": [
+          {
+            "cs": "Abychom omezili chyby binárního zaokrouhlení.",
+            "en": "To avoid binary rounding issues."
+          },
+          {
+            "cs": "Aby výdaj nikdy nemohl být nulový.",
+            "en": "So expenses can never be zero."
+          },
+          {
+            "cs": "Aby nebylo nutné testovat.",
+            "en": "So testing is unnecessary."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Desetinná float čísla nejsou vždy přesná.",
+          "en": "Floating-point decimals are not always exact."
+        },
+        "why": {
+          "cs": "Celé jednotky jsou vhodné pro přesný součet.",
+          "en": "Integer units suit exact summation."
+        },
+        "id": "01-26-a"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "amounts = [100, 250, 50]\nprint(sum(amounts))",
+        "answer": "400",
+        "hint": {
+          "cs": "Sečti všechny prvky.",
+          "en": "Add all elements."
+        },
+        "why": {
+          "cs": "Celkové výdaje jsou 400.",
+          "en": "Total expenses are 400."
+        },
+        "id": "01-26-b"
+      },
+      {
+        "type": "predict",
+        "prompt": {
+          "cs": "Co se vypíše?",
+          "en": "What is printed?"
+        },
+        "code": "totals = {\"food\": 100}\ntotals[\"food\"] += 50\nprint(totals[\"food\"])",
+        "answer": "150",
+        "hint": {
+          "cs": "Stejná kategorie se sčítá.",
+          "en": "The same category accumulates."
+        },
+        "why": {
+          "cs": "Kategorie food má součet 150.",
+          "en": "The food category totals 150."
+        },
+        "id": "01-26-c"
+      },
+      {
+        "type": "choice",
+        "prompt": {
+          "cs": "Který test odhalí chybu při prázdném seznamu výdajů?",
+          "en": "Which test detects an empty-expense-list bug?"
+        },
+        "options": [
+          {
+            "cs": "expenses = []; výsledek 0.",
+            "en": "expenses = []; result 0."
+          },
+          {
+            "cs": "Pouze expenses = [100].",
+            "en": "Only expenses = [100]."
+          },
+          {
+            "cs": "Pouze dlouhý seznam.",
+            "en": "Only a long list."
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "cs": "Zvaž nulový počet prvků.",
+          "en": "Consider zero elements."
+        },
+        "why": {
+          "cs": "Prázdný seznam nesmí způsobit pád.",
+          "en": "An empty list must not crash."
+        },
+        "id": "01-26-d"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 1: vypiš součet amount všech výdajů v expenses. Použij cyklus nebo comprehension.",
+          "en": "Step 1: print the sum of amount for all expenses. Use a loop or comprehension."
+        },
+        "answer": "300",
+        "starter": "",
+        "code": "expenses = [{\"category\": \"food\", \"amount\": 200}, {\"category\": \"travel\", \"amount\": 100}]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "Subscript",
+              "label": "index"
+            },
+            {
+              "load": "expenses",
+              "label": "expenses"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "expenses": [
+                  {
+                    "category": "food",
+                    "amount": 200
+                  },
+                  {
+                    "category": "travel",
+                    "amount": 100
+                  }
+                ]
+              },
+              "expected": "300"
+            },
+            {
+              "inputs": {
+                "expenses": []
+              },
+              "expected": "0"
+            },
+            {
+              "inputs": {
+                "expenses": [
+                  {
+                    "category": "food",
+                    "amount": 50
+                  }
+                ]
+              },
+              "expected": "50"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Pro každý výdaj vyber expense[\"amount\"].",
+          "en": "Select expense[\"amount\"] for each expense."
+        },
+        "why": {
+          "cs": "Sečteš hodnoty ze strukturovaných záznamů.",
+          "en": "You sum values from structured records."
+        },
+        "id": "01-26-e",
+        "solution": "print(sum([expense[\"amount\"] for expense in expenses]))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 2: vytvoř slovník totals se součty podle category pomocí for a get(). Vypiš totals.get(target, 0).",
+          "en": "Step 2: create totals with sums by category using for and get(). Print totals.get(target, 0)."
+        },
+        "answer": "150",
+        "starter": "",
+        "code": "expenses = [{\"category\": \"food\", \"amount\": 100}, {\"category\": \"food\", \"amount\": 50}, {\"category\": \"travel\", \"amount\": 30}]\ntarget = \"food\"",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "For",
+              "label": "for"
+            },
+            {
+              "method": "get",
+              "label": ".get()"
+            },
+            {
+              "node": "Add",
+              "label": "+"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "expenses": [
+                  {
+                    "category": "food",
+                    "amount": 100
+                  },
+                  {
+                    "category": "food",
+                    "amount": 50
+                  },
+                  {
+                    "category": "travel",
+                    "amount": 30
+                  }
+                ],
+                "target": "food"
+              },
+              "expected": "150",
+              "state": {
+                "totals": {
+                  "food": 150,
+                  "travel": 30
+                }
+              }
+            },
+            {
+              "inputs": {
+                "expenses": [],
+                "target": "food"
+              },
+              "expected": "0",
+              "state": {
+                "totals": {}
+              }
+            },
+            {
+              "inputs": {
+                "expenses": [
+                  {
+                    "category": "travel",
+                    "amount": 20
+                  }
+                ],
+                "target": "food"
+              },
+              "expected": "0",
+              "state": {
+                "totals": {
+                  "travel": 20
+                }
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Aktualizuj totals[category] o amount každého výdaje.",
+          "en": "Update totals[category] by each expense's amount."
+        },
+        "why": {
+          "cs": "Opakované kategorie se správně sčítají.",
+          "en": "Repeated categories accumulate correctly."
+        },
+        "id": "01-26-f",
+        "solution": "totals = {}\nfor expense in expenses:\n    category = expense[\"category\"]\n    totals[category] = totals.get(category, 0) + expense[\"amount\"]\nprint(totals.get(target, 0))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 3: vypiš Remaining: a rozdíl budget - sum(amounts) pomocí f-stringu. Záporný výsledek ponech.",
+          "en": "Step 3: print Remaining: and budget - sum(amounts) with an f-string. Preserve negative results."
+        },
+        "answer": "Remaining: 500",
+        "starter": "",
+        "code": "budget = 1000\namounts = [300, 200]",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "node": "JoinedStr",
+              "label": "f-string"
+            },
+            {
+              "node": "Sub",
+              "label": "-"
+            },
+            {
+              "call": "sum",
+              "label": "sum()"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "budget": 1000,
+                "amounts": [
+                  300,
+                  200
+                ]
+              },
+              "expected": "Remaining: 500"
+            },
+            {
+              "inputs": {
+                "budget": 100,
+                "amounts": [
+                  200
+                ]
+              },
+              "expected": "Remaining: -100"
+            },
+            {
+              "inputs": {
+                "budget": 500,
+                "amounts": []
+              },
+              "expected": "Remaining: 500"
+            }
+          ]
+        },
+        "hint": {
+          "cs": "f\"Remaining: {budget - sum(amounts)}\"",
+          "en": "f\"Remaining: {budget - sum(amounts)}\""
+        },
+        "why": {
+          "cs": "Report ukazuje i překročení rozpočtu.",
+          "en": "The report also shows overspending."
+        },
+        "id": "01-26-g",
+        "solution": "print(f\"Remaining: {budget - sum(amounts)}\")"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Krok 4: definuj status(budget, total), která vrátí Over pokud total > budget, jinak OK. Vypiš status(limit, spent).",
+          "en": "Step 4: define status(budget, total) returning Over if total > budget, otherwise OK. Print status(limit, spent)."
+        },
+        "answer": "Over",
+        "starter": "",
+        "code": "limit = 100\nspent = 101",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "status",
+              "label": "def status"
+            },
+            {
+              "node": "If",
+              "label": "if"
+            },
+            {
+              "node": "Gt",
+              "label": ">"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "limit": 100,
+                "spent": 101
+              },
+              "expected": "Over",
+              "functionCheck": {
+                "name": "status",
+                "args": [
+                  5,
+                  5
+                ],
+                "expected": "OK"
+              }
+            },
+            {
+              "inputs": {
+                "limit": 100,
+                "spent": 100
+              },
+              "expected": "OK",
+              "functionCheck": {
+                "name": "status",
+                "args": [
+                  5,
+                  6
+                ],
+                "expected": "Over"
+              }
+            },
+            {
+              "inputs": {
+                "limit": 100,
+                "spent": 0
+              },
+              "expected": "OK",
+              "functionCheck": {
+                "name": "status",
+                "args": [
+                  0,
+                  0
+                ],
+                "expected": "OK"
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Překročení znamená striktně >.",
+          "en": "Overspending means strictly >."
+        },
+        "why": {
+          "cs": "Rovnost s limitem je povolena.",
+          "en": "Equality with the limit is allowed."
+        },
+        "id": "01-26-h",
+        "solution": "def status(budget, total):\n    if total > budget:\n        return \"Over\"\n    return \"OK\"\nprint(status(limit, spent))"
+      },
+      {
+        "type": "code",
+        "prompt": {
+          "cs": "Finále: definuj report(expenses, budget), která vrátí slovník s total, remaining a status (Over nebo OK). Vypiš zbývající částku z report(data, limit).",
+          "en": "Finale: define report(expenses, budget) returning a dictionary with total, remaining and status (Over or OK). Print remaining from report(data, limit)."
+        },
+        "answer": "30",
+        "starter": "",
+        "code": "data = [{\"category\": \"food\", \"amount\": 30}, {\"category\": \"travel\", \"amount\": 40}]\nlimit = 100",
+        "grade": {
+          "kind": "exercise",
+          "requirements": [
+            {
+              "function": "report",
+              "label": "def report"
+            },
+            {
+              "node": "Return",
+              "label": "return"
+            },
+            {
+              "node": "Dict",
+              "label": "dictionary"
+            },
+            {
+              "node": "Sub",
+              "label": "-"
+            },
+            {
+              "call": "print",
+              "label": "print()"
+            }
+          ],
+          "cases": [
+            {
+              "inputs": {
+                "data": [
+                  {
+                    "category": "food",
+                    "amount": 30
+                  },
+                  {
+                    "category": "travel",
+                    "amount": 40
+                  }
+                ],
+                "limit": 100
+              },
+              "expected": "30",
+              "functionCheck": {
+                "name": "report",
+                "args": [
+                  [
+                    {
+                      "category": "x",
+                      "amount": 7
+                    }
+                  ],
+                  5
+                ],
+                "expected": {
+                  "total": 7,
+                  "remaining": -2,
+                  "status": "Over"
+                }
+              }
+            },
+            {
+              "inputs": {
+                "data": [],
+                "limit": 10
+              },
+              "expected": "10",
+              "functionCheck": {
+                "name": "report",
+                "args": [
+                  [],
+                  0
+                ],
+                "expected": {
+                  "total": 0,
+                  "remaining": 0,
+                  "status": "OK"
+                }
+              }
+            },
+            {
+              "inputs": {
+                "data": [
+                  {
+                    "category": "x",
+                    "amount": 20
+                  }
+                ],
+                "limit": 10
+              },
+              "expected": "-10",
+              "functionCheck": {
+                "name": "report",
+                "args": [
+                  [
+                    {
+                      "category": "x",
+                      "amount": 4
+                    }
+                  ],
+                  4
+                ],
+                "expected": {
+                  "total": 4,
+                  "remaining": 0,
+                  "status": "OK"
+                }
+              }
+            }
+          ]
+        },
+        "hint": {
+          "cs": "Vypočti total, remaining a podle hranice status, potom vrať slovník.",
+          "en": "Calculate total, remaining and status, then return a dictionary."
+        },
+        "why": {
+          "cs": "Spojil jsi kolekce, funkce, podmínky a testování do jednoho programu.",
+          "en": "You combined collections, functions, conditions and testing in one program."
+        },
+        "id": "01-26-i",
+        "solution": "def report(expenses, budget):\n    total = sum([e[\"amount\"] for e in expenses])\n    remaining = budget - total\n    status = \"Over\" if total > budget else \"OK\"\n    return {\"total\": total, \"remaining\": remaining, \"status\": status}\nprint(report(data, limit)[\"remaining\"])"
       }
     ]
   }
