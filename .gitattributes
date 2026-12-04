@@ -12,11 +12,12 @@
 *.html linguist-language=HTML linguist-detectable -linguist-documentation
 *.css linguist-language=CSS linguist-detectable -linguist-documentation
 /.github/workflows/*.yml linguist-language=YAML linguist-detectable -linguist-documentation
-/package.json linguist-language=JSON linguist-detectable -linguist-documentation
-/tsconfig.json linguist-language=JSON linguist-detectable -linguist-documentation
 
 # Generated output, dependency code and non-source data.
 /docs/progress.js linguist-generated
 /tests/course_solutions.json -linguist-detectable
 package-lock.json linguist-generated
 /readme-assets/** linguist-documentation
+
+# JSON data is omitted from language statistics.
+*.json -linguist-detectable
