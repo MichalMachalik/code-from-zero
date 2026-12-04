@@ -36,6 +36,12 @@ In GitHub repository **Settings → Pages**, select **Deploy from a branch → m
 
 For local development: from the repository root run `python -m http.server 8000 --directory docs` and open http://localhost:8000. Python exercises require a modern browser with WebAssembly and internet connectivity for the runtime.
 
+## Implementation / Implementace
+
+The browser still executes native JavaScript modules on static GitHub Pages. The first strict TypeScript migration moves progress restoration, XP, mastery, unlocking and review-queue logic to [src/progress.ts](src/progress.ts). [docs/progress.js](docs/progress.js) is the generated ES2022 module used by the actual application. Existing progress keys and exercise IDs are unchanged. The remaining rendering code and lesson content are JavaScript; Python exercises continue to run through Pyodide/WebAssembly in a Web Worker.
+
+Development: `npm install --package-lock=false`, `npm run typecheck`, `npm run build:types` after editing TypeScript, `npm run check:types` to verify the committed output, and `npm test`. CI checks the compiler output against the served JavaScript, in addition to Python and browser regressions. TypeScript adds no runtime dependency to the public site.
+
 ## Structure / Struktura
 
 - `docs/course.js` — bilingual content, stable exercise IDs, curriculum
