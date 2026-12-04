@@ -1,0 +1,5 @@
+node_modules/
+.ts-build/
+__pycache__/
+playwright-report/
+test-results/

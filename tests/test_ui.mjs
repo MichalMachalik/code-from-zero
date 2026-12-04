@@ -19,7 +19,8 @@ class Element {
 class MockURL {constructor(path,base){this.href=base+path;}}
 async function audit(courseText, appText, fixtureText) {
   const course=courseText.replace(/export const /g,"const ");
-  const app=appText.replace(/^import[^\n]*\n/,"").replace(/import\.meta\.url/g,'"https://example.invalid/"');
+  const progress=read("docs/progress.js").replace(/^export /gm,"");
+  const app=appText.replace(/^import[^\n]*\n/gm,"").replace(/import\.meta\.url/g,'"https://example.invalid/"');
   const solutions={...JSON.parse(fixtureText),"01-01-e":'print("Python")',"01-01-f":"print(6 * 7)","01-02-e":"price = 20\nprint(price * 3)"};
   const results=[];
   for(const lang of ["en","cs"]){
@@ -35,7 +36,7 @@ async function audit(courseText, appText, fixtureText) {
     const document={createElement:t=>new Element(t),querySelector:s=>els[s],documentElement:new Element("html")};
     const mem={"cfz-language-v1":lang};
     const localStorage={getItem:k=>mem[k]??null,setItem:(k,v)=>{mem[k]=v}};
-    const run=new Function("document","localStorage","Worker","URL","setResponse","getPosted","setTimeout","clearTimeout","solutions",course+"\n"+app+"\nreturn (async()=>{"+checks+"})();");
+    const run=new Function("document","localStorage","Worker","URL","setResponse","getPosted","setTimeout","clearTimeout","solutions",progress+"\n"+course+"\n"+app+"\nreturn (async()=>{"+checks+"})();");
     results.push({lang,...await run(document,localStorage,MockWorker,MockURL,r=>{response=r},()=>posted,()=>1,()=>{},solutions)});
   }
   return results;

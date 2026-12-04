@@ -25,10 +25,12 @@ jobs:
           package-manager-cache: false
       - name: Python grading and course checks
         run: python -m unittest discover -s tests -v
-      - name: Full bilingual lesson simulation
-        run: node tests/test_ui.mjs
-      - name: Install pinned browser test dependency
-        run: npm install --no-save --package-lock=false playwright@1.65.2
+      - name: Install pinned development dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+      - name: Strict TypeScript and generated module verification
+        run: npm run check:types
+      - name: Typed progress and full bilingual lesson simulation
+        run: npm test
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Browser and actual Python Web Worker
